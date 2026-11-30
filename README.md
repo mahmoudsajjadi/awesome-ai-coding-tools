@@ -125,6 +125,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Avante.nvim](https://github.com/yetone/avante.nvim) — Neovim plugin designed to emulate Cursor AI's multi-file editing capabilities natively in Lua.
 - [Claude Code](https://code.claude.com/docs) — Agentic command-line tool capable of autonomous directory indexing, running bash commands, handling git diffs, and orchestrating complex multi-file refactors.
 - [Cline](https://github.com/cline/cline) — Autonomous coding agent extension for VS Code that executes terminal commands, inspects local browser previews, and requests human-in-the-loop permission.
+- [Codex Desk](https://github.com/blucca/codex-desk) — Free, MIT-licensed local browser workbench for existing Codex CLI conversations: search saved decisions, read original history, prepare follow-ups, and explicitly continue the same native thread. Uses the installed CLI and current provider settings; model usage costs and local-model availability follow that Codex configuration.
 - [Codewhale](https://github.com/codewhale-hq/Codewhale) — Open-source (MIT) terminal coding agent written in Rust that supports any model and splits tasks across multiple agents.
 - [Codex CLI](https://github.com/openai/codex) — Command-line interface for OpenAI's coding models optimized for fast in-terminal code modifications and script execution.
 - [DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) — Open-source (MIT) coding agent for software engineering tasks.
