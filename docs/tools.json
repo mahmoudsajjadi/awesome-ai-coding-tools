@@ -76,6 +76,18 @@
       "source": "https://www.trae.ai/"
     },
     {
+      "name": "Verboo Code",
+      "url": "https://github.com/verbeux-ai/verboo-code-v2",
+      "category": "Standalone Agentic IDEs",
+      "description": "MIT-licensed Tauri desktop coding agent for local project workspaces. Model inference uses a Verboo account and cloud-hosted models.",
+      "open_source": true,
+      "pricing": "paid",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://github.com/verbeux-ai/verboo-code-v2"
+    },
+    {
       "name": "Volt",
       "url": "https://github.com/LeulAria/volt",
       "category": "Standalone Agentic IDEs",
