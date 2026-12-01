@@ -33,6 +33,7 @@ TOOL_METADATA = {
     "RTK (Rust Token Killer)": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/rtk-ai/rtk"},
     "Serena": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/oraios/serena"},
     "Althar": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/AltharIDE/althar"},
+    "Open Interpreter": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/openinterpreter/openinterpreter"},
     "Codewhale": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/codewhale-hq/Codewhale"},
     "Codex Desk": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/blucca/codex-desk"},
     "DeepSeek-Reasonix": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/esengine/DeepSeek-Reasonix"},
