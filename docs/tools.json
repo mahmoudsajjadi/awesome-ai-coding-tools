@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 95,
+  "toolCount": 96,
   "tools": [
     {
       "name": "Antigravity",
@@ -1130,6 +1130,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/All-Hands-AI/OpenHands"
+    },
+    {
+      "name": "Orbi",
+      "url": "https://orbi.build/",
+      "category": "Autonomous Software Engineers (SWE-bench)",
+      "description": "Self-hosted CLI orchestrator built on the Pi coding agent that picks up labeled GitHub Issues in isolated git worktrees, runs a separate review session against acceptance criteria, merges once CI passes, and publishes tagged releases. Supports local models (Ollama, vLLM, llama.cpp) and cloud providers via OpenAI-compatible APIs; dual-licensed under AGPL-3.0 or the Sustainable Use License, with a hosted cloud option.",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "AGPL-3.0",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://github.com/orbi-build/orbi"
     },
     {
       "name": "SWE-agent",

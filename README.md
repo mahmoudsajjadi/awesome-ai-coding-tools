@@ -219,6 +219,7 @@ Use these questions to narrow down the right tool for your setup:
 ### Autonomous Software Engineers (SWE-bench)
 
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) — Autonomous software development agent capable of writing code, browsing the web, and running dockerized execution sandboxes.
+- [Orbi](https://orbi.build/) — Self-hosted CLI orchestrator built on the Pi coding agent that picks up labeled GitHub Issues in isolated git worktrees, runs a separate review session against acceptance criteria, merges once CI passes, and publishes tagged releases. Supports local models (Ollama, vLLM, llama.cpp) and cloud providers via OpenAI-compatible APIs; dual-licensed under AGPL-3.0 or the Sustainable Use License, with a hosted cloud option.
 - [SWE-agent](https://github.com/princeton-nlp/SWE-agent) — Open-source agent developed by Princeton that resolves real GitHub issues on the SWE-bench benchmark using an Agent-Computer Interface (ACI).
 
 <!-- CATALOG_END -->
