@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 96,
+  "toolCount": 97,
   "tools": [
     {
       "name": "Antigravity",
@@ -1034,6 +1034,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://vostride.com"
+    },
+    {
+      "name": "Akii: SEO & AI Search Optimizer",
+      "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Free MIT-licensed Claude Code plugin for website QA. It checks broken links, redirects, crawlability, and page metadata, and can write JSON-LD to source files.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
     },
     {
       "name": "code-review-graph",
