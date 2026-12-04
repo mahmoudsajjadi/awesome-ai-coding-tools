@@ -174,6 +174,7 @@ Use these questions to narrow down the right tool for your setup:
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) — Local code intelligence MCP server connecting code, docs, and infrastructure in a persistent graph with change-aware test selection.
 - [Context7 MCP](https://github.com/upstash/context7) — Dynamic context-curation server providing real-time AST symbol definitions and semantic codebase navigation.
 - [Docsy](https://github.com/getremcp/docsy-plugin) — Read-only hosted MCP for library/version lookup and source-linked developer docs; requires OAuth account sign-in.
+- [Emisar](https://github.com/AndrewDryga/emisar) — Scoped infrastructure tools for coding assistants on self-hosted runners, with tool policies, approval gates, and an audit trail. Free / freemium (runner & CLI Apache-2.0; control plane BSL 1.1).
 - [Filesystem & Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git) — Official reference MCP server enabling agents to inspect git commits, staging areas, branches, and file structures securely.
 - [Geonode MCP Server](https://github.com/geonodecom/mcp) — Web search and content collection MCP server for documentation lookups and research; MIT-licensed server with limited keyless page extraction and a freemium API-key backend for JS rendering, crawls, and country targeting.
 - [GitHub MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/github) — Integrates GitHub issues, pull requests, repository searches, and commit reviews directly into agent reasoning loops.

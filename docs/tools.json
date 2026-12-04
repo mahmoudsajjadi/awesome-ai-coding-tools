@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 97,
+  "toolCount": 98,
   "tools": [
     {
       "name": "Antigravity",
@@ -734,6 +734,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/getremcp/docsy-plugin"
+    },
+    {
+      "name": "Emisar",
+      "url": "https://github.com/AndrewDryga/emisar",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Scoped infrastructure tools for coding assistants on self-hosted runners, with tool policies, approval gates, and an audit trail. Free / freemium (runner & CLI Apache-2.0; control plane BSL 1.1).",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "Apache-2.0 / BSL-1.1",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://github.com/AndrewDryga/emisar"
     },
     {
       "name": "Filesystem & Git MCP",
