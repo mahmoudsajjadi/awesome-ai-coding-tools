@@ -186,6 +186,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Serena](https://github.com/oraios/serena) — MCP toolkit for coding agents providing semantic symbol retrieval and code editing capabilities.
 - [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) — Local stdio MCP server and CLI that lets Claude Code, Cursor or Codex recall from a markdown or Obsidian notes folder, combining vector search with hops along `[[wikilinks]]` in a single SQLite file; embeddings run locally via ONNX. MIT.
 - [Taskhold](https://taskhold.com/) — Hosted remote MCP server (Streamable HTTP, OAuth connect) that gives Claude Code, Cursor and Codex a shared task list: agents plan steps, report live progress and block with a question you answer from a live board. Paid ($12/month, 7-day trial); a task list, not a model, so local-LLM support depends on the client. Docs: https://taskhold.com/docs.
+- [ThreeNative](https://github.com/ThreeNativeHQ/threenative-engine) — Three.js and TypeScript game framework for AI coding agents, with starter kits, six MCP servers and playtests where the agent plays the real build and asserts game state. Free (MIT).
 
 ### Top Open-Weight Coding Models
 
