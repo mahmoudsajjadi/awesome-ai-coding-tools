@@ -105,6 +105,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Cursor](https://www.cursor.com/) — The most widely adopted AI-native editor. A fork of VS Code with instant codebase indexing, multi-file edits (Composer), and inline terminal error fixing.
 - [Google Jules](https://jules.google/) — Asynchronous GitHub agent that clones repositories in cloud sandboxes, navigates issues, runs test suites, and opens verified pull requests autonomously.
 - [Kiro](https://kiro.dev/) — Next-generation agentic IDE featuring real-time collaborative agents and multi-file intent parsing.
+- [Kyboro](https://www.kyboro.com/) — Autonomous AI coding platform (Desktop App, Chrome Extension, Web, and API) combining dual-process System 1/System 2 reasoning, runtime metacognition (loop detection and strategy switching), Socratic pre-action filtering, and terminal, browser, and native GUI execution with GroundTruth verification.
 - [PearAI](https://trypear.ai/) — Open-source alternative to Cursor built on VS Code with transparent model routing and customizable backends.
 - [Trae](https://www.trae.ai/) — Adaptive AI-powered IDE by ByteDance featuring Claude 3.5 Sonnet / GPT-4o integration, workspace-wide context indexing, and agentic code transformation.
 - [Verboo Code](https://github.com/verbeux-ai/verboo-code-v2) — MIT-licensed Tauri desktop coding agent for local project workspaces. Model inference uses a Verboo account and cloud-hosted models.
