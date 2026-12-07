@@ -164,6 +164,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Sqwakie](https://sqwakie.si/) — Live dashboard and peer-to-peer CLI/MCP messaging for Claude Code and Codex agents across a team's machines, with project kanbans agents can start, review, and finish. Free for 2 people; FSL-1.1-ALv2 (source-available).
 - [Valo](https://getvalo.dev) — Desktop workspace that runs Claude Code, Codex and local Ollama models side by side on Windows, macOS and Linux, with per-tool permissions. Closed source with a free plan.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) — Kanban board dashboard to plan, dispatch, monitor, and review tasks across multiple agent CLIs.
+- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_mahsajjadi) — Hosted Linux (XFCE) desktop in the browser with Claude Code, Codex CLI and Gemini CLI preinstalled; tmux sessions keep several agents running after you disconnect. Closed-source paid service with a 6-hour free trial; no local LLM support.
 
 ### Model Context Protocol (MCP) Servers for Coding
 
