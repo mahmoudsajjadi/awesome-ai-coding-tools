@@ -164,7 +164,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Sqwakie](https://sqwakie.si/) — Live dashboard and peer-to-peer CLI/MCP messaging for Claude Code and Codex agents across a team's machines, with project kanbans agents can start, review, and finish. Free for 2 people; FSL-1.1-ALv2 (source-available).
 - [Valo](https://getvalo.dev) — Desktop workspace that runs Claude Code, Codex and local Ollama models side by side on Windows, macOS and Linux, with per-tool permissions. Closed source with a free plan.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) — Kanban board dashboard to plan, dispatch, monitor, and review tasks across multiple agent CLIs.
-- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_mahsajjadi) — Hosted Windows desktop (Windows Server 2022) in the browser, one personal Windows account per user, with Claude Code, Codex, Cursor and VS Code preinstalled; run several agents side by side in separate terminal windows, and the desktop stays as you left it after you close the tab. Closed-source paid service with a 6-hour free trial, then hour packs or a monthly plan; no local LLM support.
+- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html) — Hosted Windows desktop (Windows Server 2022) in the browser, one personal Windows account per user, with Claude Code, Codex, Cursor and VS Code preinstalled; run several agents side by side in separate terminal windows, and the desktop stays as you left it after you close the tab. Closed-source paid service with a 6-hour free trial, then hour packs or a monthly plan; no local LLM support.
 
 ### Model Context Protocol (MCP) Servers for Coding
 
@@ -209,6 +209,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Automated Testing, QA & Code Review
 
+- [AI Lint](https://ai-lint.dosaygo.com/) - Agent instruction rules and checklists for code review and engineering quality; the free edition is for personal use, with paid packs for commercial use; local model support depends on the agent.
 - [agent-qa](https://vostride.com) — CLI and MCP agent for natural-language Web, Android and iOS testing, with persistent memory and validated self-improvement. Supports local models through OpenAI-compatible endpoints.
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Free MIT-licensed Claude Code plugin for website QA. It checks broken links, redirects, crawlability, and page metadata, and can write JSON-LD to source files.
 - [code-review-graph](https://github.com/tirth8205/code-review-graph) — Local-first code intelligence graph for MCP and CLI that builds a persistent codebase map so AI coding tools read only relevant context during reviews.
