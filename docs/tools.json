@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 98,
+  "toolCount": 100,
   "tools": [
     {
       "name": "Antigravity",
@@ -652,6 +652,18 @@
       "source": "https://github.com/BloopAI/vibe-kanban"
     },
     {
+      "name": "Yunqi Remote Dev Desktop",
+      "url": "https://m.mingfeng-mall.xyz/rd.html",
+      "category": "Running Agents in Parallel",
+      "description": "Hosted Windows desktop (Windows Server 2022) in the browser, one personal Windows account per user, with Claude Code, Codex, Cursor and VS Code preinstalled; run several agents side by side in separate terminal windows, and the desktop stays as you left it after you close the tab. Closed-source paid service with a 6-hour free trial, then hour packs or a monthly plan; no local LLM support.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://m.mingfeng-mall.xyz/rd.html"
+    },
+    {
       "name": "BrowserTools MCP",
       "url": "https://github.com/AgentDeskAI/browser-tools-mcp",
       "category": "Model Context Protocol (MCP) Servers for Coding",
@@ -1034,6 +1046,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "name": "AI Lint",
+      "url": "https://ai-lint.dosaygo.com/",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Agent instruction rules and checklists for code review and engineering quality; the free edition is for personal use, with paid packs for commercial use; local model support depends on the agent.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Personal use free / commercial paid",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://ai-lint.dosaygo.com/"
     },
     {
       "name": "agent-qa",
