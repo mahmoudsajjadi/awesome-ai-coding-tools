@@ -1037,7 +1037,7 @@
     },
     {
       "name": "AI Lint",
-      "url": "https://ai-lint.dosaygo.com/go/int-mahmoudsajjadi-awesome-ai-coding-tools?to=apps",
+      "url": "https://ai-lint.dosaygo.com/",
       "category": "Automated Testing, QA & Code Review",
       "description": "Agent instruction rules and checklists for code review and engineering quality; the free edition is for personal use, with paid packs for commercial use; local model support depends on the agent.",
       "open_source": false,
