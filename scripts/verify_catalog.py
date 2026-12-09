@@ -41,6 +41,7 @@ TOOL_METADATA = {
     "Codex Desk": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/blucca/codex-desk"},
     "DeepSeek-Reasonix": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/esengine/DeepSeek-Reasonix"},
     "jcode": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/1jehuang/jcode"},
+    "ProPR": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/integry/propr"},
     "Paradev": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/ParadevAI/Paradev"},
     "ruflo": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/ruvnet/ruflo"},
     "Antigravity": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://antigravity.google"},
