@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 101,
+  "toolCount": 102,
   "tools": [
     {
       "name": "Antigravity",
@@ -686,6 +686,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/AgentDeskAI/browser-tools-mcp"
+    },
+    {
+      "name": "Buddy MCP Server",
+      "url": "https://buddy.works/docs/ai-agents/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "MCP server that lets AI agents run and control CI/CD pipelines, deploy applications to selected environments, create and manage Sandboxes, and read build logs in Buddy.Works. Available remotely as a server at `https://mcp.buddy.works/mcp` with OAuth or Personal Access Token authorization. Also available locally through `bdy mcp`. Works with local LLMs depending on the MCP client. Paid, with a 14-day trial.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://buddy.works/docs/ai-agents/mcp"
     },
     {
       "name": "call-me",

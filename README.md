@@ -170,6 +170,7 @@ Use these questions to narrow down the right tool for your setup:
 ### Model Context Protocol (MCP) Servers for Coding
 
 - [BrowserTools MCP](https://github.com/AgentDeskAI/browser-tools-mcp) — Provides agents with headful/headless browser interaction, console error capture, and network inspection capabilities.
+- [Buddy MCP Server](https://buddy.works/docs/ai-agents/mcp) — MCP server that lets AI agents run and control CI/CD pipelines, deploy applications to selected environments, create and manage Sandboxes, and read build logs in Buddy.Works. Available remotely as a server at `https://mcp.buddy.works/mcp` with OAuth or Personal Access Token authorization. Also available locally through `bdy mcp`. Works with local LLMs depending on the MCP client. Paid, with a 14-day trial.
 - [call-me](https://github.com/radres/call-me) — Hosted remote MCP server (Streamable HTTP, plus mobile companion app) that lets a coding agent ring your phone or text you for human-in-the-loop decisions.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Official Chrome DevTools MCP server enabling coding agents to inspect DOM, console logs, network requests, and browser state.
 - [Cloud Alter Ego](https://cloudalterego.cafeboon.com) — Remote MCP connector that logs AI chat questions and shares rules and work history across Claude, ChatGPT, Gemini, and other MCP clients, stored as plain files in your own cloud storage. Free / freemium.
