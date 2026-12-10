@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 101,
+  "toolCount": 102,
   "tools": [
     {
       "name": "Antigravity",
@@ -830,6 +830,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/kitedotnew/kite-agent-plugins"
+    },
+    {
+      "name": "Mint Modeler MCP",
+      "url": "https://mcp.mint.gg/docs",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`, OAuth 2.1, official MCP Registry `gg.mint.mcp/mcp`) letting coding agents generate, inspect, and download 3D GLB assets and browse 8,500+ free CC0 1.0 3D models (pairs with MIT-licensed [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)).",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://mcp.mint.gg/docs"
     },
     {
       "name": "Oh My Android",
