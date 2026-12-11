@@ -1,6 +1,24 @@
 # Awesome AI Coding Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/pr-validation.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/pr-validation.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: MIT & CC0](https://img.shields.io/badge/License-MIT_%26_CC0-yellow.svg)](LICENSE)
 
-A curated catalog of verified AI coding assistants, autonomous software engineering agents, open-weight foundation models, and Model Context Protocol (MCP) servers. Maintained by [Mahmoud Sajjadi](https://github.com/mahmoudsajjadi).
+**Find the right AI coding tool for your workflow, budget, and hardware.**  
+An open-source decision guide for comparing AI coding assistants, autonomous agents, AI-powered IDEs, local LLMs, and MCP servers—maintained by [Mahmoud Sajjadi](https://github.com/mahmoudsajjadi).
+
+- 🎯 **[Find your ideal AI coding stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)** — Interactive GPU VRAM & stack calculator based on your hardware, privacy posture, and workflow.
+- 📊 **[Compare AI coding tools](docs/TOOL_DECISION_MATRIX.md)** — Side-by-side pricing, licensing, privacy, and local model support across 95+ verified tools.
+- 💻 **[Run AI coding models locally](docs/HARDWARE_GUIDE.md)** — Exact VRAM sizing formulas (8 GB to 32 GB+ GPUs) for private, offline coding.
+- 🔍 **[Search the full catalog](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)** — Filterable database of verified tools, open-weight models, and MCP servers.
+
+### Quick Tool Comparison
+
+| Tool | Interface | Open Source | Local Models | Best For |
+|---|---|---|---|---|
+| **[Claude Code](https://code.claude.com/docs)** | Terminal | No | No | Autonomous multi-file refactors & bash workflows |
+| **[Cursor](https://www.cursor.com/)** | Editor | No | Partial | All-in-one AI-native VS Code fork |
+| **[Aider](https://github.com/paul-gauthier/aider)** | Terminal | Yes | Yes (Ollama/vLLM) | Git-integrated pair programming & atomic diffs |
+| **[OpenCode](https://github.com/anomalyco/opencode)** | Terminal | Yes | Yes | Provider-agnostic open-source agent harness |
+| **[Continue.dev](https://github.com/continuedev/continue)** | Extension / CLI | Yes | Yes (Ollama/LM Studio) | Keeping your existing VS Code or JetBrains setup |
+
+> ⭐ **If this resource saves you time, consider starring the repository so you can find it again.**
 
 ---
 
