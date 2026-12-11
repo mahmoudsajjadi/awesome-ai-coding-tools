@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 102,
+  "toolCount": 105,
   "tools": [
     {
       "name": "Antigravity",
@@ -854,6 +854,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/Frank-Masciopinto/ironheights"
+    },
+    {
+      "name": "Keenable MCP",
+      "url": "https://github.com/keenableai/keenable-mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted MCP server (Streamable HTTP at `https://api.keenable.ai/mcp`, API key via `X-API-Key`) that gives coding agents live web search and page fetch as clean markdown for documentation lookups and research; MIT-licensed repo that also ships an `npx -y @keenable/mcp` stdio bridge. Works with local LLMs depending on the MCP client. Freemium: 100K requests/month free.",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://github.com/keenableai/keenable-mcp"
     },
     {
       "name": "Kite (kite.new)",
