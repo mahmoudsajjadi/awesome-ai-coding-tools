@@ -170,6 +170,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Model Context Protocol (MCP) Servers for Coding
 
+- [500Toolbox](https://www.500toolbox.com/api/mcp) - Hosted remote MCP server (`https://api.500toolbox.com/api/v1/mcp`, Bearer API key auth) giving Claude, Cursor and VS Code agents 30 tools for testing and debugging web work, including HTTP requests, DNS and SSL checks, broken link checks, web scraping, screenshots, PDF and image conversion, hashing and QR codes. Free 100 credits per month plus 200 welcome credits, then pay per successful call with no subscription. Works with local LLMs depending on the MCP client.
 - [BrowserTools MCP](https://github.com/AgentDeskAI/browser-tools-mcp) — Provides agents with headful/headless browser interaction, console error capture, and network inspection capabilities.
 - [Buddy MCP Server](https://buddy.works/docs/ai-agents/mcp) — MCP server that lets AI agents run and control CI/CD pipelines, deploy applications to selected environments, create and manage Sandboxes, and read build logs in Buddy.Works. Available remotely as a server at `https://mcp.buddy.works/mcp` with OAuth or Personal Access Token authorization. Also available locally through `bdy mcp`. Works with local LLMs depending on the MCP client. Paid, with a 14-day trial.
 - [call-me](https://github.com/radres/call-me) — Hosted remote MCP server (Streamable HTTP, plus mobile companion app) that lets a coding agent ring your phone or text you for human-in-the-loop decisions.
