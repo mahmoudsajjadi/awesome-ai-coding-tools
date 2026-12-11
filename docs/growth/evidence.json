@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {"name":"Aider","catalog_url":"https://github.com/paul-gauthier/aider","interface":"terminal","local_models":true,"provider":"Ollama","reviewed_on":"2026-12-11","source":"https://aider.chat/docs/llms/ollama.html","note":"Official documentation describes terminal pairing and local Ollama connectivity. No installation or telemetry test performed."},
+    {"name":"Continue.dev","catalog_url":"https://github.com/continuedev/continue","interface":"extension","local_models":true,"provider":"Ollama","reviewed_on":"2026-12-11","source":"https://docs.continue.dev/customize/model-providers/top-level/ollama","note":"Official IDE extension documentation describes an Ollama model provider. Model capabilities and privacy settings require separate review."}
+  ]
+}

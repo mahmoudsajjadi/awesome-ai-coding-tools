@@ -22,6 +22,7 @@
 Source links and verification dates are recorded metadata, not independent test results. Free clients may still incur inference fees. [Evidence policy](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/methodology.html).
 
 ⭐ [Star this repository](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep a useful reference, or [contribute a correction](CONTRIBUTING.md).
+**New:** [Find your coding stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/stack.html) · [Community hardware lab](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/hardware-lab.html) · [Contribute evidence](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/issues/new?template=evidence.yml)
 <!-- growth-v2:end -->
 
 ---

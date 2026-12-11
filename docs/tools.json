@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-11",
   "toolCount": 107,
   "tools": [
     {
@@ -12,7 +12,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://antigravity.google"
     },
     {
@@ -24,7 +29,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://www.cursor.com/"
     },
     {
@@ -36,7 +46,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://jules.google/"
     },
     {
@@ -48,7 +63,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://kiro.dev/"
     },
     {
@@ -60,7 +80,12 @@
       "pricing": "freemium",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://trypear.ai/"
     },
     {
@@ -72,7 +97,12 @@
       "pricing": "free",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://www.trae.ai/"
     },
     {
@@ -84,7 +114,12 @@
       "pricing": "paid",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/verbeux-ai/verboo-code-v2"
     },
     {
@@ -96,7 +131,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/LeulAria/volt"
     },
     {
@@ -108,7 +148,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://windsurf.com/"
     },
     {
@@ -120,7 +165,12 @@
       "pricing": "free",
       "license": "GPL-3.0 / Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://zed.dev/"
     },
     {
@@ -132,7 +182,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://codeium.com/"
     },
     {
@@ -144,7 +199,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/continuedev/continue"
     },
     {
@@ -156,7 +216,12 @@
       "pricing": "paid",
       "license": "Proprietary",
       "maintenance_status": "inactive",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://supermaven.com/"
     },
     {
@@ -168,7 +233,12 @@
       "pricing": "freemium",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/TabbyML/tabby"
     },
     {
@@ -180,7 +250,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/paul-gauthier/aider"
     },
     {
@@ -192,7 +267,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/yetone/avante.nvim"
     },
     {
@@ -204,7 +284,12 @@
       "pricing": "paid",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://code.claude.com/docs"
     },
     {
@@ -216,7 +301,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/cline/cline"
     },
     {
@@ -228,7 +318,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/blucca/codex-desk"
     },
     {
@@ -240,7 +335,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/codewhale-hq/Codewhale"
     },
     {
@@ -252,7 +352,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/openai/codex"
     },
     {
@@ -264,7 +369,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/esengine/DeepSeek-Reasonix"
     },
     {
@@ -276,7 +386,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/flisk-sh/flisk"
     },
     {
@@ -288,7 +403,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/google-gemini/gemini-cli"
     },
     {
@@ -300,7 +420,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/block/goose"
     },
     {
@@ -312,7 +437,12 @@
       "pricing": "paid",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://imagera.ai/code"
     },
     {
@@ -324,7 +454,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/1jehuang/jcode"
     },
     {
@@ -336,7 +471,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/Kilo-Org/kilocode"
     },
     {
@@ -348,7 +488,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "inactive",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/AbanteAI/archive-old-cli-mentat"
     },
     {
@@ -360,7 +505,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/Whq02/MercuryCLI"
     },
     {
@@ -372,7 +522,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/dmae97/omk"
     },
     {
@@ -384,7 +539,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/Max17190/open-max"
     },
     {
@@ -396,7 +556,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/anomalyco/opencode"
     },
     {
@@ -408,7 +573,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/openinterpreter/openinterpreter"
     },
     {
@@ -420,7 +590,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/QwenLM/qwen-code"
     },
     {
@@ -432,7 +607,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "inactive",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/RooVetGit/Roo-Code"
     },
     {
@@ -444,7 +624,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/rtk-ai/rtk"
     },
     {
@@ -456,7 +641,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/xianyu-sheng/Xenon"
     },
     {
@@ -464,11 +654,16 @@
       "url": "https://github.com/AgentsMesh/AgentsMesh",
       "category": "Running Agents in Parallel",
       "description": "Platform for scheduling and isolating multiple coding agents across distributed workstations.",
-      "open_source": true,
-      "pricing": "free",
+      "open_source": null,
+      "pricing": "unknown",
       "license": "Unknown",
-      "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/AgentsMesh/AgentsMesh"
     },
     {
@@ -480,7 +675,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/AltharIDE/althar"
     },
     {
@@ -492,7 +692,12 @@
       "pricing": "freemium",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/bivysh/bivy"
     },
     {
@@ -504,7 +709,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://carbonforge.dev/"
     },
     {
@@ -516,7 +726,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/kbwo/ccmanager"
     },
     {
@@ -528,7 +743,12 @@
       "pricing": "free",
       "license": "AGPL-3.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/smtg-ai/claude-squad"
     },
     {
@@ -540,7 +760,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/manaflow-ai/cmux"
     },
     {
@@ -552,7 +777,12 @@
       "pricing": "free",
       "license": "FSL-1.1-ALv2",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/evenworkspace/even"
     },
     {
@@ -564,7 +794,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/optimiware/kodama"
     },
     {
@@ -576,7 +811,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/receptron/mulmoterminal"
     },
     {
@@ -588,7 +828,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/stablyai/orca"
     },
     {
@@ -600,7 +845,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/Orkas-AI/Orkas"
     },
     {
@@ -612,7 +862,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/ParadevAI/Paradev"
     },
     {
@@ -624,7 +879,12 @@
       "pricing": "freemium",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/integry/propr"
     },
     {
@@ -636,7 +896,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/ruvnet/ruflo"
     },
     {
@@ -648,7 +913,12 @@
       "pricing": "freemium",
       "license": "FSL-1.1-ALv2",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://sqwakie.si/"
     },
     {
@@ -660,7 +930,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://super-agent.team/"
     },
     {
@@ -672,7 +947,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://getvalo.dev"
     },
     {
@@ -684,7 +964,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/BloopAI/vibe-kanban"
     },
     {
@@ -696,7 +981,12 @@
       "pricing": "paid",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://m.mingfeng-mall.xyz/rd.html"
     },
     {
@@ -708,7 +998,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/AgentDeskAI/browser-tools-mcp"
     },
     {
@@ -720,7 +1015,12 @@
       "pricing": "paid",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://buddy.works/docs/ai-agents/mcp"
     },
     {
@@ -732,7 +1032,12 @@
       "pricing": "paid",
       "license": "MIT (Client) / Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/radres/call-me"
     },
     {
@@ -744,7 +1049,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
     },
     {
@@ -756,7 +1066,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://cloudalterego.cafeboon.com"
     },
     {
@@ -768,7 +1083,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/DeusData/codebase-memory-mcp"
     },
     {
@@ -780,7 +1100,12 @@
       "pricing": "freemium",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/upstash/context7"
     },
     {
@@ -792,7 +1117,12 @@
       "pricing": "freemium",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/getremcp/docsy-plugin"
     },
     {
@@ -804,7 +1134,12 @@
       "pricing": "freemium",
       "license": "Apache-2.0 / BSL-1.1",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/AndrewDryga/emisar"
     },
     {
@@ -816,7 +1151,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/git"
     },
     {
@@ -828,7 +1168,12 @@
       "pricing": "freemium",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/geonodecom/mcp"
     },
     {
@@ -840,7 +1185,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/github"
     },
     {
@@ -852,7 +1202,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/Frank-Masciopinto/ironheights"
     },
     {
@@ -864,7 +1219,12 @@
       "pricing": "freemium",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/keenableai/keenable-mcp"
     },
     {
@@ -876,7 +1236,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/kitedotnew/kite-agent-plugins"
     },
     {
@@ -888,7 +1253,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://mcp.mint.gg/docs"
     },
     {
@@ -900,7 +1270,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/ateymoori/oh-my-android"
     },
     {
@@ -912,7 +1287,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres"
     },
     {
@@ -924,7 +1304,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/getremcp/remcp"
     },
     {
@@ -936,7 +1321,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/oraios/serena"
     },
     {
@@ -948,7 +1338,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -960,7 +1355,12 @@
       "pricing": "freemium",
       "license": "AGPL-3.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://myzaru.com/"
     },
     {
@@ -972,7 +1372,12 @@
       "pricing": "paid",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://taskhold.com/"
     },
     {
@@ -984,7 +1389,12 @@
       "pricing": "free",
       "license": "Mistral Non-Production / Commercial",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "Mistral Non-Production / Commercial",
       "source": "https://mistral.ai/news/codestral/"
     },
     {
@@ -996,7 +1406,12 @@
       "pricing": "free",
       "license": "DeepSeek / MIT",
       "maintenance_status": "slow",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "DeepSeek / MIT",
       "source": "https://github.com/deepseek-ai/DeepSeek-Coder-V2"
     },
     {
@@ -1008,7 +1423,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "MIT",
       "source": "https://github.com/deepseek-ai/DeepSeek-V3"
     },
     {
@@ -1020,7 +1440,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "Apache-2.0",
       "source": "https://mistral.ai/news/devstral-2/"
     },
     {
@@ -1032,7 +1457,12 @@
       "pricing": "free",
       "license": "Llama Community License",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "Llama Community License",
       "source": "https://github.com/meta-llama/llama"
     },
     {
@@ -1044,7 +1474,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "Apache-2.0",
       "source": "https://github.com/QwenLM/Qwen2.5-Coder"
     },
     {
@@ -1056,7 +1491,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "Apache-2.0",
       "source": "https://github.com/QwenLM/Qwen3-Coder"
     },
     {
@@ -1068,7 +1508,12 @@
       "pricing": "free",
       "license": "BigCode OpenRAIL-M",
       "maintenance_status": "slow",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "model",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": "BigCode OpenRAIL-M",
       "source": "https://github.com/bigcode-project/starcoder2"
     },
     {
@@ -1080,7 +1525,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/ggerganov/llama.cpp"
     },
     {
@@ -1092,7 +1542,12 @@
       "pricing": "free",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://lmstudio.ai/"
     },
     {
@@ -1104,7 +1559,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://ollama.com/"
     },
     {
@@ -1116,7 +1576,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://outlier.host/"
     },
     {
@@ -1128,7 +1593,12 @@
       "pricing": "free",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/vllm-project/vllm"
     },
     {
@@ -1140,7 +1610,12 @@
       "pricing": "freemium",
       "license": "Personal use free / commercial paid",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://ai-lint.dosaygo.com/"
     },
     {
@@ -1152,7 +1627,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://vostride.com"
     },
     {
@@ -1164,7 +1644,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
     },
     {
@@ -1176,7 +1661,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/tirth8205/code-review-graph"
     },
     {
@@ -1188,7 +1678,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://coderabbit.ai/"
     },
     {
@@ -1200,7 +1695,12 @@
       "pricing": "free",
       "license": "AGPL-3.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/Codium-ai/cover-agent"
     },
     {
@@ -1212,7 +1712,12 @@
       "pricing": "paid",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://enhanciar.in"
     },
     {
@@ -1224,7 +1729,12 @@
       "pricing": "freemium",
       "license": "Apache-2.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/keploy/keploy"
     },
     {
@@ -1236,7 +1746,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://www.qodo.ai/"
     },
     {
@@ -1248,7 +1763,12 @@
       "pricing": "freemium",
       "license": "Proprietary",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://semgrep.dev/"
     },
     {
@@ -1260,7 +1780,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/All-Hands-AI/OpenHands"
     },
     {
@@ -1272,7 +1797,12 @@
       "pricing": "freemium",
       "license": "AGPL-3.0",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/orbi-build/orbi"
     },
     {
@@ -1284,7 +1814,12 @@
       "pricing": "free",
       "license": "MIT",
       "maintenance_status": "active",
-      "last_verified": "2026-11-09",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
       "source": "https://github.com/princeton-nlp/SWE-agent"
     }
   ]

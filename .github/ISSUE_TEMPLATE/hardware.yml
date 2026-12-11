@@ -1,0 +1,35 @@
+name: Hardware measurement
+description: Submit reproducible local model GPU measurements
+title: "[Hardware] "
+body:
+  - type: markdown
+    attributes:
+      value: "Submit actual measurements only. Remove private paths, tokens, proprietary prompts and identifying hardware serials."
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Hardware and model configuration
+      description: GPU, driver, VRAM, OS, exact model revision, quantization, runtime version, configured context and actual tokens if available, warm/cold state.
+    validations:
+      required: true
+  - type: textarea
+    id: workload
+    attributes:
+      label: Reproduction procedure
+      description: Non-sensitive workload and exact settings, measurement interval, idle baseline procedure and competing workloads.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Raw results and limitations
+      description: Attach sanitized samples.csv and result.json, or link to public evidence. Include repeats and observed limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Review checklist
+      options:
+        - label: These are real observations, and I have removed sensitive information.
+          required: true
