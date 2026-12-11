@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 102,
+  "toolCount": 103,
   "tools": [
     {
       "name": "Antigravity",
@@ -686,6 +686,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://m.mingfeng-mall.xyz/rd.html"
+    },
+    {
+      "name": "500Toolbox",
+      "url": "https://www.500toolbox.com/api/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP server (`https://api.500toolbox.com/api/v1/mcp`, Bearer API key auth) giving Claude, Cursor and VS Code agents 30 tools for testing and debugging web work, including HTTP requests, DNS and SSL checks, broken link checks, web scraping, screenshots, PDF and image conversion, hashing and QR codes. Free 100 credits per month plus 200 welcome credits, then pay per successful call with no subscription. Works with local LLMs depending on the MCP client.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": "2026-12-11",
+      "source": "https://www.500toolbox.com/api/mcp"
     },
     {
       "name": "BrowserTools MCP",
