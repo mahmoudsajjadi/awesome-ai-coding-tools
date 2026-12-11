@@ -24,7 +24,9 @@ def validate(d):
             seen.add(name.casefold().strip())
         for k in ['url','source']:
             if not safe_url(t.get(k)): errors.append(f'{label}: invalid {k}')
-        if type(t.get('open_source')) is not bool: errors.append(f'{label}: open_source must be boolean')
+        if t.get('open_source') is not None and type(t['open_source']) is not bool: errors.append(f'{label}: open_source must be boolean or null')
+        if t.get('last_verified') is None:
+            warnings.append(f'{label}: verification date unknown'); continue
         try:
             date=dt.date.fromisoformat(t.get('last_verified','')); age=(dt.date.today()-date).days
             if age<0: errors.append(f'{label}: verification date in future')
@@ -32,7 +34,7 @@ def validate(d):
         except (ValueError,TypeError): errors.append(f'{label}: invalid verification date')
     return errors,warnings
 
-def esc(x):return html.escape(str(x),quote=True)
+def esc(x):return html.escape(str(x) if x is not None else "Unknown",quote=True)
 def page(slug,title,intro,body):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | AI Coding Tools</title><meta name="description" content="{esc(intro)}"><link rel="canonical" href="{BASE}growth/{slug}.html"><link rel="stylesheet" href="style.css"></head><body><main class="wrap section"><p><a href="../">← AI Coding Tools</a></p><h1>{esc(title)}</h1><p>{esc(intro)}</p>{body}<p><a href="../#catalog">Interactive comparison</a> · <a href="../#calculator">Memory calculator</a> · <a href="https://github.com/mahmoudsajjadi/awesome-ai-coding-tools">Star or contribute on GitHub</a></p></main></body></html>\n'''
 
@@ -48,7 +50,7 @@ def outputs(d):
     for slug,title,intro,pred in specs:pages[OUT/f'{slug}.html']=page(slug,title,intro,listing([t for t in active if pred(t)]))
     pages[OUT/'all-tools.html']=page('all-tools','AI coding tools catalog','Full source-linked catalog, including inactive and slow-maintenance entries. Recorded metadata is not independent verification.',listing(d['tools'],'catalog'))
     pages[OUT/'methodology.html']=page('methodology','Evidence and verification','What the catalog does and does not establish.','<section class="panel"><h2>Evidence policy</h2><p>Source links and recorded verification dates are catalog metadata, not proof of independent testing. Open-source clients may use paid remote models. A local model does not guarantee all telemetry is disabled. Benchmark results require exact agent, model, version, dataset and configuration. Submit corrections with primary sources.</p></section>')
-    urls=[BASE]+[BASE+'growth/'+p.name for p in pages];pages[DOCS/'growth-sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{esc(u)}</loc></url>\n' for u in urls)+'</urlset>\n'
+    urls=[BASE]+[BASE+'growth/'+p.name for p in pages]+[BASE+'growth/stack.html',BASE+'growth/hardware-lab.html'];pages[DOCS/'growth-sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{esc(u)}</loc></url>\n' for u in urls)+'</urlset>\n'
     return pages
 
 def main():

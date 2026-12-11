@@ -151,23 +151,22 @@ def verify_and_sync():
                         desc = m.group(3).strip()
                         
                         meta = TOOL_METADATA.get(name, {})
-                        # fallback matching
-                        if not meta:
-                            for k, v in TOOL_METADATA.items():
-                                if k.lower() in name.lower() or name.lower() in k.lower():
-                                    meta = v
-                                    break
                                     
                         extracted.append({
                             'name': name,
                             'url': url,
                             'category': cat,
                             'description': desc,
-                            'open_source': meta.get('open_source', 'github.com' in url),
-                            'pricing': meta.get('pricing', 'free'),
+                            'open_source': meta.get('open_source', None),
+                            'pricing': meta.get('pricing', 'unknown'),
                             'license': meta.get('license', 'Unknown'),
-                            'maintenance_status': meta.get('maintenance_status', 'active'),
-                            'last_verified': '2026-11-09',
+                            'maintenance_status': meta.get('maintenance_status', 'unknown'),
+                            'last_verified': meta.get('last_verified'),
+                            'metadata_origin': 'explicit catalog metadata' if meta else 'unknown',
+                            'artifact_kind': 'model' if 'Open-Weight' in cat else 'tool',
+                            'inference_pricing': 'unknown',
+                            'client_pricing': 'unknown',
+                            'model_license': meta.get('license') if 'Open-Weight' in cat else None,
                             'source': meta.get('source', url)
                         })
 
@@ -184,7 +183,7 @@ def verify_and_sync():
     # Sync tools.json
     payload = {
         'schemaVersion': 2,
-        'lastUpdated': '2026-11-09',
+        'lastUpdated': datetime.now(timezone.utc).date().isoformat(),
         'toolCount': len(extracted),
         'tools': extracted
     }
