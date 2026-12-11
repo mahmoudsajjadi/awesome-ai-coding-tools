@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 106,
+  "toolCount": 107,
   "tools": [
     {
       "name": "Antigravity",
@@ -950,6 +950,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/tonydzi/sqlite-graph-memory"
+    },
+    {
+      "name": "Zaru",
+      "url": "https://myzaru.com/",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP gateway (Streamable HTTP, OAuth or Bearer API key) that gives Claude Code, Cursor, Windsurf, VS Code and Gemini CLI one endpoint for GitHub and Carbon Forge, with per-key tool profiles and GitHub pushes and merges held for approval in Zaru Web. An MCP server, not a model, so local-LLM support depends on the client; free plan, gateway server AGPL-3.0. Docs: https://myzaru.com/guides/one-endpoint-for-every-tool.",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "AGPL-3.0",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://myzaru.com/"
     },
     {
       "name": "Taskhold",
