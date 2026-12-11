@@ -185,6 +185,7 @@ def verify_and_sync():
     }
     with open(TOOLS_JSON, 'w', encoding='utf-8') as f:
         json.dump(payload, f, indent=2)
+        print(file=f)  # end the file with a newline
     print(f'Synchronized {TOOLS_JSON} successfully.')
 
 if __name__ == '__main__':
