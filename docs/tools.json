@@ -652,6 +652,18 @@
       "source": "https://sqwakie.si/"
     },
     {
+      "name": "Super Agent",
+      "url": "https://super-agent.team/",
+      "category": "Running Agents in Parallel",
+      "description": "Desktop app for macOS and Windows that runs Claude Code or Codex across your own computers, takes tasks from a browser (including on your phone), and gives each bot its own approval level for file edits and commands. No local model support; closed source with a free plan (Pro $14.90/month).",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://super-agent.team/"
+    },
+    {
       "name": "Valo",
       "url": "https://getvalo.dev",
       "category": "Running Agents in Parallel",
