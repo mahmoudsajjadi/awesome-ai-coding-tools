@@ -1,24 +1,28 @@
-# Awesome AI Coding Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/pr-validation.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/pr-validation.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: MIT & CC0](https://img.shields.io/badge/License-MIT_%26_CC0-yellow.svg)](LICENSE)
+# Awesome AI Coding Tools
 
-**Find the right AI coding tool for your workflow, budget, and hardware.**  
-An open-source decision guide for comparing AI coding assistants, autonomous agents, AI-powered IDEs, local LLMs, and MCP servers—maintained by [Mahmoud Sajjadi](https://github.com/mahmoudsajjadi).
+<!-- growth-v2:start -->
+[![Compare AI coding tools, estimate GPU memory, and build your next coding stack](assets/decision-guide-v2.svg)](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)
 
-- 🎯 **[Find your ideal AI coding stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)** — Interactive GPU VRAM & stack calculator based on your hardware, privacy posture, and workflow.
-- 📊 **[Compare AI coding tools](docs/TOOL_DECISION_MATRIX.md)** — Side-by-side pricing, licensing, privacy, and local model support across 95+ verified tools.
-- 💻 **[Run AI coding models locally](docs/HARDWARE_GUIDE.md)** — Exact VRAM sizing formulas (8 GB to 32 GB+ GPUs) for private, offline coding.
-- 🔍 **[Search the full catalog](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)** — Filterable database of verified tools, open-weight models, and MCP servers.
+[![Catalog checks](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md) [![License](https://img.shields.io/badge/License-MIT%20%26%20CC0-blue)](LICENSE)
 
-### Quick Tool Comparison
+**Choose an AI coding tool that fits your workflow, budget and hardware.** Compare source-linked catalog entries, estimate local model memory, and explore practical setup guides. No account required.
 
-| Tool | Interface | Open Source | Local Models | Best For |
-|---|---|---|---|---|
-| **[Claude Code](https://code.claude.com/docs)** | Terminal | No | No | Autonomous multi-file refactors & bash workflows |
-| **[Cursor](https://www.cursor.com/)** | Editor | No | Partial | All-in-one AI-native VS Code fork |
-| **[Aider](https://github.com/paul-gauthier/aider)** | Terminal | Yes | Yes (Ollama/vLLM) | Git-integrated pair programming & atomic diffs |
-| **[OpenCode](https://github.com/anomalyco/opencode)** | Terminal | Yes | Yes | Provider-agnostic open-source agent harness |
-| **[Continue.dev](https://github.com/continuedev/continue)** | Extension / CLI | Yes | Yes (Ollama/LM Studio) | Keeping your existing VS Code or JetBrains setup |
+[**Open interactive comparison**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog) · [**GPU memory calculator**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) · [**Coding cost calculator**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost)
 
-> ⭐ **If this resource saves you time, consider starring the repository so you can find it again.**
+## Start here
+
+| I want to… | Go to |
+| --- | --- |
+| Compare editors, terminal agents and models | [Interactive catalog](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog) |
+| Find open-source or free-labeled options | [Open-source list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/open-source.html) · [Free-labeled list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/free-tools.html) |
+| Estimate local model memory | [GPU calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) · [Hardware guide](docs/HARDWARE_GUIDE.md) |
+| Compare monthly costs | [Cost calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost) |
+| Reuse a configuration | [Configuration vault](configs/) |
+
+Source links and verification dates are recorded metadata, not independent test results. Free clients may still incur inference fees. [Evidence policy](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/methodology.html).
+
+⭐ [Star this repository](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep a useful reference, or [contribute a correction](CONTRIBUTING.md).
+<!-- growth-v2:end -->
 
 ---
 
