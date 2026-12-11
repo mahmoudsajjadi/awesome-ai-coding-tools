@@ -1,0 +1,21 @@
+name: Catalog and website quality
+on:
+  pull_request:
+    paths: ['docs/**', 'scripts/growth/**', '.github/workflows/growth-quality.yml']
+  push:
+    branches: [main]
+    paths: ['docs/**', 'scripts/growth/**', '.github/workflows/growth-quality.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/growth/build.py --check
+      - run: python -m unittest discover -s scripts/growth -p 'test_*.py'
+      - run: node --check docs/growth/app.js
