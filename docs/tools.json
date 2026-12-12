@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-11",
-  "toolCount": 107,
+  "lastUpdated": "2026-12-12",
+  "toolCount": 108,
   "tools": [
     {
       "name": "Antigravity",
@@ -1260,6 +1260,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://mcp.mint.gg/docs"
+    },
+    {
+      "name": "money-web-tools-mcp",
+      "url": "https://github.com/mheci/money-web-tools-mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Zero-dependency stdio MCP server for [money-web-tools-api](https://money-web-tools-api.cf-fc2.workers.dev) giving coding agents HTML table/key-value extraction, semantic page diffing, and structure-aware RAG chunking. Works with local LLMs depending on the MCP client. Freemium: free demo preview (`X-Demo-Preview: true`) or $0.005 USDC/call on Base via x402.",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/mheci/money-web-tools-mcp"
     },
     {
       "name": "Oh My Android",
