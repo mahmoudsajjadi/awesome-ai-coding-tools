@@ -25,6 +25,7 @@ CATEGORIES = [
 TOOL_METADATA = {
     "Mint Modeler MCP": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcp.mint.gg/docs"},
     "AI Lint": {"open_source": False, "pricing": "freemium", "license": "Personal use free / commercial paid", "maintenance_status": "active", "source": "https://ai-lint.dosaygo.com/"},
+    "Claude Agent Safety Hooks": {"open_source": True, "pricing": "freemium", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/mheci/claude-agent-safety-hooks"},
     "Taskhold": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://taskhold.com/"},
     "Buddy MCP Server": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://buddy.works/docs/ai-agents/mcp"},
     "Keenable MCP": {"open_source": True, "pricing": "freemium", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/keenableai/keenable-mcp"},

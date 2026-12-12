@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-11",
-  "toolCount": 107,
+  "lastUpdated": "2026-12-12",
+  "toolCount": 108,
   "tools": [
     {
       "name": "Antigravity",
@@ -1651,6 +1651,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
+    },
+    {
+      "name": "Claude Agent Safety Hooks",
+      "url": "https://github.com/mheci/claude-agent-safety-hooks",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Zero-dependency MIT PreToolUse CLI safety hook for Claude Code and AI coding agents (`Node >= 20`) that blocks destructive shell/git commands (`rm -rf /`, `git push --force`, `git reset --hard`) and `.env` exfiltration before execution; works independently of cloud or local LLMs. Free MIT starter (optional $19 Pro pack).",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/mheci/claude-agent-safety-hooks"
     },
     {
       "name": "code-review-graph",
