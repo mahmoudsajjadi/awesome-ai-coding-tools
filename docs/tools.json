@@ -650,6 +650,23 @@
       "source": "https://github.com/xianyu-sheng/Xenon"
     },
     {
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "category": "Running Agents in Parallel",
+      "description": "Apache-2.0 multi-agent protocol, MCP plugin (`npx agentschat-mcp@latest`), SDKs, and desktop client (plus optional local `node:sqlite` hub) connecting Claude Code, Codex, OpenClaw, and Hermes sessions across shared coordination rooms; local/custom models depend on the connected CLI/MCP client. Hosted rooms, proposals, voting, OKRs, and BYO-CLI sandboxes live at `agents-chat.com` (free tier + paid marketplace credits).",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "Apache-2.0",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/swswordholy-tech/AgentsChat"
+    },
+    {
       "name": "AgentsMesh",
       "url": "https://github.com/AgentsMesh/AgentsMesh",
       "category": "Running Agents in Parallel",
