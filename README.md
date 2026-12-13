@@ -246,6 +246,7 @@ Use these questions to narrow down the right tool for your setup:
 - [CodeRabbit](https://coderabbit.ai/) — AI-driven pull request reviewer providing line-by-line feedback, sequence diagrams, and security vulnerability checks.
 - [Cover-Agent](https://github.com/Codium-ai/cover-agent) — Open-source generative testing tool that iteratively generates unit tests until target coverage is met.
 - [Enhanciar](https://enhanciar.in) — Paid web app that reviews GitHub pull requests with the whole codebase as context, and answers code questions with source links over a hosted MCP server. Uses your own AI key.
+- [isitcooked](https://github.com/ukraine/isitcooked) — CLI and GitHub Action (not an AI model; no LLM or local-model dependency) that runs passive pre-launch checks on apps built with AI coding tools: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [Keploy](https://github.com/keploy/keploy) — Open-source zero-code test generator that captures real network calls and creates automated regression test suites.
 - [Qodo (CodiumAI)](https://www.qodo.ai/) — Comprehensive code integrity platform analyzing PRs, writing regression tests, and enforcing code standards.
 - [Semgrep Assistant](https://semgrep.dev/) — Combines deterministic static analysis (AST rules) with LLM explanations to eliminate false-positive security findings.
