@@ -39,6 +39,7 @@ TOOL_METADATA = {
     "Althar": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/AltharIDE/althar"},
     "Zaru": {"open_source": True, "pricing": "freemium", "license": "AGPL-3.0", "maintenance_status": "active", "source": "https://myzaru.com/"},
     "Emisar": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0 / BSL-1.1", "maintenance_status": "active", "source": "https://github.com/AndrewDryga/emisar"},
+    "free-llm-api-hub-mcp": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp"},
     "Yunqi Remote Dev Desktop": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://m.mingfeng-mall.xyz/rd.html"},
     "Open Interpreter": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/openinterpreter/openinterpreter"},
     "Codewhale": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/codewhale-hq/Codewhale"},

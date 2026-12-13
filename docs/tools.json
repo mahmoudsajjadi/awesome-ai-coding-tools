@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-11",
-  "toolCount": 107,
+  "lastUpdated": "2026-12-13",
+  "toolCount": 108,
   "tools": [
     {
       "name": "Antigravity",
@@ -1158,6 +1158,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/git"
+    },
+    {
+      "name": "free-llm-api-hub-mcp",
+      "url": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Local stdio MCP server (`npx -y free-llm-api-hub-mcp@0.2.1`) that lets Claude Code, Cursor or any MCP client look up free LLM API tiers, their limits and terms, and the OpenAI-compatible base URL to configure. Free, MIT.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp"
     },
     {
       "name": "Geonode MCP Server",
