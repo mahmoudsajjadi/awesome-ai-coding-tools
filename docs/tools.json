@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-13",
-  "toolCount": 108,
+  "toolCount": 111,
   "tools": [
     {
       "name": "Antigravity",
@@ -1294,6 +1294,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/kitedotnew/kite-agent-plugins"
+    },
+    {
+      "name": "Kunavo MCP",
+      "url": "https://github.com/cooldk/kunavo-mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "MIT-licensed MCP server (local stdio or Streamable HTTP) for debugging model IDs, valid resolutions, supported video durations, and asynchronous task status against a hosted API (no local LLM backend; free discovery/status lookups, prepaid inference/media generation).",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/cooldk/kunavo-mcp"
     },
     {
       "name": "Mint Modeler MCP",
