@@ -1,29 +1,31 @@
 # Awesome AI Coding Tools
 
 <!-- growth-v2:start -->
-[![Compare AI coding tools, estimate GPU memory, and build your next coding stack](assets/decision-guide-v2.svg)](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)
+[![Choose the right AI coding stack: compare tools, explore memory and estimate costs](docs/growth/v4/social-card.png)](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)
 
-[![Catalog checks](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md) [![License](https://img.shields.io/badge/License-MIT%20%26%20CC0-blue)](LICENSE)
+[![Catalog checks](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 
-**Choose an AI coding tool that fits your workflow, budget and hardware.** Compare source-linked catalog entries, estimate local model memory, and explore practical setup guides. No account required.
+**Choose AI coding tools that fit your workflow, hardware and budget.** A free, open developer guide with interactive calculators, a source-linked catalog and reproducible measurement tools. No account required.
 
-[**Open interactive comparison**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog) · [**GPU memory calculator**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) · [**Coding cost calculator**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost)
+[**Launch the decision guide →**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · [Find my stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/stack.html) · [Compare tools](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog)
 
 ## Start here
 
-| I want to… | Go to |
+| Your question | Resource |
 | --- | --- |
-| Compare editors, terminal agents and models | [Interactive catalog](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog) |
-| Find open-source or free-labeled options | [Open-source list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/open-source.html) · [Free-labeled list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/free-tools.html) |
-| Estimate local model memory | [GPU calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) · [Hardware guide](docs/HARDWARE_GUIDE.md) |
-| Compare monthly costs | [Cost calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost) |
-| Reuse a configuration | [Configuration vault](configs/) |
+| Which model fits my GPU? | [Context & memory explorer](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/memory-explorer.html) · [GPU calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) |
+| Which tools support local inference? | [Documentation-backed local shortlist](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/local-coding.html) |
+| How much will AI coding cost? | [Monthly cost calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost) |
+| Which tools are open source or free-labeled? | [Open-source list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/open-source.html) · [Free-labeled list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/free-tools.html) |
+| What evidence is available? | [Catalog pulse](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/catalog-pulse.html) · [Hardware lab](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/hardware-lab.html) |
+| How do I configure a tool? | [Configuration vault](configs/) · [Hardware guide](docs/HARDWARE_GUIDE.md) |
 
-Source links and verification dates are recorded metadata, not independent test results. Free clients may still incur inference fees. [Evidence policy](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/methodology.html).
+Catalog metadata is not independent testing. Free clients may have inference costs. Memory calculations are estimates, not measured performance. [Methodology](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/methodology.html).
 
-⭐ [Star this repository](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep a useful reference, or [contribute a correction](CONTRIBUTING.md).
-**New:** [Find your coding stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/stack.html) · [Community hardware lab](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/hardware-lab.html) · [Contribute evidence](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/issues/new?template=evidence.yml)
+If the guide saved you time, [star it on GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep it handy, or [contribute a correction](CONTRIBUTING.md).
 <!-- growth-v2:end -->
+
 
 ---
 

@@ -29,10 +29,13 @@ jobs:
       - name: JavaScript syntax and unit tests
         run: |
           node --check docs/growth/app.js
-          node --test scripts/growth/test_app.cjs scripts/growth/test_stack.cjs
+          node --test scripts/growth/test_app.cjs scripts/growth/test_stack.cjs scripts/growth/test_memory_v4.cjs
+          node --check docs/growth/v4/memory.js
           node --check docs/growth/lab.js
           node --check docs/growth/stack.js
       - name: Validate reviewed evidence and benchmark data
         run: python scripts/growth/v3_data.py
+      - name: Check V4 links and asset budgets
+        run: python scripts/growth/check_v4.py
       - name: Verify generated pages
         run: python scripts/growth/build.py --check
