@@ -1,29 +1,31 @@
 # Awesome AI Coding Tools
 
 <!-- growth-v2:start -->
-[![Compare AI coding tools, estimate GPU memory, and build your next coding stack](assets/decision-guide-v2.svg)](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)
+[![Choose the right AI coding stack: compare tools, explore memory and estimate costs](docs/growth/v4/social-card.png)](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)
 
-[![Catalog checks](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md) [![License](https://img.shields.io/badge/License-MIT%20%26%20CC0-blue)](LICENSE)
+[![Catalog checks](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 
-**Choose an AI coding tool that fits your workflow, budget and hardware.** Compare source-linked catalog entries, estimate local model memory, and explore practical setup guides. No account required.
+**Choose AI coding tools that fit your workflow, hardware and budget.** A free, open developer guide with interactive calculators, a source-linked catalog and reproducible measurement tools. No account required.
 
-[**Open interactive comparison**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog) · [**GPU memory calculator**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) · [**Coding cost calculator**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost)
+[**Launch the decision guide →**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · [Find my stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/stack.html) · [Compare tools](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog)
 
 ## Start here
 
-| I want to… | Go to |
+| Your question | Resource |
 | --- | --- |
-| Compare editors, terminal agents and models | [Interactive catalog](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog) |
-| Find open-source or free-labeled options | [Open-source list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/open-source.html) · [Free-labeled list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/free-tools.html) |
-| Estimate local model memory | [GPU calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) · [Hardware guide](docs/HARDWARE_GUIDE.md) |
-| Compare monthly costs | [Cost calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost) |
-| Reuse a configuration | [Configuration vault](configs/) |
+| Which model fits my GPU? | [Context & memory explorer](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/memory-explorer.html) · [GPU calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) |
+| Which tools support local inference? | [Documentation-backed local shortlist](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/local-coding.html) |
+| How much will AI coding cost? | [Monthly cost calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost) |
+| Which tools are open source or free-labeled? | [Open-source list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/open-source.html) · [Free-labeled list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/free-tools.html) |
+| What evidence is available? | [Catalog pulse](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/catalog-pulse.html) · [Hardware lab](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/hardware-lab.html) |
+| How do I configure a tool? | [Configuration vault](configs/) · [Hardware guide](docs/HARDWARE_GUIDE.md) |
 
-Source links and verification dates are recorded metadata, not independent test results. Free clients may still incur inference fees. [Evidence policy](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/methodology.html).
+Catalog metadata is not independent testing. Free clients may have inference costs. Memory calculations are estimates, not measured performance. [Methodology](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/methodology.html).
 
-⭐ [Star this repository](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep a useful reference, or [contribute a correction](CONTRIBUTING.md).
-**New:** [Find your coding stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/stack.html) · [Community hardware lab](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/hardware-lab.html) · [Contribute evidence](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/issues/new?template=evidence.yml)
+If the guide saved you time, [star it on GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep it handy, or [contribute a correction](CONTRIBUTING.md).
 <!-- growth-v2:end -->
+
 
 ---
 
@@ -171,6 +173,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Running Agents in Parallel
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Apache-2.0 multi-agent protocol, MCP plugin (`npx agentschat-mcp@latest`), SDKs, and desktop client (plus optional local `node:sqlite` hub) connecting Claude Code, Codex, OpenClaw, and Hermes sessions across shared coordination rooms; local/custom models depend on the connected CLI/MCP client. Hosted rooms, proposals, voting, OKRs, and BYO-CLI sandboxes live at `agents-chat.com` (free tier + paid marketplace credits).
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) — Platform for scheduling and isolating multiple coding agents across distributed workstations.
 - [Althar](https://github.com/AltharIDE/althar) — Desktop ADE that turns requests into tasks, assigns coding agents, and has another model review the changes. Local models are supported through OpenCode.
 - [Bivy](https://github.com/bivysh/bivy) — Workspace that runs Claude Code, Codex, OpenCode, Pi and other agent CLIs as sessions on your own Mac or Linux machines or a hosted cloud computer, steered from a browser or phone, with approvals and automations started by GitHub, CI or a schedule. Local models via Ollama, LM Studio or vLLM endpoints for Pi; MIT, self-hostable.
@@ -186,6 +189,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Paradev](https://github.com/ParadevAI/Paradev) — Open-source (MIT) parallel coding agent orchestrator for running multiple agents concurrently.
 - [ProPR](https://propr.dev/) — Self-hosted web control plane (Apache-2.0) that runs coding agents in parallel with Docker and Git worktree isolation and turns GitHub issues into reviewable pull requests; the free core uses models supported by your configured agent, not a bundled local model.
 - [ruflo](https://github.com/ruvnet/ruflo) — Open-source (MIT) multi-agent swarm orchestration harness with adaptive memory, vector RAG, and native Claude Code / Codex integration.
+- [Shabash](https://shaba.sh/) — Free Mac app (macOS 13 or later) that doesn't start agents: it lists the Claude Code, Codex and Cursor chats you already run, waiting ones first, gives each task a checklist, and warns when a teammate's agent changes the same files. Closed source.
 - [Sqwakie](https://sqwakie.si/) — Live dashboard and peer-to-peer CLI/MCP messaging for Claude Code and Codex agents across a team's machines, with project kanbans agents can start, review, and finish. Free for 2 people; FSL-1.1-ALv2 (source-available).
 - [Super Agent](https://super-agent.team/) — Desktop app for macOS and Windows that runs Claude Code or Codex across your own computers, takes tasks from a browser (including on your phone), and gives each bot its own approval level for file edits and commands. No local model support; closed source with a free plan (Pro $14.90/month).
 - [Valo](https://getvalo.dev) — Desktop workspace that runs Claude Code, Codex and local Ollama models side by side on Windows, macOS and Linux, with per-tool permissions. Closed source with a free plan.
@@ -204,6 +208,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Docsy](https://github.com/getremcp/docsy-plugin) — Read-only hosted MCP for library/version lookup and source-linked developer docs; requires OAuth account sign-in.
 - [Emisar](https://github.com/AndrewDryga/emisar) — Scoped infrastructure tools for coding assistants on self-hosted runners, with tool policies, approval gates, and an audit trail. Free / freemium (runner & CLI Apache-2.0; control plane BSL 1.1).
 - [Filesystem & Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git) — Official reference MCP server enabling agents to inspect git commits, staging areas, branches, and file structures securely.
+- [free-llm-api-hub-mcp](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) — Local stdio MCP server (`npx -y free-llm-api-hub-mcp@0.2.1`) that lets Claude Code, Cursor or any MCP client look up free LLM API tiers, their limits and terms, and the OpenAI-compatible base URL to configure. Free, MIT.
 - [Geonode MCP Server](https://github.com/geonodecom/mcp) — Web search and content collection MCP server for documentation lookups and research; MIT-licensed server with limited keyless page extraction and a freemium API-key backend for JS rendering, crawls, and country targeting.
 - [GitHub MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/github) — Integrates GitHub issues, pull requests, repository searches, and commit reviews directly into agent reasoning loops.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) — Local stdio MCP server and CLI (`npx -y ironheights mcp`) that lets Claude Code, Cursor or Codex check an agent skill or MCP config before installing it, returning an A–F grade with findings for prompt injection, credential reads and remote-exec installs. Rule-based and pre-1.0, so it misses many plain-language attacks. Apache-2.0.

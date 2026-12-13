@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-11",
-  "toolCount": 107,
+  "lastUpdated": "2026-12-13",
+  "toolCount": 108,
   "tools": [
     {
       "name": "Antigravity",
@@ -650,6 +650,23 @@
       "source": "https://github.com/xianyu-sheng/Xenon"
     },
     {
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "category": "Running Agents in Parallel",
+      "description": "Apache-2.0 multi-agent protocol, MCP plugin (`npx agentschat-mcp@latest`), SDKs, and desktop client (plus optional local `node:sqlite` hub) connecting Claude Code, Codex, OpenClaw, and Hermes sessions across shared coordination rooms; local/custom models depend on the connected CLI/MCP client. Hosted rooms, proposals, voting, OKRs, and BYO-CLI sandboxes live at `agents-chat.com` (free tier + paid marketplace credits).",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "Apache-2.0",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/swswordholy-tech/AgentsChat"
+    },
+    {
       "name": "AgentsMesh",
       "url": "https://github.com/AgentsMesh/AgentsMesh",
       "category": "Running Agents in Parallel",
@@ -905,6 +922,23 @@
       "source": "https://github.com/ruvnet/ruflo"
     },
     {
+      "name": "Shabash",
+      "url": "https://shaba.sh/",
+      "category": "Running Agents in Parallel",
+      "description": "Free Mac app (macOS 13 or later) that doesn't start agents: it lists the Claude Code, Codex and Cursor chats you already run, waiting ones first, gives each task a checklist, and warns when a teammate's agent changes the same files. Closed source.",
+      "open_source": false,
+      "pricing": "free",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://shaba.sh/"
+    },
+    {
       "name": "Sqwakie",
       "url": "https://sqwakie.si/",
       "category": "Running Agents in Parallel",
@@ -1158,6 +1192,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/git"
+    },
+    {
+      "name": "free-llm-api-hub-mcp",
+      "url": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Local stdio MCP server (`npx -y free-llm-api-hub-mcp@0.2.1`) that lets Claude Code, Cursor or any MCP client look up free LLM API tiers, their limits and terms, and the OpenAI-compatible base URL to configure. Free, MIT.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp"
     },
     {
       "name": "Geonode MCP Server",

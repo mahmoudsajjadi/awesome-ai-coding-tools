@@ -50,7 +50,7 @@ def outputs(d):
     for slug,title,intro,pred in specs:pages[OUT/f'{slug}.html']=page(slug,title,intro,listing([t for t in active if pred(t)]))
     pages[OUT/'all-tools.html']=page('all-tools','AI coding tools catalog','Full source-linked catalog, including inactive and slow-maintenance entries. Recorded metadata is not independent verification.',listing(d['tools'],'catalog'))
     pages[OUT/'methodology.html']=page('methodology','Evidence and verification','What the catalog does and does not establish.','<section class="panel"><h2>Evidence policy</h2><p>Source links and recorded verification dates are catalog metadata, not proof of independent testing. Open-source clients may use paid remote models. A local model does not guarantee all telemetry is disabled. Benchmark results require exact agent, model, version, dataset and configuration. Submit corrections with primary sources.</p></section>')
-    urls=[BASE]+[BASE+'growth/'+p.name for p in pages]+[BASE+'growth/stack.html',BASE+'growth/hardware-lab.html'];pages[DOCS/'growth-sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{esc(u)}</loc></url>\n' for u in urls)+'</urlset>\n'
+    urls=[BASE]+[BASE+'growth/'+p.name for p in pages]+[BASE+'growth/stack.html',BASE+'growth/hardware-lab.html'];from v4_build import URLS as v4_urls, outputs as v4_outputs;urls+=v4_urls;pages.update(v4_outputs(d));pages[DOCS/'growth-sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{esc(u)}</loc></url>\n' for u in urls)+'</urlset>\n'
     return pages
 
 def main():
