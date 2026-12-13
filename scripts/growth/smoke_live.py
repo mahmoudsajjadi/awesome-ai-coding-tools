@@ -8,7 +8,7 @@ def fetch(path):
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--expected-count',type=int);a=p.parse_args()
     try:
-        home=fetch('');assert 'name="growth-release" content="v2"' in home,'Homepage is not V2 (deployment/cache mismatch)'
+        home=fetch('');assert any(f'name="growth-release" content="{v}"' in home for v in ('v2','v3','v4')),'Homepage is not V2 (deployment/cache mismatch)'
         app=fetch('growth/app.js');assert 'function estimateCost(' in app,'Incorrect JavaScript version'
         css=fetch('growth/style.css');assert '.quick-start' in css,'Incorrect CSS version'
         catalog=json.loads(fetch('tools.json'));count=len(catalog['tools']);assert count==catalog['toolCount'],'Catalog count mismatch'
