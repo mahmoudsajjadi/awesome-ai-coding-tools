@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-13",
-  "toolCount": 108,
+  "toolCount": 111,
   "tools": [
     {
       "name": "Antigravity",
@@ -1770,6 +1770,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://enhanciar.in"
+    },
+    {
+      "name": "isitcooked",
+      "url": "https://github.com/ukraine/isitcooked",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "CLI and GitHub Action (not an AI model; no LLM or local-model dependency) that runs passive pre-launch checks on apps built with AI coding tools: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/ukraine/isitcooked"
     },
     {
       "name": "Keploy",
