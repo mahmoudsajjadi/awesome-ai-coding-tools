@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-13",
-  "toolCount": 111,
+  "lastUpdated": "2026-12-14",
+  "toolCount": 112,
   "tools": [
     {
       "name": "Antigravity",
@@ -1277,6 +1277,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/keenableai/keenable-mcp"
+    },
+    {
+      "name": "Kipt",
+      "url": "https://kipt.me",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP server (`https://kipt.me/api/mcp`, Streamable HTTP, GitHub OAuth, 16 tools) that serves your prompts and agent skills, stored as files in your own GitHub repo, to Claude Code, Codex, Cursor and any MCP client. Free plan; paid plans available.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://kipt.me"
     },
     {
       "name": "Kite (kite.new)",
