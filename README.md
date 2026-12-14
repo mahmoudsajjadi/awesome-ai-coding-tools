@@ -10,6 +10,8 @@
 
 [**Launch the decision guide →**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · [Find my stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/stack.html) · [Compare tools](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog)
 
+**New: [Which coding model fits my GPU?](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v5/index.html)** Compare named model memory estimates with official architecture sources. [8–32 GiB hardware cheat sheet](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v5/hardware-guide.html).
+
 ## Start here
 
 | Your question | Resource |
