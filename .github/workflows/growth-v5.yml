@@ -1,0 +1,31 @@
+name: V5 planner quality
+on:
+  pull_request:
+    paths: ['docs/**', 'scripts/growth/**', '.github/workflows/growth-v5.yml']
+  push:
+    branches: [main]
+    paths: ['docs/**', 'scripts/growth/**', '.github/workflows/growth-v5.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  planner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Verify static V5 pages
+        run: python scripts/growth/v5_build.py --check
+      - name: Validate V5 integration
+        run: python scripts/growth/check_v5.py
+      - name: Python unit tests
+        run: python -m unittest discover -s scripts/growth -p 'test_v5.py' -v
+      - name: JavaScript checks
+        run: |
+          node --check docs/growth/v5/planner.js
+          node --test scripts/growth/test_planner_v5.cjs

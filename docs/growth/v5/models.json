@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "scope": "Dense Qwen2.5-Coder Instruct models; configuration context capped at 32768. Not a model ranking or a current release list.",
+  "models": [
+    {
+      "id": "qwen25-coder-3b",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params": 3.09,
+      "layers": 36,
+      "heads": 2,
+      "dim": 128,
+      "context_limit": 32768,
+      "license": "Qwen Research License",
+      "model_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/blob/main/config.json",
+      "reviewed_on": "2026-12-14"
+    },
+    {
+      "id": "qwen25-coder-7b",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params": 7.61,
+      "layers": 28,
+      "heads": 4,
+      "dim": 128,
+      "context_limit": 32768,
+      "license": "Apache-2.0",
+      "model_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/main/config.json",
+      "reviewed_on": "2026-12-14"
+    },
+    {
+      "id": "qwen25-coder-14b",
+      "name": "Qwen2.5-Coder-14B-Instruct",
+      "params": 14.7,
+      "layers": 48,
+      "heads": 8,
+      "dim": 128,
+      "context_limit": 32768,
+      "license": "Apache-2.0",
+      "model_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/main/config.json",
+      "reviewed_on": "2026-12-14"
+    },
+    {
+      "id": "qwen25-coder-32b",
+      "name": "Qwen2.5-Coder-32B-Instruct",
+      "params": 32.5,
+      "layers": 64,
+      "heads": 8,
+      "dim": 128,
+      "context_limit": 32768,
+      "license": "Apache-2.0",
+      "model_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/blob/main/config.json",
+      "reviewed_on": "2026-12-14"
+    }
+  ]
+}
