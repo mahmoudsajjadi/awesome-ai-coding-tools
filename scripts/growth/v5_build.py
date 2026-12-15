@@ -18,7 +18,7 @@ def load_models():
         if not all(type(m[k]) is int for k in ('layers','heads','dim','context_limit')):raise ValueError('Integer architecture required')
         for k in ('model_card','config'):
             u=urllib.parse.urlsplit(m[k]);
-            if u.scheme!='https' or u.hostname!='huggingface.co' or u.username or u.password or not u.path.startswith('/Qwen/'):raise ValueError('Unexpected evidence source')
+            if u.scheme!='https' or u.hostname!='huggingface.co' or u.username or u.password or not u.path.startswith(('/Qwen/', '/mistralai/')):raise ValueError('Unexpected evidence source')
         for k in ('name','license','reviewed_on'):
             if not isinstance(m[k],str) or not m[k].strip():raise ValueError('Missing metadata')
     return models
