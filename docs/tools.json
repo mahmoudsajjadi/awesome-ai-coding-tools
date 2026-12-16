@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-14",
-  "toolCount": 112,
+  "lastUpdated": "2026-12-15",
+  "toolCount": 113,
   "tools": [
     {
       "name": "Antigravity",
@@ -869,6 +869,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/Orkas-AI/Orkas"
+    },
+    {
+      "name": "Otdano",
+      "url": "https://otdano.ru/?utm_source=github_mahmoud_ai_coding_tools&utm_medium=directory&utm_campaign=dec_icp1",
+      "category": "Running Agents in Parallel",
+      "description": "Web workspace and local daemon CLI (`otdano`) that coordinates teams of local AI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) across a shared task board, role-based review stages, and scheduled autopilots ([CLI docs](https://otdano.ru/docs/cli?utm_source=github_mahmoud_ai_coding_tools&utm_medium=directory&utm_campaign=dec_icp1), [Claude Code team workflow](https://otdano.ru/usecases/claude-code-komanda?utm_source=github_mahmoud_ai_coding_tools&utm_medium=directory&utm_campaign=dec_icp1)). Local-model support depends on the connected CLI agent; closed source, Russian UI, free BYO local agent connection with optional paid cloud agents.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://otdano.ru/"
     },
     {
       "name": "Paradev",
