@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-15",
-  "toolCount": 113,
+  "lastUpdated": "2026-12-17",
+  "toolCount": 114,
   "tools": [
     {
       "name": "Antigravity",
@@ -903,6 +903,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/ParadevAI/Paradev"
+    },
+    {
+      "name": "Partwise",
+      "url": "https://github.com/nimbarkparam/partwise",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source (AGPL-3.0) CLI and local dashboard that splits a task into parts, runs each as a headless Claude Code session in its own git worktree, and has a separate session review every part before it can merge. Windows only for now; no local model support.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "AGPL-3.0",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/nimbarkparam/partwise"
     },
     {
       "name": "ProPR",
