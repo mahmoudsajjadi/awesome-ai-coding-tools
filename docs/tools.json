@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-15",
-  "toolCount": 113,
+  "lastUpdated": "2026-12-17",
+  "toolCount": 114,
   "tools": [
     {
       "name": "Antigravity",
@@ -818,6 +818,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/optimiware/kodama"
+    },
+    {
+      "name": "lpm",
+      "url": "https://github.com/gug007/lpm",
+      "category": "Running Agents in Parallel",
+      "description": "Desktop app (macOS; Windows and Linux in beta) that runs Claude Code, Codex, Gemini CLI, Cursor CLI and OpenCode in a built-in terminal next to a project's dev servers, each agent in its own git worktree or project copy, with a sidebar showing which agent needs input. No bundled model: local models work through an agent CLI that supports them, such as OpenCode; free and open source (MIT).",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/gug007/lpm"
     },
     {
       "name": "MulmoTerminal",
