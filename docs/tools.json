@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-14",
-  "toolCount": 112,
+  "lastUpdated": "2026-12-18",
+  "toolCount": 113,
   "tools": [
     {
       "name": "Antigravity",
@@ -1430,6 +1430,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/tonydzi/sqlite-graph-memory"
+    },
+    {
+      "name": "Soloknuckle",
+      "url": "https://github.com/z99wE/soloknuckle",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Local stdio MCP server and CLI (`npx -y -p soloknuckle soloknuckle-mcp`) that lets Claude Code, Codex, Cursor and other MCP clients run production-hygiene checks (secrets/forbidden patterns, risky shell commands, lint/typecheck/test gates, quick a11y) before code ships. ISC.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/z99wE/soloknuckle"
     },
     {
       "name": "Zaru",
