@@ -229,6 +229,7 @@ Use these questions to narrow down the right tool for your setup:
 - [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) — Local stdio MCP server and CLI that lets Claude Code, Cursor or Codex recall from a markdown or Obsidian notes folder, combining vector search with hops along `[[wikilinks]]` in a single SQLite file; embeddings run locally via ONNX. MIT.
 - [Zaru](https://myzaru.com/) — Hosted remote MCP gateway (Streamable HTTP, OAuth or Bearer API key) that gives Claude Code, Cursor, Windsurf, VS Code and Gemini CLI one endpoint for GitHub and Carbon Forge, with per-key tool profiles and GitHub pushes and merges held for approval in Zaru Web. An MCP server, not a model, so local-LLM support depends on the client; free plan, gateway server AGPL-3.0. Docs: https://myzaru.com/guides/one-endpoint-for-every-tool.
 - [Taskhold](https://taskhold.com/) — Hosted remote MCP server (Streamable HTTP, OAuth connect) that gives Claude Code, Cursor and Codex a shared task list: agents plan steps, report live progress and block with a question you answer from a live board. Paid ($12/month, 7-day trial); a task list, not a model, so local-LLM support depends on the client. Docs: https://taskhold.com/docs.
+- [ThreeNative](https://github.com/ThreeNativeHQ/threenative-engine) — Three.js and TypeScript game framework for AI coding agents, with starter kits, six MCP servers and playtests where the agent plays the real build and asserts game state. Free (MIT).
 
 ### Top Open-Weight Coding Models
 
