@@ -23,8 +23,15 @@ CATEGORIES = [
 # Tool metadata overrides and factual catalog data
 # Fields: open_source (bool), pricing (free / freemium / paid), license (str), maintenance_status (active / slow / inactive)
 TOOL_METADATA = {
+    "Mint Modeler MCP": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcp.mint.gg/docs"},
+    "AI Lint": {"open_source": False, "pricing": "freemium", "license": "Personal use free / commercial paid", "maintenance_status": "active", "source": "https://ai-lint.dosaygo.com/"},
     "Taskhold": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://taskhold.com/"},
+    "Buddy MCP Server": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://buddy.works/docs/ai-agents/mcp"},
+    "Keenable MCP": {"open_source": True, "pricing": "freemium", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/keenableai/keenable-mcp"},
+    "Kipt": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://kipt.me"},
+    "Otdano": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://otdano.ru/"},
     "Kite (kite.new)": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://github.com/kitedotnew/kite-agent-plugins"},
+    "Kunavo MCP": {"open_source": True, "pricing": "freemium", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/cooldk/kunavo-mcp"},
     "Chrome DevTools MCP": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp"},
     "Cloud Alter Ego": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://cloudalterego.cafeboon.com"},
     "code-review-graph": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/tirth8205/code-review-graph"},
@@ -32,13 +39,18 @@ TOOL_METADATA = {
     "Qwen Code": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/QwenLM/qwen-code"},
     "RTK (Rust Token Killer)": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/rtk-ai/rtk"},
     "Serena": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/oraios/serena"},
+    "AgentsChat": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/swswordholy-tech/AgentsChat"},
     "Althar": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/AltharIDE/althar"},
+    "Zaru": {"open_source": True, "pricing": "freemium", "license": "AGPL-3.0", "maintenance_status": "active", "source": "https://myzaru.com/"},
     "Emisar": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0 / BSL-1.1", "maintenance_status": "active", "source": "https://github.com/AndrewDryga/emisar"},
+    "free-llm-api-hub-mcp": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp"},
+    "Yunqi Remote Dev Desktop": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://m.mingfeng-mall.xyz/rd.html"},
     "Open Interpreter": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/openinterpreter/openinterpreter"},
     "Codewhale": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/codewhale-hq/Codewhale"},
     "Codex Desk": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/blucca/codex-desk"},
     "DeepSeek-Reasonix": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/esengine/DeepSeek-Reasonix"},
     "jcode": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/1jehuang/jcode"},
+    "ProPR": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/integry/propr"},
     "Paradev": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/ParadevAI/Paradev"},
     "ruflo": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/ruvnet/ruflo"},
     "Antigravity": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://antigravity.google"},
@@ -82,7 +94,10 @@ TOOL_METADATA = {
     "MulmoTerminal": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/receptron/mulmoterminal"},
     "Orkas": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/Orkas-AI/Orkas"},
     "Orca": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/stablyai/orca"},
+    "Shabash": {"open_source": False, "pricing": "free", "license": "Proprietary", "maintenance_status": "active", "source": "https://shaba.sh/"},
     "Sqwakie": {"open_source": False, "pricing": "freemium", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://sqwakie.si/"},
+    "Even": {"open_source": False, "pricing": "free", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://github.com/evenworkspace/even"},
+    "Super Agent": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://super-agent.team/"},
     "Valo": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://getvalo.dev"},
     "Vibe Kanban": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/BloopAI/vibe-kanban"},
     "BrowserTools MCP": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/AgentDeskAI/browser-tools-mcp"},
@@ -143,23 +158,22 @@ def verify_and_sync():
                         desc = m.group(3).strip()
                         
                         meta = TOOL_METADATA.get(name, {})
-                        # fallback matching
-                        if not meta:
-                            for k, v in TOOL_METADATA.items():
-                                if k.lower() in name.lower() or name.lower() in k.lower():
-                                    meta = v
-                                    break
                                     
                         extracted.append({
                             'name': name,
                             'url': url,
                             'category': cat,
                             'description': desc,
-                            'open_source': meta.get('open_source', 'github.com' in url),
-                            'pricing': meta.get('pricing', 'free'),
+                            'open_source': meta.get('open_source', None),
+                            'pricing': meta.get('pricing', 'unknown'),
                             'license': meta.get('license', 'Unknown'),
-                            'maintenance_status': meta.get('maintenance_status', 'active'),
-                            'last_verified': '2026-11-09',
+                            'maintenance_status': meta.get('maintenance_status', 'unknown'),
+                            'last_verified': meta.get('last_verified'),
+                            'metadata_origin': 'explicit catalog metadata' if meta else 'unknown',
+                            'artifact_kind': 'model' if 'Open-Weight' in cat else 'tool',
+                            'inference_pricing': 'unknown',
+                            'client_pricing': 'unknown',
+                            'model_license': meta.get('license') if 'Open-Weight' in cat else None,
                             'source': meta.get('source', url)
                         })
 
@@ -176,12 +190,13 @@ def verify_and_sync():
     # Sync tools.json
     payload = {
         'schemaVersion': 2,
-        'lastUpdated': '2026-11-09',
+        'lastUpdated': datetime.now(timezone.utc).date().isoformat(),
         'toolCount': len(extracted),
         'tools': extracted
     }
     with open(TOOLS_JSON, 'w', encoding='utf-8') as f:
         json.dump(payload, f, indent=2)
+        print(file=f)  # end the file with a newline
     print(f'Synchronized {TOOLS_JSON} successfully.')
 
 if __name__ == '__main__':

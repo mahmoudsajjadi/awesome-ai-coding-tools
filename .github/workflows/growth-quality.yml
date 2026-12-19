@@ -1,0 +1,41 @@
+name: Catalog and website quality
+on:
+  pull_request:
+    paths: ['README.md', 'docs/**', 'scripts/**', 'assets/**', '.github/workflows/growth-quality.yml']
+  push:
+    branches: [main]
+    paths: ['README.md', 'docs/**', 'scripts/**', 'assets/**', '.github/workflows/growth-quality.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Require runtime and test files
+        run: |
+          test -f docs/growth/app.js
+          test -f scripts/growth/test_build.py
+          test -f scripts/growth/test_app.cjs
+      - name: Python tests
+        run: python -m unittest discover -s scripts/growth -p 'test_*.py' -v
+      - name: JavaScript syntax and unit tests
+        run: |
+          node --check docs/growth/app.js
+          node --test scripts/growth/test_app.cjs scripts/growth/test_stack.cjs scripts/growth/test_memory_v4.cjs
+          node --check docs/growth/v4/memory.js
+          node --check docs/growth/lab.js
+          node --check docs/growth/stack.js
+      - name: Validate reviewed evidence and benchmark data
+        run: python scripts/growth/v3_data.py
+      - name: Check V4 links and asset budgets
+        run: python scripts/growth/check_v4.py
+      - name: Verify generated pages
+        run: python scripts/growth/build.py --check

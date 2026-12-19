@@ -1,0 +1,10 @@
+const test=require('node:test'),assert=require('node:assert/strict');
+const {DEFAULT,restore,estimate,fit,csvText,valid}=require('../../docs/growth/v5/planner.js');
+const {models}=require('../../docs/growth/v5/models.json');
+test('named model estimate',()=>assert.ok(Math.abs(estimate(models[2],DEFAULT)-(7.61e9*4.5/8+2*28*4*128*2*8192)/2**30*1.2)<1e-10));
+test('reject invalid settings',()=>{assert.throws(()=>estimate(models[0],{...DEFAULT,bits:0}));assert.equal(valid('context',32769),false);});
+test('URL restoration validates inputs',()=>assert.deepEqual(restore('?memory=8&context=16384&bits=NaN&kv=3&batch=&overhead=-1'),{...DEFAULT,memory:8,context:16384}));
+test('model-specific context',()=>assert.equal(estimate({...models[0],context_limit:4096},DEFAULT),null));
+test('fit and tight headroom',()=>assert.deepEqual([fit(8.5,10),fit(9,10),fit(11,10)],['Fits on paper','Tight headroom','Over budget']));
+test('CSV contains evidence and assumptions',()=>{const csv=csvText(models,DEFAULT);assert.equal(csv.split('\n').length,7);assert.match(csv,/huggingface\.co\/Qwen/);assert.match(csv,/reviewed_on,memory,bits,context/);});
+test('matches V4 memory function when available',()=>{let v4;try{v4=require('../../docs/growth/v4/memory.js');}catch(e){if(e.code==='MODULE_NOT_FOUND')return;throw e;}for(const m of models)assert.ok(Math.abs(v4.estimateMemory({...DEFAULT,...m},DEFAULT.context)-estimate(m,DEFAULT))<1e-10);});

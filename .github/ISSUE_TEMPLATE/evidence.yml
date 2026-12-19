@@ -1,0 +1,24 @@
+name: Catalog evidence or correction
+description: Document a capability or correct an existing claim
+title: "[Evidence] "
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Exact tool name and catalog URL
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim to add or correct
+      description: State the specific feature, interface, license, cost, or compatibility and any limitations.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary sources and review date
+      description: Provide official documentation links, version, date and relevant configuration if tested.
+    validations:
+      required: true

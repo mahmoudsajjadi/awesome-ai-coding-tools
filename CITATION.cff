@@ -1,21 +1,22 @@
 cff-version: 1.2.0
-message: "If you reference or build upon this catalog in your research, benchmarks, or articles, please cite it as below."
+message: "If you use CodeAI Atlas (dataset, calculators, or methodology), please cite it as below."
+type: software
+title: "CodeAI Atlas: An Open Dataset and Framework for AI Coding Agents"
+version: "1.0.1"
+date-released: "2026-12-14"
 authors:
   - family-names: "Sajjadi Mohammadabadi"
     given-names: "Seyed Mahmoud"
-    orcid: "https://orcid.org/0009-0007-7427-4402"
-    affiliation: "University of Nevada, Reno"
-title: "Awesome AI Coding Tools: A Curated Taxonomy of Agents, Architectures, and Research"
-version: 1.0.0
-date-released: 2026-10-15
-url: "https://github.com/mahmoudsajjadi/awesome-ai-coding-tools"
+    affiliation: "Department of Computer Science and Engineering, University of Nevada, Reno"
+    email: "mahmoud.sajjadi@unr.edu"
+license: "MIT"
 repository-code: "https://github.com/mahmoudsajjadi/awesome-ai-coding-tools"
+url: "https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/"
 keywords:
-  - ai-coding
-  - coding-agents
-  - autonomous-agents
-  - swe-bench
-  - local-llm
-  - tree-sitter
-  - mcp
-license: CC0-1.0
+  - "AI coding agents"
+  - "LLM-assisted software engineering"
+  - "open dataset"
+  - "local inference"
+  - "GPU memory estimation"
+  - "decision support"
+  - "reproducibility"

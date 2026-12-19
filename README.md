@@ -1,6 +1,35 @@
-# Awesome AI Coding Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/pr-validation.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/pr-validation.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: MIT & CC0](https://img.shields.io/badge/License-MIT_%26_CC0-yellow.svg)](LICENSE)
+# Awesome AI Coding Tools
 
-A curated catalog of verified AI coding assistants, autonomous software engineering agents, open-weight foundation models, and Model Context Protocol (MCP) servers. Maintained by [Mahmoud Sajjadi](https://github.com/mahmoudsajjadi).
+<!-- growth-v2:start -->
+[![Choose the right AI coding stack: compare tools, explore memory and estimate costs](docs/growth/v4/social-card.png)](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/)
+
+[![Catalog checks](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml/badge.svg)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/actions/workflows/growth-quality.yml)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+
+**Choose AI coding tools that fit your workflow, hardware and budget.** A free, open developer guide with interactive calculators, a source-linked catalog and reproducible measurement tools. No account required.
+
+[**Launch the decision guide →**](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · [Find my stack](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/stack.html) · [Compare tools](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#catalog)
+
+**New: [Which coding model fits my GPU?](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v5/index.html)** Compare named model memory estimates with official architecture sources. [8–32 GiB hardware cheat sheet](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v5/hardware-guide.html).
+
+## Start here
+
+| Your question | Resource |
+| --- | --- |
+| Which model fits my GPU? | [Context & memory explorer](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/memory-explorer.html) · [GPU calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#calculator) |
+| Which tools support local inference? | [Documentation-backed local shortlist](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/local-coding.html) |
+| How much will AI coding cost? | [Monthly cost calculator](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/#cost) |
+| Which tools are open source or free-labeled? | [Open-source list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/open-source.html) · [Free-labeled list](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/free-tools.html) |
+| What evidence is available? | [Catalog pulse](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/v4/catalog-pulse.html) · [Hardware lab](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/hardware-lab.html) |
+| How do I configure a tool? | [Configuration vault](configs/) · [Hardware guide](docs/HARDWARE_GUIDE.md) |
+
+Catalog metadata is not independent testing. Free clients may have inference costs. Memory calculations are estimates, not measured performance. [Methodology](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/growth/methodology.html).
+
+If the guide saved you time, [star it on GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep it handy, or [contribute a correction](CONTRIBUTING.md).
+
+**Research & Collaboration:** This catalog and dataset are part of [**CodeAI Atlas: An Open Dataset and Framework for AI Coding Agents**](https://www.preprints.org/manuscript/202612.1778) (Preprints.org, Dec 2026). Contributors who submit PRs, hardware measurements, or verified evidence and want to collaborate on the broader research project (including potential co-authorship for substantial contributions) are welcome to reach out via an issue or PR.
+<!-- growth-v2:end -->
+
 
 ---
 
@@ -148,6 +177,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Running Agents in Parallel
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Apache-2.0 multi-agent protocol, MCP plugin (`npx agentschat-mcp@latest`), SDKs, and desktop client (plus optional local `node:sqlite` hub) connecting Claude Code, Codex, OpenClaw, and Hermes sessions across shared coordination rooms; local/custom models depend on the connected CLI/MCP client. Hosted rooms, proposals, voting, OKRs, and BYO-CLI sandboxes live at `agents-chat.com` (free tier + paid marketplace credits).
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) — Platform for scheduling and isolating multiple coding agents across distributed workstations.
 - [Althar](https://github.com/AltharIDE/althar) — Desktop ADE that turns requests into tasks, assigns coding agents, and has another model review the changes. Local models are supported through OpenCode.
 - [Bivy](https://github.com/bivysh/bivy) — Workspace that runs Claude Code, Codex, OpenCode, Pi and other agent CLIs as sessions on your own Mac or Linux machines or a hosted cloud computer, steered from a browser or phone, with approvals and automations started by GitHub, CI or a schedule. Local models via Ollama, LM Studio or vLLM endpoints for Pi; MIT, self-hostable.
@@ -155,20 +185,27 @@ Use these questions to narrow down the right tool for your setup:
 - [ccmanager](https://github.com/kbwo/ccmanager) — Session manager for coordinating parallel CLI agent workflows across multiple repositories.
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) — Terminal manager for running multiple concurrent coding agent sessions across terminal tabs.
 - [cmux](https://github.com/manaflow-ai/cmux) — Ghostty-based macOS terminal designed with vertical workspaces and desktop notifications for agent fleets.
+- [Even](https://github.com/evenworkspace/even) — Desktop workspace for macOS, Windows and Linux that runs Claude Code, Codex and OpenCode in real terminal panes, each agent in its own git worktree, with a built-in browser the agents drive over MCP. Local models through llama.cpp; free, FSL-1.1-ALv2 (source-available).
 - [Kodama](https://github.com/optimiware/kodama) — Self-hosted API-first, multi-tenant software factory (Go CLI/server, Apache-2.0) running container pipelines and AI coding agents (Claude Code, OpenCode, Codex, Pi) on rootless Podman 5 or Kubernetes Jobs, with PostgreSQL RLS, NATS JetStream, REST/MCP edges, a model gateway for cloud and local OpenAI/Anthropic-compatible endpoints, gitolite-style Git access rules, and human-in-the-loop role inbox approvals.
 - [Lidnight](https://lidnight.app/en/) — Native macOS menu bar companion app (Apple Silicon, macOS 13+) for monitoring parallel Claude Code, Codex CLI, Gemini CLI, Antigravity, Kiro, and local LLM (Ollama/LM Studio GPU) runs; tracks usage limits and local tokens, keeps a closed MacBook awake only while agents work, and forwards permission prompts to your phone over an encrypted relay. Closed source; free open-lid tier, Pro $9.99 one-time (7-day / 5-run trial).
 - [MulmoTerminal](https://github.com/receptron/mulmoterminal) — Browser-based terminal grid running parallel coding agent sessions with dedicated git worktrees per cell, backed by tmux.
 - [Orca](https://github.com/stablyai/orca) — Autonomous development environment built to orchestrate and execute a fleet of parallel coding agents.
 - [Orkas](https://github.com/Orkas-AI/Orkas) — Local-first desktop AI workforce coordinating specialist agents and external coding CLIs (Claude Code, Codex, OpenCode) with custom model endpoints.
+- [Otdano](https://otdano.ru/?utm_source=github_mahmoud_ai_coding_tools&utm_medium=directory&utm_campaign=dec_icp1) — Web workspace and local daemon CLI (`otdano`) that coordinates teams of local AI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) across a shared task board, role-based review stages, and scheduled autopilots ([CLI docs](https://otdano.ru/docs/cli?utm_source=github_mahmoud_ai_coding_tools&utm_medium=directory&utm_campaign=dec_icp1), [Claude Code team workflow](https://otdano.ru/usecases/claude-code-komanda?utm_source=github_mahmoud_ai_coding_tools&utm_medium=directory&utm_campaign=dec_icp1)). Local-model support depends on the connected CLI agent; closed source, Russian UI, free BYO local agent connection with optional paid cloud agents.
 - [Paradev](https://github.com/ParadevAI/Paradev) — Open-source (MIT) parallel coding agent orchestrator for running multiple agents concurrently.
+- [ProPR](https://propr.dev/) — Self-hosted web control plane (Apache-2.0) that runs coding agents in parallel with Docker and Git worktree isolation and turns GitHub issues into reviewable pull requests; the free core uses models supported by your configured agent, not a bundled local model.
 - [ruflo](https://github.com/ruvnet/ruflo) — Open-source (MIT) multi-agent swarm orchestration harness with adaptive memory, vector RAG, and native Claude Code / Codex integration.
+- [Shabash](https://shaba.sh/) — Free Mac app (macOS 13 or later) that doesn't start agents: it lists the Claude Code, Codex and Cursor chats you already run, waiting ones first, gives each task a checklist, and warns when a teammate's agent changes the same files. Closed source.
 - [Sqwakie](https://sqwakie.si/) — Live dashboard and peer-to-peer CLI/MCP messaging for Claude Code and Codex agents across a team's machines, with project kanbans agents can start, review, and finish. Free for 2 people; FSL-1.1-ALv2 (source-available).
+- [Super Agent](https://super-agent.team/) — Desktop app for macOS and Windows that runs Claude Code or Codex across your own computers, takes tasks from a browser (including on your phone), and gives each bot its own approval level for file edits and commands. No local model support; closed source with a free plan (Pro $14.90/month).
 - [Valo](https://getvalo.dev) — Desktop workspace that runs Claude Code, Codex and local Ollama models side by side on Windows, macOS and Linux, with per-tool permissions. Closed source with a free plan.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) — Kanban board dashboard to plan, dispatch, monitor, and review tasks across multiple agent CLIs.
+- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html) — Hosted Windows desktop (Windows Server 2022) in the browser, one personal Windows account per user, with Claude Code, Codex, Cursor and VS Code preinstalled; run several agents side by side in separate terminal windows, and the desktop stays as you left it after you close the tab. Closed-source paid service with a 6-hour free trial, then hour packs or a monthly plan; no local LLM support.
 
 ### Model Context Protocol (MCP) Servers for Coding
 
 - [BrowserTools MCP](https://github.com/AgentDeskAI/browser-tools-mcp) — Provides agents with headful/headless browser interaction, console error capture, and network inspection capabilities.
+- [Buddy MCP Server](https://buddy.works/docs/ai-agents/mcp) — MCP server that lets AI agents run and control CI/CD pipelines, deploy applications to selected environments, create and manage Sandboxes, and read build logs in Buddy.Works. Available remotely as a server at `https://mcp.buddy.works/mcp` with OAuth or Personal Access Token authorization. Also available locally through `bdy mcp`. Works with local LLMs depending on the MCP client. Paid, with a 14-day trial.
 - [call-me](https://github.com/radres/call-me) — Hosted remote MCP server (Streamable HTTP, plus mobile companion app) that lets a coding agent ring your phone or text you for human-in-the-loop decisions.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Official Chrome DevTools MCP server enabling coding agents to inspect DOM, console logs, network requests, and browser state.
 - [Cloud Alter Ego](https://cloudalterego.cafeboon.com) — Remote MCP connector that logs AI chat questions and shares rules and work history across Claude, ChatGPT, Gemini, and other MCP clients, stored as plain files in your own cloud storage. Free / freemium.
@@ -177,15 +214,21 @@ Use these questions to narrow down the right tool for your setup:
 - [Docsy](https://github.com/getremcp/docsy-plugin) — Read-only hosted MCP for library/version lookup and source-linked developer docs; requires OAuth account sign-in.
 - [Emisar](https://github.com/AndrewDryga/emisar) — Scoped infrastructure tools for coding assistants on self-hosted runners, with tool policies, approval gates, and an audit trail. Free / freemium (runner & CLI Apache-2.0; control plane BSL 1.1).
 - [Filesystem & Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git) — Official reference MCP server enabling agents to inspect git commits, staging areas, branches, and file structures securely.
+- [free-llm-api-hub-mcp](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) — Local stdio MCP server (`npx -y free-llm-api-hub-mcp@0.2.1`) that lets Claude Code, Cursor or any MCP client look up free LLM API tiers, their limits and terms, and the OpenAI-compatible base URL to configure. Free, MIT.
 - [Geonode MCP Server](https://github.com/geonodecom/mcp) — Web search and content collection MCP server for documentation lookups and research; MIT-licensed server with limited keyless page extraction and a freemium API-key backend for JS rendering, crawls, and country targeting.
 - [GitHub MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/github) — Integrates GitHub issues, pull requests, repository searches, and commit reviews directly into agent reasoning loops.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) — Local stdio MCP server and CLI (`npx -y ironheights mcp`) that lets Claude Code, Cursor or Codex check an agent skill or MCP config before installing it, returning an A–F grade with findings for prompt injection, credential reads and remote-exec installs. Rule-based and pre-1.0, so it misses many plain-language attacks. Apache-2.0.
+- [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Hosted MCP server (Streamable HTTP at `https://api.keenable.ai/mcp`, API key via `X-API-Key`) that gives coding agents live web search and page fetch as clean markdown for documentation lookups and research; MIT-licensed repo that also ships an `npx -y @keenable/mcp` stdio bridge. Works with local LLMs depending on the MCP client. Freemium: 100K requests/month free.
+- [Kipt](https://kipt.me) — Hosted remote MCP server (`https://kipt.me/api/mcp`, Streamable HTTP, GitHub OAuth, 16 tools) that serves your prompts and agent skills, stored as files in your own GitHub repo, to Claude Code, Codex, Cursor and any MCP client. Free plan; paid plans available.
 - [Kite (kite.new)](https://kite.new) — Hosted remote MCP server (`https://kite.new/api/mcp`, plugin for Claude Code, Cursor and Codex) for an agent-first design tool: coding agents read and edit the same HTML/CSS design files, components, variants and variable modes that the team edits on the canvas. It is an MCP server, not a model, so local-LLM support depends on the client. Free plan / freemium.
+- [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) — MIT-licensed MCP server (local stdio or Streamable HTTP) for debugging model IDs, valid resolutions, supported video durations, and asynchronous task status against a hosted API (no local LLM backend; free discovery/status lookups, prepaid inference/media generation).
+- [Mint Modeler MCP](https://mcp.mint.gg/docs) — Hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`, OAuth 2.1, official MCP Registry `gg.mint.mcp/mcp`) letting coding agents generate, inspect, and download 3D GLB assets and browse 8,500+ free CC0 1.0 3D models (pairs with MIT-licensed [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)).
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) — Native macOS app (MIT, free) that controls the Android Emulator and adb devices from a GUI; its built-in stdio MCP server (18 tools) lets Claude Code, Codex, Cursor or VS Code see and drive the emulator. It is an MCP server, not an AI tool itself, so local-LLM support depends on the client you pair it with.
 - [Postgres MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres) — Read-only schema inspector and query execution bridge enabling coding agents to validate database migrations and models.
 - [ReMCP](https://github.com/getremcp/remcp) — Hosted OAuth MCP for terminal, file, and browser actions on explicitly paired computers; actions may change device state.
 - [Serena](https://github.com/oraios/serena) — MCP toolkit for coding agents providing semantic symbol retrieval and code editing capabilities.
 - [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) — Local stdio MCP server and CLI that lets Claude Code, Cursor or Codex recall from a markdown or Obsidian notes folder, combining vector search with hops along `[[wikilinks]]` in a single SQLite file; embeddings run locally via ONNX. MIT.
+- [Zaru](https://myzaru.com/) — Hosted remote MCP gateway (Streamable HTTP, OAuth or Bearer API key) that gives Claude Code, Cursor, Windsurf, VS Code and Gemini CLI one endpoint for GitHub and Carbon Forge, with per-key tool profiles and GitHub pushes and merges held for approval in Zaru Web. An MCP server, not a model, so local-LLM support depends on the client; free plan, gateway server AGPL-3.0. Docs: https://myzaru.com/guides/one-endpoint-for-every-tool.
 - [Taskhold](https://taskhold.com/) — Hosted remote MCP server (Streamable HTTP, OAuth connect) that gives Claude Code, Cursor and Codex a shared task list: agents plan steps, report live progress and block with a question you answer from a live board. Paid ($12/month, 7-day trial); a task list, not a model, so local-LLM support depends on the client. Docs: https://taskhold.com/docs.
 
 ### Top Open-Weight Coding Models
@@ -209,6 +252,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Automated Testing, QA & Code Review
 
+- [AI Lint](https://ai-lint.dosaygo.com/) - Agent instruction rules and checklists for code review and engineering quality; the free edition is for personal use, with paid packs for commercial use; local model support depends on the agent.
 - [agent-qa](https://vostride.com) — CLI and MCP agent for natural-language Web, Android and iOS testing, with persistent memory and validated self-improvement. Supports local models through OpenAI-compatible endpoints.
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Free MIT-licensed Claude Code plugin for website QA. It checks broken links, redirects, crawlability, and page metadata, and can write JSON-LD to source files.
 - [code-review-graph](https://github.com/tirth8205/code-review-graph) — Local-first code intelligence graph for MCP and CLI that builds a persistent codebase map so AI coding tools read only relevant context during reviews.
