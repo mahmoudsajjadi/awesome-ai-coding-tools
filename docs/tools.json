@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-11-09",
-  "toolCount": 98,
+  "toolCount": 99,
   "tools": [
     {
       "name": "Antigravity",
@@ -554,6 +554,18 @@
       "maintenance_status": "active",
       "last_verified": "2026-11-09",
       "source": "https://github.com/optimiware/kodama"
+    },
+    {
+      "name": "Lidnight",
+      "url": "https://lidnight.app/en/",
+      "category": "Running Agents in Parallel",
+      "description": "Native macOS menu bar companion app (Apple Silicon, macOS 13+) for monitoring parallel Claude Code, Codex CLI, Gemini CLI, Antigravity, Kiro, and local LLM (Ollama/LM Studio GPU) runs; tracks usage limits and local tokens, keeps a closed MacBook awake only while agents work, and forwards permission prompts to your phone over an encrypted relay. Closed source; free open-lid tier, Pro $9.99 one-time (7-day / 5-run trial).",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": "2026-11-09",
+      "source": "https://lidnight.app/en/"
     },
     {
       "name": "MulmoTerminal",
