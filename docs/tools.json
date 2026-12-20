@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-15",
-  "toolCount": 113,
+  "lastUpdated": "2026-12-20",
+  "toolCount": 114,
   "tools": [
     {
       "name": "Antigravity",
@@ -1413,6 +1413,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/getremcp/remcp"
+    },
+    {
+      "name": "ReMynd MCP",
+      "url": "https://github.com/move37-com/remynd-mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Requires the free ReMynd desktop app for macOS or Windows.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/move37-com/remynd-mcp"
     },
     {
       "name": "Serena",
