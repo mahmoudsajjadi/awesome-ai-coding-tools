@@ -114,7 +114,7 @@ TOOL_METADATA = {
     "Codestral": {"open_source": False, "pricing": "free", "license": "Mistral Non-Production / Commercial", "maintenance_status": "active", "source": "https://mistral.ai/news/codestral/"},
     "DeepSeek-Coder-V2": {"open_source": True, "pricing": "free", "license": "DeepSeek / MIT", "maintenance_status": "slow", "source": "https://github.com/deepseek-ai/DeepSeek-Coder-V2"},
     "DeepSeek-V3 / DeepSeek-R1": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/deepseek-ai/DeepSeek-V3"},
-    "Devstral Small 2 (24B)": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://mistral.ai/news/devstral-2/"},
+    "Devstral Small 2 (24B)": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://mistral.ai/news/devstral-2-vibe-cli/"},
     "Llama-4 / CodeLlama Series": {"open_source": True, "pricing": "free", "license": "Llama Community License", "maintenance_status": "active", "source": "https://github.com/meta-llama/llama"},
     "Qwen2.5-Coder": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/QwenLM/Qwen2.5-Coder"},
     "Qwen3-Coder Preview": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/QwenLM/Qwen3-Coder"},

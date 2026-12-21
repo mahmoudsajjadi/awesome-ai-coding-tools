@@ -105,7 +105,7 @@ Use these questions to narrow down the right tool for your setup:
    - *Directly in your terminal / CLI:* Use [Claude Code](https://code.claude.com/docs) (Anthropic CLI) or [Aider](https://github.com/paul-gauthier/aider) (git-integrated pairing).
 
 2. **Do you require 100% offline privacy and zero API fees?**
-   - Run a local model using [Ollama](https://ollama.com/) or [vLLM](https://github.com/vllm-project/vllm) serving [Qwen2.5-Coder](https://github.com/QwenLM/Qwen2.5-Coder) or [Devstral Small 2 (24B)](https://mistral.ai/news/devstral-2/), paired with [Aider](https://github.com/paul-gauthier/aider) or [Continue.dev](https://github.com/continuedev/continue). See the [Hardware & VRAM Guide](docs/HARDWARE_GUIDE.md).
+   - Run a local model using [Ollama](https://ollama.com/) or [vLLM](https://github.com/vllm-project/vllm) serving [Qwen2.5-Coder](https://github.com/QwenLM/Qwen2.5-Coder) or [Devstral Small 2 (24B)](https://mistral.ai/news/devstral-2-vibe-cli/), paired with [Aider](https://github.com/paul-gauthier/aider) or [Continue.dev](https://github.com/continuedev/continue). See the [Hardware & VRAM Guide](docs/HARDWARE_GUIDE.md).
 
 3. **Need a side-by-side trade-off analysis across archetypes (IDE vs CLI vs Async vs Local)?**
    - Consult the [Tool Decision Matrix](docs/TOOL_DECISION_MATRIX.md) for licensing, privacy posture, pricing, and suitability across tools.
@@ -235,7 +235,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Codestral](https://mistral.ai/news/codestral/) — Open-weight model specialized in code completion and fill-in-the-middle tasks with an 80-language vocabulary.
 - [DeepSeek-Coder-V2](https://github.com/deepseek-ai/DeepSeek-Coder-V2) — Mixture-of-Experts code language model with 128k context length supporting 338 programming languages.
 - [DeepSeek-V3 / DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-V3) — 671B Mixture-of-Experts (37B active) and reasoning foundation models matching proprietary models in code generation, multi-file reasoning, and complex refactors.
-- [Devstral Small 2 (24B)](https://mistral.ai/news/devstral-2/) — 24B open-weight coding model by Mistral featuring an extended 256k token context window optimized for repo reasoning and local execution.
+- [Devstral Small 2 (24B)](https://mistral.ai/news/devstral-2-vibe-cli/) — 24B open-weight coding model by Mistral featuring an extended 256k token context window optimized for repo reasoning and local execution.
 - [Llama-4 / CodeLlama Series](https://github.com/meta-llama/llama) — Meta's open foundation architectures specialized for code generation, instruction following, and infilling tasks.
 - [Qwen2.5-Coder](https://github.com/QwenLM/Qwen2.5-Coder) — Open-source coding foundation model series (0.5B to 32B) for code generation, completion, and multi-file reasoning.
 - [Qwen3-Coder Preview](https://github.com/QwenLM/Qwen3-Coder) — Agentic coding model series (including 30B MoE and 480B MoE) pre-trained for tool calling and long-context code understanding.
