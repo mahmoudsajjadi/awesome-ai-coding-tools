@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-21",
-  "toolCount": 114,
+  "lastUpdated": "2026-12-22",
+  "toolCount": 115,
   "tools": [
     {
       "name": "Antigravity",
@@ -988,6 +988,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://super-agent.team/"
+    },
+    {
+      "name": "Superagent",
+      "url": "https://github.com/pungme/superagent-desktop",
+      "category": "Running Agents in Parallel",
+      "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity in parallel, each agent in its own git worktree, with one chat that splits a job across them and a built-in browser the agents drive. No built-in local model support; free, MIT.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pungme/superagent-desktop"
     },
     {
       "name": "Valo",
