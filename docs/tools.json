@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-22",
-  "toolCount": 115,
+  "toolCount": 119,
   "tools": [
     {
       "name": "Antigravity",
@@ -631,6 +631,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/rtk-ai/rtk"
+    },
+    {
+      "name": "Ruvo",
+      "url": "https://github.com/nri99/ruvo",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Open-source (MIT) terminal (`asc`) and web coding agent that runs on local models via llama.cpp; it checks its own work after every edit (`node --check`, `tsc`, `cargo check`, `py_compile`) and enforces its permission modes on the server.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/nri99/ruvo"
     },
     {
       "name": "Xenon",
