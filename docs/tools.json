@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-21",
-  "toolCount": 114,
+  "lastUpdated": "2026-12-22",
+  "toolCount": 115,
   "tools": [
     {
       "name": "Antigravity",
@@ -920,6 +920,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/integry/propr"
+    },
+    {
+      "name": "PzzaCode",
+      "url": "https://github.com/pzzaworks/pzza-code",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source (MIT) macOS desktop app that runs 29 coding agent CLIs, including Claude Code, Codex, Gemini CLI and OpenCode, in a grid of tmux-backed terminals with git worktree tasks and remote devices over SSH. It has no models of its own; local model support depends on the agent CLI you run.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/pzza-code"
     },
     {
       "name": "ruflo",
