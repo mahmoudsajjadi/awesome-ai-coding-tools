@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-22",
-  "toolCount": 119,
+  "toolCount": 122,
   "tools": [
     {
       "name": "Antigravity",
@@ -1058,6 +1058,23 @@
       "source": "https://github.com/pungme/superagent-desktop"
     },
     {
+      "name": "Unsaid",
+      "url": "https://github.com/pzzaworks/unsaid",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source (MIT) CLI that runs one prompt with several coding agents, each in its own copy of the repository, and lists the decisions the prompt left open. Local model support depends on the agent CLI you run.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/unsaid"
+    },
+    {
       "name": "Valo",
       "url": "https://getvalo.dev",
       "category": "Running Agents in Parallel",
@@ -1840,6 +1857,23 @@
       "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
     },
     {
+      "name": "Byheart",
+      "url": "https://github.com/pzzaworks/byheart",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Open-source (MIT) CLI that tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. Reads agent session logs; uses no model of its own.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/byheart"
+    },
+    {
       "name": "code-review-graph",
       "url": "https://github.com/tirth8205/code-review-graph",
       "category": "Automated Testing, QA & Code Review",
@@ -1974,6 +2008,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://www.superdiffs.com/"
+    },
+    {
+      "name": "Trodden",
+      "url": "https://github.com/pzzaworks/trodden",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Open-source (MIT) CLI that reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones into the agent's instruction file. Uses no model of its own.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/trodden"
     },
     {
       "name": "OpenHands",
