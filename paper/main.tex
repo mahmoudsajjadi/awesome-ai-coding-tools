@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\title{CodeAI Atlas: An Open Dataset and Framework for AI Coding Agents}
+\author{
+  Seyed Mahmoud Sajjadi Mohammadabadi\thanks{Lead author. Correspondence: \texttt{mahmoud.sajjadi@gmail.com}} \\
+  \small Independent Researcher, Reno, Nevada, United States
+  % Co-authors are added in order of joining and substantive contribution.
+}
+\date{Working Draft (Based on Preprints.org v1, Dec 2026)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Artificial intelligence (AI) coding tools now span editors, terminal assistants, orchestration utilities, model runtimes, and language models. Selecting a usable setup requires more than comparing coding benchmark scores: developers must weigh the interaction interface, model providers, licensing terms, hardware limits, and deployment costs. CodeAI Atlas integrates a machine-readable inventory, an explicit compatibility evidence registry, and reproducible decision support calculations. A descriptive analysis of a catalog dated 2026-12-14 covers 112 entries across 9 categories, 5 documentation-based compatibility records, and 112 entries without a recorded catalog verification date. The hardware module uses 4 published dense coding model architectures to compute 60 analytical memory scenarios across context lengths and effective weight precisions. A separate illustrative cost model makes explicit the assumptions behind subscription, API, and local hardware allocation comparisons. Because the benchmark registry contains 0 published hardware observations, memory estimates are not treated as validated measurements. By preserving unknown values and separating recorded metadata from compatibility evidence and scenario calculations, CodeAI Atlas provides an extensible artifact for tool selection, replication, and future empirical work.
+\end{abstract}
+
+\input{sections/01_intro}
+\input{sections/02_related}
+\input{sections/03_methods}
+\input{sections/04_results}
+\input{sections/05_discussion}
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

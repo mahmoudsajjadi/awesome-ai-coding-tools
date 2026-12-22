@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-15",
-  "toolCount": 113,
+  "lastUpdated": "2026-12-22",
+  "toolCount": 115,
   "tools": [
     {
       "name": "Antigravity",
@@ -820,6 +820,23 @@
       "source": "https://github.com/optimiware/kodama"
     },
     {
+      "name": "Lidnight",
+      "url": "https://lidnight.app/en/",
+      "category": "Running Agents in Parallel",
+      "description": "Native macOS menu bar companion app (Apple Silicon, macOS 13+) for monitoring parallel Claude Code, Codex CLI, Gemini CLI, Antigravity, Kiro, and local LLM (Ollama/LM Studio GPU) runs; tracks usage limits and local tokens, keeps a closed MacBook awake only while agents work, and forwards permission prompts to your phone over an encrypted relay. Closed source; free open-lid tier, Pro $9.99 one-time (7-day / 5-run trial).",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://lidnight.app/en/"
+    },
+    {
       "name": "MulmoTerminal",
       "url": "https://github.com/receptron/mulmoterminal",
       "category": "Running Agents in Parallel",
@@ -922,6 +939,23 @@
       "source": "https://github.com/integry/propr"
     },
     {
+      "name": "PzzaCode",
+      "url": "https://github.com/pzzaworks/pzza-code",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source (MIT) macOS desktop app that runs 29 coding agent CLIs, including Claude Code, Codex, Gemini CLI and OpenCode, in a grid of tmux-backed terminals with git worktree tasks and remote devices over SSH. It has no models of its own; local model support depends on the agent CLI you run.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/pzza-code"
+    },
+    {
       "name": "ruflo",
       "url": "https://github.com/ruvnet/ruflo",
       "category": "Running Agents in Parallel",
@@ -988,6 +1022,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://super-agent.team/"
+    },
+    {
+      "name": "Superagent",
+      "url": "https://github.com/pungme/superagent-desktop",
+      "category": "Running Agents in Parallel",
+      "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity in parallel, each agent in its own git worktree, with one chat that splits a job across them and a built-in browser the agents drive. No built-in local model support; free, MIT.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pungme/superagent-desktop"
     },
     {
       "name": "Valo",
@@ -1413,6 +1464,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/getremcp/remcp"
+    },
+    {
+      "name": "Seedream MCP",
+      "url": "https://github.com/AceDataCloud/SeedreamMCP",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "MCP server for turning a flattened design reference into positioned PNG layers that coding agents can reuse as UI assets. The MIT adapter uses a metered hosted API for image processing.",
+      "open_source": true,
+      "pricing": "paid",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/AceDataCloud/SeedreamMCP"
     },
     {
       "name": "Serena",
@@ -1872,6 +1940,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://semgrep.dev/"
+    },
+    {
+      "name": "SuperDiffs",
+      "url": "https://www.superdiffs.com/",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Hosted GitHub App that reviews pull requests and comments only when it can name a concrete way the code fails, with a second AI pass checking each finding first. Free for public open-source repos; free tier and paid Team plan for private repos; no local model support.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://www.superdiffs.com/"
     },
     {
       "name": "OpenHands",

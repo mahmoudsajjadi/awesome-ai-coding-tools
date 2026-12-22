@@ -1,0 +1,9 @@
+\section{Results}
+\subsection{RQ1: Catalog Composition}
+The v1 frozen snapshot (\texttt{d28d246}, 2026-12-14) contains 112 entries across 9 categories, led by Model Context Protocol (MCP) Servers for Coding (26, 23.2\%), Terminal \& CLI Pair Programmers (24, 21.4\%), and Running Agents in Parallel (22, 19.6\%).
+
+\subsection{RQ2: Evidence and Missingness}
+The compatibility registry holds 5 documentation-based records (Aider, Continue.dev, OpenCode, Cline, and Zed), whereas all 112 catalog entries lacked a recorded entry-level verification date at v1 freeze time. Preserving unknown fields exposes where community catalogs lack verified deployment claims.
+
+\subsection{RQ3: Hardware and Cost Scenarios}
+Using the Qwen2.5-Coder Instruct presets~\cite{hui2024qwen25coder} at 8,192 context tokens, 4.5 effective bits/weight, FP16 KV cache, 1 sequence, and 20\% overhead, estimated memory totals 2.28 GiB (3B), 5.31 GiB (7B), 11.04 GiB (14B), and 22.83 GiB (32B). Under the illustrative cost model, the fixed local scenario totals USD 30.18/month, while API expenditure rises by USD 6 per million input tokens, intersecting the USD 20 subscription line at $\approx 3.33$M input tokens and the local allocation line at $\approx 5.03$M input tokens.

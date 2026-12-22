@@ -1,0 +1,24 @@
+\section{Materials and Methods}
+\subsection{Study Design and Unit of Analysis}
+This study is a descriptive cross-sectional artifact analysis of the Awesome AI Coding Tools catalog. Each exact name and URL pair defines one entry, and duplicate pairs are rejected. Four data files supply the inventory, compatibility registry, model architecture presets, and measurement registry (pinned with Git commit and SHA-256 hashes in \texttt{paper/supplementary/snapshot/}).
+
+\subsection{Metadata and Evidence Policy}
+Null, empty, and explicitly unknown values are grouped into an \texttt{Unknown} category. Client pricing is tracked separately from inference pricing, and no evidence record is imputed by substring or spelling similarity. Each compatibility registry entry links a tool to an official documentation URL via an exact name and URL join.
+
+\subsection{Analytical GPU Memory Scenarios}
+For dense transformers with total parameters $P$, effective bits per weight $b$, layers $L$, KV heads $H$, head dimension $D$, context length $C$, concurrent sequences $S$, and KV bytes per element $q$, the idealized weight and cache terms in GiB are:
+\begin{equation}
+W = \frac{Pb}{8 \cdot 2^{30}}, \qquad K = \frac{2LHDCSq}{2^{30}}.
+\end{equation}
+Applying a runtime overhead allowance $\alpha$ yields:
+\begin{equation}
+M = (W + K)(1 + \alpha), \qquad F_B = \mathbf{1}(M \le B),
+\end{equation}
+where $B$ is the usable runtime memory budget in GiB.
+
+\subsection{Illustrative Cost Scenarios}
+The cost module separates fixed subscription fees, token-priced API usage, and local hardware allocation~\cite{sajjadi2026sustainability}. Given monthly input and output counts $I$ and $O$ (millions of tokens), unit prices $p_i$ and $p_o$, system power $w$ (watts), active hours $h$, electricity rate $r$ (USD/kWh), allocated purchase cost $A$, and horizon $m$ (months):
+\begin{equation}
+C_{\text{API}} = I p_i + O p_o, \qquad C_{\text{local}} = (w/1000)hr + A/m.
+\end{equation}
+The v1 reference demonstration sets $O = 0.2I$, $p_i = 3$, $p_o = 15$, subscription USD 20, $w = 200$, $h = 80$, $r = 0.15$, $A = 1000$, and $m = 36$. Prompt-cache discounts, billed \texttt{cost\_usd} replay, and empirical task-success comparisons are active extensions for v2.
