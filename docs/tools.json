@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-21",
-  "toolCount": 114,
+  "lastUpdated": "2026-12-22",
+  "toolCount": 115,
   "tools": [
     {
       "name": "Antigravity",
@@ -1889,6 +1889,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://semgrep.dev/"
+    },
+    {
+      "name": "SuperDiffs",
+      "url": "https://www.superdiffs.com/",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Hosted GitHub App that reviews pull requests and comments only when it can name a concrete way the code fails, with a second AI pass checking each finding first. Free for public open-source repos; free tier and paid Team plan for private repos; no local model support.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://www.superdiffs.com/"
     },
     {
       "name": "OpenHands",
