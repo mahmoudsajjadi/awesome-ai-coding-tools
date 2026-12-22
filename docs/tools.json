@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-19",
-  "toolCount": 114,
+  "lastUpdated": "2026-12-22",
+  "toolCount": 115,
   "tools": [
     {
       "name": "Antigravity",
@@ -1430,6 +1430,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/getremcp/remcp"
+    },
+    {
+      "name": "Seedream MCP",
+      "url": "https://github.com/AceDataCloud/SeedreamMCP",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "MCP server for turning a flattened design reference into positioned PNG layers that coding agents can reuse as UI assets. The MIT adapter uses a metered hosted API for image processing.",
+      "open_source": true,
+      "pricing": "paid",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/AceDataCloud/SeedreamMCP"
     },
     {
       "name": "Serena",
