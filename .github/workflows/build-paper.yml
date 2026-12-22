@@ -1,0 +1,24 @@
+name: Build Paper PDF
+
+on:
+  push:
+    branches: [main]
+    paths: ['paper/**']
+  pull_request:
+    paths: ['paper/**']
+
+jobs:
+  build_latex:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile LaTeX manuscript
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: paper
+          root_file: main.tex
+      - name: Upload compiled PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: codeai-atlas-draft-pdf
+          path: paper/main.pdf
