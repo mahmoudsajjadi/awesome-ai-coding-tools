@@ -133,6 +133,7 @@ TOOL_METADATA = {
     "Keploy": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/keploy/keploy"},
     "Qodo (CodiumAI)": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://www.qodo.ai/"},
     "Semgrep Assistant": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://semgrep.dev/"},
+    "SuperDiffs": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://www.superdiffs.com/"},
     "OpenHands": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/All-Hands-AI/OpenHands"},
     "Orbi": {"open_source": True, "pricing": "freemium", "license": "AGPL-3.0", "maintenance_status": "active", "source": "https://github.com/orbi-build/orbi"},
     "SWE-agent": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/princeton-nlp/SWE-agent"}
