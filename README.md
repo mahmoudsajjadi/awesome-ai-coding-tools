@@ -173,6 +173,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Qwen Code](https://github.com/QwenLM/qwen-code) — Open-source AI coding agent CLI by QwenLM for terminal-based code editing, debugging, and repository workflows.
 - [Roo Code](https://github.com/RooVetGit/Roo-Code) — Community-driven autonomous coding assistant extension for VS Code (repository archived May 2026).
 - [RTK (Rust Token Killer)](https://github.com/rtk-ai/rtk) — Single-binary Rust CLI proxy that reduces LLM token consumption on common developer commands with zero external dependencies.
+- [Ruvo](https://github.com/nri99/ruvo) — Open-source (MIT) terminal (`asc`) and web coding agent that runs on local models via llama.cpp; it checks its own work after every edit (`node --check`, `tsc`, `cargo check`, `py_compile`) and enforces its permission modes on the server.
 - [Xenon](https://github.com/xianyu-sheng/Xenon) — CLI coding agent that records every session event in an append-only hash chain verifiable on demand via `/evidence`, enforces deterministic hollow-answer checks, and exports manual verification checklists with multi-model and MCP client support.
 
 ### Running Agents in Parallel
