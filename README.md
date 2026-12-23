@@ -201,6 +201,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Sqwakie](https://sqwakie.si/) — Live dashboard and peer-to-peer CLI/MCP messaging for Claude Code and Codex agents across a team's machines, with project kanbans agents can start, review, and finish. Free for 2 people; FSL-1.1-ALv2 (source-available).
 - [Super Agent](https://super-agent.team/) — Desktop app for macOS and Windows that runs Claude Code or Codex across your own computers, takes tasks from a browser (including on your phone), and gives each bot its own approval level for file edits and commands. No local model support; closed source with a free plan (Pro $14.90/month).
 - [Superagent](https://github.com/pungme/superagent-desktop) — Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity in parallel, each agent in its own git worktree, with one chat that splits a job across them and a built-in browser the agents drive. No built-in local model support; free, MIT.
+- [Unsaid](https://github.com/pzzaworks/unsaid) — Open-source (MIT) CLI that runs one prompt with several coding agents, each in its own copy of the repository, and lists the decisions the prompt left open. Local model support depends on the agent CLI you run.
 - [Valo](https://getvalo.dev) — Desktop workspace that runs Claude Code, Codex and local Ollama models side by side on Windows, macOS and Linux, with per-tool permissions. Closed source with a free plan.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) — Kanban board dashboard to plan, dispatch, monitor, and review tasks across multiple agent CLIs.
 - [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html) — Hosted Windows desktop (Windows Server 2022) in the browser, one personal Windows account per user, with Claude Code, Codex, Cursor and VS Code preinstalled; run several agents side by side in separate terminal windows, and the desktop stays as you left it after you close the tab. Closed-source paid service with a 6-hour free trial, then hour packs or a monthly plan; no local LLM support.
@@ -259,6 +260,7 @@ Use these questions to narrow down the right tool for your setup:
 - [AI Lint](https://ai-lint.dosaygo.com/) - Agent instruction rules and checklists for code review and engineering quality; the free edition is for personal use, with paid packs for commercial use; local model support depends on the agent.
 - [agent-qa](https://vostride.com) — CLI and MCP agent for natural-language Web, Android and iOS testing, with persistent memory and validated self-improvement. Supports local models through OpenAI-compatible endpoints.
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Free MIT-licensed Claude Code plugin for website QA. It checks broken links, redirects, crawlability, and page metadata, and can write JSON-LD to source files.
+- [Byheart](https://github.com/pzzaworks/byheart) — Open-source (MIT) CLI that tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. Reads agent session logs; uses no model of its own.
 - [code-review-graph](https://github.com/tirth8205/code-review-graph) — Local-first code intelligence graph for MCP and CLI that builds a persistent codebase map so AI coding tools read only relevant context during reviews.
 - [CodeRabbit](https://coderabbit.ai/) — AI-driven pull request reviewer providing line-by-line feedback, sequence diagrams, and security vulnerability checks.
 - [Cover-Agent](https://github.com/Codium-ai/cover-agent) — Open-source generative testing tool that iteratively generates unit tests until target coverage is met.
@@ -267,6 +269,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Qodo (CodiumAI)](https://www.qodo.ai/) — Comprehensive code integrity platform analyzing PRs, writing regression tests, and enforcing code standards.
 - [Semgrep Assistant](https://semgrep.dev/) — Combines deterministic static analysis (AST rules) with LLM explanations to eliminate false-positive security findings.
 - [SuperDiffs](https://www.superdiffs.com/) — Hosted GitHub App that reviews pull requests and comments only when it can name a concrete way the code fails, with a second AI pass checking each finding first. Free for public open-source repos; free tier and paid Team plan for private repos; no local model support.
+- [Trodden](https://github.com/pzzaworks/trodden) — Open-source (MIT) CLI that reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones into the agent's instruction file. Uses no model of its own.
 
 ### Autonomous Software Engineers (SWE-bench)
 
