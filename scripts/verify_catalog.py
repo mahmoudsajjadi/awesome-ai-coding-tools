@@ -70,6 +70,7 @@ TOOL_METADATA = {
     "Tabby": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/TabbyML/tabby"},
     "Aider": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/paul-gauthier/aider"},
     "Avante.nvim": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/yetone/avante.nvim"},
+    "Claude Limit Saver": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/aaqilmohamedkt/claude-limit-saver"},
     "Claude Code": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://code.claude.com/docs"},
     "Cline": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/cline/cline"},
     "Codex CLI": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/openai/codex"},
