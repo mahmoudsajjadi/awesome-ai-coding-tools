@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-25",
-  "toolCount": 123,
+  "toolCount": 124,
   "tools": [
     {
       "name": "Antigravity",
@@ -1430,6 +1430,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/cooldk/kunavo-mcp"
+    },
+    {
+      "name": "MartLLM",
+      "url": "https://martllm.com/docs/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP server (Streamable HTTP, Bearer key) that lets a coding agent compare what 1,400+ chat, image, video, music and speech models cost per call and then run the one it picks through a single OpenAI- and Anthropic-compatible endpoint. It is an MCP server, not a model, so local-LLM support depends on the client; paid with no free tier, and the read-only catalog endpoint needs no key.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://martllm.com/docs/mcp"
     },
     {
       "name": "Memory Cloud",
