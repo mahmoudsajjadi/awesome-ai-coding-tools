@@ -26,5 +26,5 @@ Co-authors are added in order of joining and substantive contribution (see [AUTH
 | 1 | Seyed Mahmoud Sajjadi Mohammadabadi | Lead Author — Full v1 Draft, Dataset & Framework | Conceptualization, v1 manuscript, dataset, calculators, software | Completed (v1) | v1 |
 | 2 | `@jiangqizheng` (MeetNewAI) | §3.4 API Cost Accounting | 4-case cached-prefix vs. cold-trace JSONL fixture & cost note | Invited / In Progress | v2 |
 | 3 | Mahmoudreza Entezami | §4.3 / §5 Benchmarking & Resource Evaluation | Review & expand resource-aware benchmarking / sanity checks | Invited | v2 |
-| 4 | Xiao Cui (`@2018cx`) | §3.3 KV-Cache Residency & Peak Memory | Replay script, 20-row JSONL fixture & shared-prefix memory analysis | Invited / In Progress | v2 |
+| 4 | Xiao Cui (`@2018cx`, USTC) | §3.3 KV-Cache Residency & Peak Memory | Replay script, 20-row JSONL fixture & shared-prefix memory analysis | **Merged (v2)** (PR #123) | v2 |
 | 5+ | *Open* | §3.3 Hardware Lab / GPU Measurements | Reproducible GPU measurements (`measure_gpu.py`) & calibration | Open | v2+ |
