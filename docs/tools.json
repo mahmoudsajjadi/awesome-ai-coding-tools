@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-22",
-  "toolCount": 122,
+  "lastUpdated": "2026-12-25",
+  "toolCount": 123,
   "tools": [
     {
       "name": "Antigravity",
@@ -1430,6 +1430,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/cooldk/kunavo-mcp"
+    },
+    {
+      "name": "Memory Cloud",
+      "url": "https://www.memcloud.app/",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted cloud memory shared across coding Agents such as Claude Code, Codex, and Cursor through an MCP server, so a decision or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are Apache-2.0; the hosted service is closed source.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://www.memcloud.app/"
     },
     {
       "name": "Mint Modeler MCP",
