@@ -255,6 +255,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Ollama](https://ollama.com/) — The easiest way to get up and running with local models via a single terminal command (`ollama run qwen2.5-coder`).
 - [Outlier](https://outlier.host/) — Mac desktop app (Apple Silicon) that runs open-weight models such as Qwen locally, with a Pro coding agent that edits files and runs tests; free tier, Pro paid once.
 - [vLLM](https://github.com/vllm-project/vllm) — High-throughput, memory-efficient LLM serving engine featuring PagedAttention for production local deployments.
+- [9RouterX](https://github.com/yanstd888/9routerx) — Single-binary self-hosted Go LLM gateway and token saver (MIT license, [docs](https://9routerx.yanstd.dev)) with an embedded web dashboard, OpenAI/Anthropic/Gemini protocol translation, 416 provider entries, per-key budgets, and automatic failover for Claude Code, Cursor, Cline, and Codex.
 
 ### Automated Testing, QA & Code Review
 
