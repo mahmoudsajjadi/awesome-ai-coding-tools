@@ -1,0 +1,32 @@
+\section{Materials and Methods}
+\subsection{Study Design and Unit of Analysis}
+This study is a descriptive cross-sectional artifact analysis of the Awesome AI Coding Tools catalog. Each exact name and URL pair defines one entry, and duplicate pairs are rejected. Four data files supply the inventory, compatibility registry, model architecture presets, and measurement registry (pinned with Git commit and SHA-256 hashes in \texttt{paper/supplementary/snapshot/}).
+
+\subsection{Metadata and Evidence Policy}
+Null, empty, and explicitly unknown values are grouped into an \texttt{Unknown} category. Client pricing is tracked separately from inference pricing, and no evidence record is imputed by substring or spelling similarity. Each compatibility registry entry links a tool to an official documentation URL via an exact name and URL join.
+
+\subsection{Analytical GPU Memory Scenarios}
+For dense transformers with total parameters $P$, effective bits per weight $b$, layers $L$, KV heads $H$, head dimension $D$, context length $C$, concurrent sequences $S$, and KV bytes per element $q$, the idealized weight and cache terms in GiB are:
+\begin{equation}
+W = \frac{Pb}{8 \cdot 2^{30}}, \qquad K = \frac{2LHDCSq}{2^{30}}.
+\end{equation}
+Applying a runtime overhead allowance $\alpha$ yields:
+\begin{equation}
+M = (W + K)(1 + \alpha), \qquad F_B = \mathbf{1}(M \le B),
+\end{equation}
+where $B$ is the usable runtime memory budget in GiB.
+
+
+\paragraph{Concurrent KV-cache residency (v2 extension).}
+The preceding cache term assumes independent sequences that occupy their configured context simultaneously. To isolate residency from logical token volume, we replay $N=4$ synthetic sequences of $C=16{,}384$ tokens each, holding model parameters, effective weight precision (4.5 bits), KV precision ($q=2$ bytes), and overhead ($\alpha=0.2$) fixed. The serial schedule releases each context before the next arrives. Four concurrent schedules retain all contexts together and share an identical block-aligned prefix $p\in\{0,4096,8192,12288\}$ across sequences. With 16-token blocks, the replay increments and decrements references on allocation and release and counts the maximum number of distinct live slots. In the idealized no-eviction case, peak resident tokens satisfy
+\begin{equation}
+R_{\mathrm{serial}}=C,\qquad R_{\mathrm{concurrent}}=NC-(N-1)p.
+\end{equation}
+Replacing $CS$ by $R$ in $K$ gives the modeled peak total $M$. All schedules allocate $NC$ logical tokens; weights are counted once regardless of concurrency. The replay covers the four frozen Qwen2.5-Coder presets (20 model--schedule pairs). It tests full- and zero-sharing limits and cross-checks the serial and independent totals against the original calculator. The deterministic script and records accompany the paper in \texttt{supplementary/kv\_residency/}. AI assistance was used in drafting this extension and its reproduction script. This analytical control assumes exact prefix sharing and fully resident contexts; it does not measure device memory, execution time, API costs, or coding success.
+
+\subsection{Illustrative Cost Scenarios}
+The cost module separates fixed subscription fees, token-priced API usage, and local hardware allocation~\cite{sajjadi2026sustainability}. Given monthly input and output counts $I$ and $O$ (millions of tokens), unit prices $p_i$ and $p_o$, system power $w$ (watts), active hours $h$, electricity rate $r$ (USD/kWh), allocated purchase cost $A$, and horizon $m$ (months):
+\begin{equation}
+C_{\text{API}} = I p_i + O p_o, \qquad C_{\text{local}} = (w/1000)hr + A/m.
+\end{equation}
+The v1 reference demonstration sets $O = 0.2I$, $p_i = 3$, $p_o = 15$, subscription USD 20, $w = 200$, $h = 80$, $r = 0.15$, $A = 1000$, and $m = 36$. Prompt-cache discounts, billed \texttt{cost\_usd} replay, and empirical task-success comparisons are active extensions for v2.

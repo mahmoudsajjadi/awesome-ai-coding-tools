@@ -1,0 +1,27 @@
+{
+  "commit": "d28d2464dfe5e194575279b3c928b610cc0eea19",
+  "source": "https://github.com/mahmoudsajjadi/awesome-ai-coding-tools",
+  "frozen_utc": "2026-12-14T18:45:49.788033+00:00",
+  "files": {
+    "tools.json": {
+      "path": "docs/tools.json",
+      "sha256": "5bde8d55a1c67e84f965aa5820bce6d8363a18c5efca2b372d7ac473a792f746"
+    },
+    "evidence.json": {
+      "path": "docs/growth/evidence.json",
+      "sha256": "f3f43c020254718a4c5b127abe6a45f0e9c392624276a35e46b57993e829c294"
+    },
+    "models.json": {
+      "path": "docs/growth/v5/models.json",
+      "sha256": "ab6c7df7df6393f7b41559ae5028edcc0a3323986a59e5b749f34ff5a0499b27"
+    },
+    "benchmarks.json": {
+      "path": "docs/growth/benchmarks.json",
+      "sha256": "5f2de36741268b8d907ee2756542fbc5bd1cab18aa0ba21905409d9805c5b959"
+    },
+    "LICENSE.txt": {
+      "path": "LICENSE",
+      "sha256": "405f948e5d0f340abfa9fbfc97ed3471584d15da20b0350e6ebb36afc17b9585"
+    }
+  }
+}

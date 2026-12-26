@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "name": "Aider",
+      "catalog_url": "https://github.com/paul-gauthier/aider",
+      "interface": "terminal",
+      "local_models": true,
+      "provider": "Ollama",
+      "reviewed_on": "2026-12-11",
+      "source": "https://aider.chat/docs/llms/ollama.html",
+      "note": "Official documentation describes terminal pairing and local Ollama connectivity. No installation or telemetry test performed."
+    },
+    {
+      "name": "Continue.dev",
+      "catalog_url": "https://github.com/continuedev/continue",
+      "interface": "extension",
+      "local_models": true,
+      "provider": "Ollama",
+      "reviewed_on": "2026-12-11",
+      "source": "https://docs.continue.dev/customize/model-providers/top-level/ollama",
+      "note": "Official IDE extension documentation describes an Ollama model provider. Model capabilities and privacy settings require separate review."
+    },
+    {
+      "name": "OpenCode",
+      "catalog_url": "https://github.com/anomalyco/opencode",
+      "interface": "terminal",
+      "local_models": true,
+      "provider": "Ollama",
+      "reviewed_on": "2026-12-11",
+      "source": "https://opencode.ai/docs/models/",
+      "note": "Official model documentation describes local model discovery through Ollama, LM Studio and vLLM. No installation or telemetry test performed."
+    },
+    {
+      "name": "Cline",
+      "catalog_url": "https://github.com/cline/cline",
+      "interface": "extension",
+      "local_models": true,
+      "provider": "Ollama",
+      "reviewed_on": "2026-12-11",
+      "source": "https://docs.cline.bot/running-models-locally/overview",
+      "note": "Official documentation describes local inference in the VS Code extension and other interfaces. This record concerns the extension, not an exhaustive interface list."
+    },
+    {
+      "name": "Zed",
+      "catalog_url": "https://zed.dev/",
+      "interface": "ide",
+      "local_models": true,
+      "provider": "Ollama",
+      "reviewed_on": "2026-12-11",
+      "source": "https://zed.dev/docs/ai/use-a-local-model",
+      "note": "Official documentation describes using local providers for Zed-owned AI features. External agents and terminal threads may need separate configuration."
+    }
+  ]
+}

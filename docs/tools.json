@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-24",
-  "toolCount": 115,
+  "lastUpdated": "2026-12-26",
+  "toolCount": 124,
   "tools": [
     {
       "name": "Antigravity",
@@ -650,6 +650,23 @@
       "source": "https://github.com/rtk-ai/rtk"
     },
     {
+      "name": "Ruvo",
+      "url": "https://github.com/nri99/ruvo",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Open-source (MIT) terminal (`asc`) and web coding agent that runs on local models via llama.cpp; it checks its own work after every edit (`node --check`, `tsc`, `cargo check`, `py_compile`) and enforces its permission modes on the server.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/nri99/ruvo"
+    },
+    {
       "name": "Xenon",
       "url": "https://github.com/xianyu-sheng/Xenon",
       "category": "Terminal & CLI Pair Programmers",
@@ -837,6 +854,23 @@
       "source": "https://github.com/optimiware/kodama"
     },
     {
+      "name": "Lidnight",
+      "url": "https://lidnight.app/en/",
+      "category": "Running Agents in Parallel",
+      "description": "Native macOS menu bar companion app (Apple Silicon, macOS 13+) for monitoring parallel Claude Code, Codex CLI, Gemini CLI, Antigravity, Kiro, and local LLM (Ollama/LM Studio GPU) runs; tracks usage limits and local tokens, keeps a closed MacBook awake only while agents work, and forwards permission prompts to your phone over an encrypted relay. Closed source; free open-lid tier, Pro $9.99 one-time (7-day / 5-run trial).",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://lidnight.app/en/"
+    },
+    {
       "name": "MulmoTerminal",
       "url": "https://github.com/receptron/mulmoterminal",
       "category": "Running Agents in Parallel",
@@ -939,6 +973,23 @@
       "source": "https://github.com/integry/propr"
     },
     {
+      "name": "PzzaCode",
+      "url": "https://github.com/pzzaworks/pzza-code",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source (MIT) macOS desktop app that runs 29 coding agent CLIs, including Claude Code, Codex, Gemini CLI and OpenCode, in a grid of tmux-backed terminals with git worktree tasks and remote devices over SSH. It has no models of its own; local model support depends on the agent CLI you run.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/pzza-code"
+    },
+    {
       "name": "ruflo",
       "url": "https://github.com/ruvnet/ruflo",
       "category": "Running Agents in Parallel",
@@ -1005,6 +1056,40 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://super-agent.team/"
+    },
+    {
+      "name": "Superagent",
+      "url": "https://github.com/pungme/superagent-desktop",
+      "category": "Running Agents in Parallel",
+      "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity in parallel, each agent in its own git worktree, with one chat that splits a job across them and a built-in browser the agents drive. No built-in local model support; free, MIT.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pungme/superagent-desktop"
+    },
+    {
+      "name": "Unsaid",
+      "url": "https://github.com/pzzaworks/unsaid",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source (MIT) CLI that runs one prompt with several coding agents, each in its own copy of the repository, and lists the decisions the prompt left open. Local model support depends on the agent CLI you run.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/unsaid"
     },
     {
       "name": "Valo",
@@ -1362,6 +1447,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/cooldk/kunavo-mcp"
+    },
+    {
+      "name": "Memory Cloud",
+      "url": "https://www.memcloud.app/",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted cloud memory shared across coding Agents such as Claude Code, Codex, and Cursor through an MCP server, so a decision or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are Apache-2.0; the hosted service is closed source.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://www.memcloud.app/"
     },
     {
       "name": "Mint Modeler MCP",
@@ -1789,6 +1891,23 @@
       "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
     },
     {
+      "name": "Byheart",
+      "url": "https://github.com/pzzaworks/byheart",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Open-source (MIT) CLI that tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. Reads agent session logs; uses no model of its own.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/byheart"
+    },
+    {
       "name": "code-review-graph",
       "url": "https://github.com/tirth8205/code-review-graph",
       "category": "Automated Testing, QA & Code Review",
@@ -1906,6 +2025,40 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://semgrep.dev/"
+    },
+    {
+      "name": "SuperDiffs",
+      "url": "https://www.superdiffs.com/",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Hosted GitHub App that reviews pull requests and comments only when it can name a concrete way the code fails, with a second AI pass checking each finding first. Free for public open-source repos; free tier and paid Team plan for private repos; no local model support.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://www.superdiffs.com/"
+    },
+    {
+      "name": "Trodden",
+      "url": "https://github.com/pzzaworks/trodden",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Open-source (MIT) CLI that reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones into the agent's instruction file. Uses no model of its own.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/pzzaworks/trodden"
     },
     {
       "name": "OpenHands",

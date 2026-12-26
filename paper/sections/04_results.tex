@@ -1,0 +1,29 @@
+\section{Results}
+\subsection{RQ1: Catalog Composition}
+The v1 frozen snapshot (\texttt{d28d246}, 2026-12-14) contains 112 entries across 9 categories, led by Model Context Protocol (MCP) Servers for Coding (26, 23.2\%), Terminal \& CLI Pair Programmers (24, 21.4\%), and Running Agents in Parallel (22, 19.6\%).
+
+\subsection{RQ2: Evidence and Missingness}
+The compatibility registry holds 5 documentation-based records (Aider, Continue.dev, OpenCode, Cline, and Zed), whereas all 112 catalog entries lacked a recorded entry-level verification date at v1 freeze time. Preserving unknown fields exposes where community catalogs lack verified deployment claims.
+
+\subsection{RQ3: Hardware and Cost Scenarios}
+Using the Qwen2.5-Coder Instruct presets~\cite{hui2024qwen25coder} at 8,192 context tokens, 4.5 effective bits/weight, FP16 KV cache, 1 sequence, and 20\% overhead, estimated memory totals 2.28 GiB (3B), 5.31 GiB (7B), 11.04 GiB (14B), and 22.83 GiB (32B). Under the illustrative cost model, the fixed local scenario totals USD 30.18/month, while API expenditure rises by USD 6 per million input tokens, intersecting the USD 20 subscription line at $\approx 3.33$M input tokens and the local allocation line at $\approx 5.03$M input tokens.
+
+
+\paragraph{Residency under shared-prefix concurrency (v2 extension).}
+All five schedules process 65,536 logical tokens, yet the modeled peak varies from 16,384 distinct resident tokens in serial execution to 65,536 in concurrent independent execution. Sharing 4K, 8K, or 12K prefix tokens reduces the concurrent peak to 53,248, 40,960, or 28,672 slots, respectively (Table~\ref{tab:kv-residency}). On the 7B preset, an 8K shared prefix decreases the modeled total from 8.98 to 7.41 GiB under the fixed assumptions, crossing a nominal usable 8 GiB budget. Thus identical aggregate token volumes can imply different peak-memory feasibility depending on the schedule and cache reuse policy. This result is conditional on the modeled overhead and exact sharing; it does not establish empirical hardware fit or a performance gain.
+
+\begin{table}[htbp]
+\centering
+\caption{Modeled peak total memory (GiB) for four 16K contexts, holding the weight model and cache precision fixed. The shared columns assume an identical prefix of the indicated length. All values are analytical estimates, not GPU observations.}
+\label{tab:kv-residency}
+\begin{tabular}{lrrrrr}
+\toprule
+Preset & Serial & Independent & Shared 4K & Shared 8K & Shared 12K\\
+\midrule
+3B & 2.62 & 4.64 & 4.14 & 3.63 & 3.12\\
+7B & 5.83 & 8.98 & 8.20 & 7.41 & 6.62\\
+14B & 12.84 & 23.64 & 20.94 & 18.24 & 15.54\\
+32B & 25.23 & 39.63 & 36.03 & 32.43 & 28.83\\
+\bottomrule
+\end{tabular}
+\end{table}
