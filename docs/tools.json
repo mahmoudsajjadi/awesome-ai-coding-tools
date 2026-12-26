@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25",
-  "toolCount": 123,
+  "lastUpdated": "2026-12-26",
+  "toolCount": 124,
   "tools": [
     {
       "name": "Antigravity",
@@ -1175,6 +1175,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/radres/call-me"
+    },
+    {
+      "name": "Can MCP",
+      "url": "https://can.zeeland.studio/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Local-first infinite canvas MCP server (Web & macOS) that lets coding agents read selected cards, edit notes/docs, and generate or arrange architecture mind maps and flowcharts. Works with any MCP-compatible client and local LLMs. Free.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://can.zeeland.studio/mcp"
     },
     {
       "name": "Chrome DevTools MCP",
