@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25",
-  "toolCount": 123,
+  "lastUpdated": "2026-12-26",
+  "toolCount": 124,
   "tools": [
     {
       "name": "Antigravity",
@@ -665,6 +665,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/xianyu-sheng/Xenon"
+    },
+    {
+      "name": "Agent Teams",
+      "url": "https://agentteams.live/",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source orchestrator that groups coding agents into teams to divide and execute tasks autonomously (300+ models, 200+ LLM providers). Supports local models through Ollama and other OpenAI-compatible endpoints.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://agentteams.live/"
     },
     {
       "name": "AgentsChat",

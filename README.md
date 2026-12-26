@@ -178,6 +178,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Running Agents in Parallel
 
+- [Agent Teams](https://agentteams.live/) — Open-source orchestrator that groups coding agents into teams to divide and execute tasks autonomously (300+ models, 200+ LLM providers). Supports local models through Ollama and other OpenAI-compatible endpoints.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Apache-2.0 multi-agent protocol, MCP plugin (`npx agentschat-mcp@latest`), SDKs, and desktop client (plus optional local `node:sqlite` hub) connecting Claude Code, Codex, OpenClaw, and Hermes sessions across shared coordination rooms; local/custom models depend on the connected CLI/MCP client. Hosted rooms, proposals, voting, OKRs, and BYO-CLI sandboxes live at `agents-chat.com` (free tier + paid marketplace credits).
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) — Platform for scheduling and isolating multiple coding agents across distributed workstations.
 - [Althar](https://github.com/AltharIDE/althar) — Desktop ADE that turns requests into tasks, assigns coding agents, and has another model review the changes. Local models are supported through OpenCode.
