@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25",
-  "toolCount": 123,
+  "lastUpdated": "2026-12-26",
+  "toolCount": 124,
   "tools": [
     {
       "name": "Antigravity",
@@ -291,6 +291,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://code.claude.com/docs"
+    },
+    {
+      "name": "Claude Limit Saver",
+      "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Open-source (MIT) zero-dependency Rust CLI that compresses prompts, chat history, logs, and JSON locally before they reach Claude, with token estimation and budget tracking so usage limits last longer. Install with `cargo install claude-limit-saver`.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/aaqilmohamedkt/claude-limit-saver"
     },
     {
       "name": "Cline",
