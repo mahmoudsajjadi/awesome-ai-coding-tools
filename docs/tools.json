@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25",
-  "toolCount": 123,
+  "lastUpdated": "2026-12-26",
+  "toolCount": 124,
   "tools": [
     {
       "name": "Antigravity",
@@ -1243,6 +1243,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/upstash/context7"
+    },
+    {
+      "name": "Cublet",
+      "url": "https://github.com/Undertone0809/Cublet",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Open-source (MIT) macOS disk space analyzer and local Rust MCP server for inspecting APFS storage growth and performing explicitly authorized cleanup of rebuildable Xcode, Rust, Go, and package caches. Runs fully locally and works with Claude Code, Cursor, Codex, and local LLMs.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/Undertone0809/Cublet"
     },
     {
       "name": "Docsy",
