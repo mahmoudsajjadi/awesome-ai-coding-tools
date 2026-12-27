@@ -30,3 +30,10 @@ The cost module separates fixed subscription fees, token-priced API usage, and l
 C_{\text{API}} = I p_i + O p_o, \qquad C_{\text{local}} = (w/1000)hr + A/m.
 \end{equation}
 The v1 reference demonstration sets $O = 0.2I$, $p_i = 3$, $p_o = 15$, subscription USD 20, $w = 200$, $h = 80$, $r = 0.15$, $A = 1000$, and $m = 36$. Prompt-cache discounts, billed \texttt{cost\_usd} replay, and empirical task-success comparisons are active extensions for v2.
+
+\paragraph{Cached input at a fixed token budget (v2 extension).}
+The four synthetic traces in \texttt{supplementary/cached\_prefix\_cost.jsonl} each use 12{,}288 input and 2{,}048 output tokens. We count cached tokens $H$ as a subset of the input, so the estimated cost per attempt in USD is
+\[
+\widehat{C}(H)=\frac{(12{,}288-H)\times 4 + H\times 0.4 + 2{,}048\times 20}{10^6}.
+\]
+The fixture pins the 5 September 2026 rate snapshot for \texttt{gpt-5.6-sol} (USD per million tokens). A single cold call and three cold calls both cost an estimated USD 0.090112. When the second and third calls each reuse 3{,}072 input tokens, the estimate falls to USD 0.0679936, a 24.5\% reduction. A USD 1 budget thus covers 11 or 14 complete attempts under the respective assumptions. If any cached count is unreported, both the estimate and the attempt count remain unknown. The separate billed field \texttt{cost\_usd} is null throughout because the traces are synthetic.
