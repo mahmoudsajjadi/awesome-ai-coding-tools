@@ -21,7 +21,7 @@ jobs:
           working_directory: paper
           root_file: main.tex
       - name: Upload compiled PDF artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: codeai-atlas-draft-pdf
           path: paper/main.pdf
