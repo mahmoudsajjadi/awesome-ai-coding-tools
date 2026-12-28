@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-27",
-  "toolCount": 127,
+  "lastUpdated": "2026-12-28",
+  "toolCount": 130,
   "tools": [
     {
       "name": "Antigravity",
@@ -291,6 +291,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://code.claude.com/docs"
+    },
+    {
+      "name": "claude-kk",
+      "url": "https://github.com/kk43994/claude-kk",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Open-source (MIT) desktop client that installs and configures a Claude Code environment in one click, so users can sign in and start building without manual setup.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/kk43994/claude-kk"
     },
     {
       "name": "Claude Limit Saver",
@@ -1500,6 +1517,23 @@
       "source": "https://github.com/cooldk/kunavo-mcp"
     },
     {
+      "name": "MartLLM",
+      "url": "https://martllm.com/docs/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP server (Streamable HTTP, Bearer key) that lets a coding agent compare what chat, image, video, music and speech models cost per call and then run the one it picks through a single OpenAI- and Anthropic-compatible endpoint. It is an MCP server, not a model, so local-LLM support depends on the client; paid with no free tier, and the read-only catalog endpoint needs no key.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://martllm.com/docs/mcp"
+    },
+    {
       "name": "Memory Cloud",
       "url": "https://www.memcloud.app/",
       "category": "Model Context Protocol (MCP) Servers for Coding",
@@ -1940,6 +1974,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
+    },
+    {
+      "name": "BriefGuard",
+      "url": "https://briefguard.kasumi-lab.duckdns.org",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Deterministic 12-check pre-code brief checker for AI coding agents: scores a README or feature brief, returns a 0\u201310 verdict with line-cited evidence and plain-English fixes, and needs no login or model call.",
+      "open_source": false,
+      "pricing": "free",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://briefguard.kasumi-lab.duckdns.org"
     },
     {
       "name": "Byheart",
