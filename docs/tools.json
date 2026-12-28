@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-27",
-  "toolCount": 129,
+  "lastUpdated": "2026-12-28",
+  "toolCount": 131,
   "tools": [
     {
       "name": "Antigravity",
@@ -1685,6 +1685,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://myzaru.com/"
+    },
+    {
+      "name": "Zipline MCP",
+      "url": "https://zipline.fast/docs/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP server (Streamable HTTP at `https://zipline.fast/mcp`, GitHub OAuth) that lets a coding agent list GitHub Actions runs on Zipline's Linux runners, read job logs, and rerun or cancel jobs. It is an MCP server, not a model, so local-LLM support depends on the client. Closed source; freemium, with 12,000 runner vCPU-minutes free per month and $0.001 per vCPU-minute after that.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://zipline.fast/docs/mcp"
     },
     {
       "name": "Taskhold",
