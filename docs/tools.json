@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-28",
-  "toolCount": 131,
+  "toolCount": 132,
   "tools": [
     {
       "name": "Antigravity",
@@ -852,6 +852,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/manaflow-ai/cmux"
+    },
+    {
+      "name": "Cloving",
+      "url": "https://github.com/cloving-ai/cloving-ai",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source (MIT) CLI and local service that runs the coding agent you already use through TypeScript workflows committed in the repository: each agent turn runs in its own git work tree, checks run, review findings and failed checks go back for another round, and a person approves at the decisions you choose, with each approval tied to one exact commit. Local model support depends on the coding agent you run.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/cloving-ai/cloving-ai"
     },
     {
       "name": "Even",
