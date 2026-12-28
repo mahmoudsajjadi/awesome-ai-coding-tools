@@ -27,7 +27,7 @@ Catalog metadata is not independent testing. Free clients may have inference cos
 
 If the guide saved you time, [star it on GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) to keep it handy, or [contribute a correction](CONTRIBUTING.md).
 
-**Research & Collaboration:** This catalog and dataset are part of [**CodeAI Atlas: An Open Dataset and Framework for AI Coding Agents**](https://www.preprints.org/manuscript/202612.1778) (Preprints.org, Dec 2026). Contributors who submit PRs, hardware measurements, or verified evidence and want to collaborate on the broader research project (including potential co-authorship for substantial contributions) are welcome to reach out via an issue or PR.
+**Research & Collaboration:** This catalog and dataset are part of [**CodeAI Atlas: An Open Dataset and Framework for AI Coding Agents**](https://www.preprints.org/manuscript/202612.1778) (Preprints.org, Dec 2026) — [**Working Draft (v2-dev) & Author Tracker**](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/tree/main/paper). Contributors who submit PRs, hardware measurements, or verified evidence and want to collaborate on the broader research project (including potential co-authorship for substantial contributions) are welcome to reach out via an issue or PR.
 <!-- growth-v2:end -->
 
 
