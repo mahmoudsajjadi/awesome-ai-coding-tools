@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-28",
-  "toolCount": 131,
+  "toolCount": 132,
   "tools": [
     {
       "name": "Antigravity",
@@ -1600,6 +1600,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres"
+    },
+    {
+      "name": "QuoteMem",
+      "url": "https://github.com/QuoteMem/QuoteMem",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Local MCP server and CLI for checking earlier project decisions against the original quotes and revision history. It can use Ollama for embeddings and requires a separate chat model.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/QuoteMem/QuoteMem"
     },
     {
       "name": "ReMCP",
