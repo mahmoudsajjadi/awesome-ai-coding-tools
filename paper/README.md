@@ -2,6 +2,8 @@
 
 This directory holds the modular LaTeX source for **CodeAI Atlas: An Open Dataset and Framework for AI Coding Agents** (initialized from [Preprints.org v1](https://www.preprints.org/manuscript/202612.1778)).
 
+- **[Read Latest Compiled Draft PDF (`paper/main.pdf`)](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/blob/main/paper/main.pdf)** · **[Archived Preprint v1 PDF](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/blob/main/paper/releases/v1/CodeAI_Atlas_v1_preprints202612.1778.v1.pdf)**
+
 ## How Collaboration Works
 - **Modular sections:** Each section lives in `paper/sections/` so collaborators can edit their assigned section via a small GitHub PR (~2 hours) without merge conflicts.
 - **Auto-compiled PDF:** Every PR touching `paper/` automatically compiles `paper/main.tex` via GitHub Actions (`.github/workflows/build-paper.yml`).

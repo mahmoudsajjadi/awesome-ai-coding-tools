@@ -3,9 +3,12 @@ name: Build Paper PDF
 on:
   push:
     branches: [main]
-    paths: ['paper/**']
+    paths: ['paper/**', '!.github/**', '!paper/main.pdf']
   pull_request:
     paths: ['paper/**']
+
+permissions:
+  contents: write
 
 jobs:
   build_latex:
@@ -22,3 +25,10 @@ jobs:
         with:
           name: codeai-atlas-draft-pdf
           path: paper/main.pdf
+      - name: Commit updated draft PDF on main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f paper/main.pdf
+          git diff --cached --quiet || (git commit -m "docs(paper): update compiled v2-dev draft PDF [skip ci]" && git push)
