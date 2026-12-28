@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-27",
-  "toolCount": 129,
+  "lastUpdated": "2026-12-28",
+  "toolCount": 130,
   "tools": [
     {
       "name": "Antigravity",
@@ -1756,7 +1756,7 @@
     },
     {
       "name": "Devstral Small 2 (24B)",
-      "url": "https://mistral.ai/news/devstral-2/",
+      "url": "https://mistral.ai/news/devstral-2-vibe-cli/",
       "category": "Top Open-Weight Coding Models",
       "description": "24B open-weight coding model by Mistral featuring an extended 256k token context window optimized for repo reasoning and local execution.",
       "open_source": true,
@@ -1769,7 +1769,7 @@
       "inference_pricing": "unknown",
       "client_pricing": "unknown",
       "model_license": "Apache-2.0",
-      "source": "https://mistral.ai/news/devstral-2/"
+      "source": "https://mistral.ai/news/devstral-2-vibe-cli/"
     },
     {
       "name": "Llama-4 / CodeLlama Series",
