@@ -26,6 +26,7 @@ TOOL_METADATA = {
     "AI K-Stock Data": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/na77tech-creator/aikstockdata"},
     "Seedream MCP": {"open_source": True, "pricing": "paid", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/AceDataCloud/SeedreamMCP"},
     "Mint Modeler MCP": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcp.mint.gg/docs"},
+    "MOTSELL VPS Catalog MCP": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/motsell/vps-catalog-mcp"},
     "AI Lint": {"open_source": False, "pricing": "freemium", "license": "Personal use free / commercial paid", "maintenance_status": "active", "source": "https://ai-lint.dosaygo.com/"},
     "Taskhold": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://taskhold.com/"},
     "Buddy MCP Server": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://buddy.works/docs/ai-agents/mcp"},
