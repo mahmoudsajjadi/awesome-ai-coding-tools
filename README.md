@@ -279,6 +279,7 @@ Use these questions to narrow down the right tool for your setup:
 - [Semgrep Assistant](https://semgrep.dev/) — Combines deterministic static analysis (AST rules) with LLM explanations to eliminate false-positive security findings.
 - [SuperDiffs](https://www.superdiffs.com/) — Hosted GitHub App that reviews pull requests and comments only when it can name a concrete way the code fails, with a second AI pass checking each finding first. Free for public open-source repos; free tier and paid Team plan for private repos; no local model support.
 - [Trodden](https://github.com/pzzaworks/trodden) — Open-source (MIT) CLI that reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones into the agent's instruction file. Uses no model of its own.
+- [ward](https://github.com/whereisdw/ward) — Open-source (MIT) read-only Rust CLI that audits local Claude Code and Codex session logs for secret-file access, leaked secrets, destructive commands, and network calls. Runs locally with zero network calls and no model of its own.
 
 ### Autonomous Software Engineers (SWE-bench)
 
