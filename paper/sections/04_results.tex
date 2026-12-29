@@ -27,3 +27,24 @@ Preset & Serial & Independent & Shared 4K & Shared 8K & Shared 12K\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\paragraph{Sensitivity to runtime overhead (v2 extension).}
+We vary the uncalibrated overhead allowance (10\%, 20\%, 30\%, 40\%)
+across the four presets and five schedules in Table~\ref{tab:kv-residency},
+yielding 80 analytical scenarios at a usable budget $B=8$~GiB.
+The maximum admissible overhead is
+\begin{equation}
+\alpha_{\max}=\frac{B}{W+K}-1.
+\end{equation}
+A negative threshold means that even zero overhead exceeds the budget.
+The number of feasible model--schedule pairs is 9, 8, 7, and 7 of 20,
+respectively. For the 7B preset with an 8K shared prefix, estimated
+memory increases from 6.79 to 7.41, 8.03, and 8.64~GiB; the modeled
+feasibility boundary is $\alpha_{\max}\approx29.57\%$.
+Thus increasing overhead from 20\% to 30\% reverses its feasibility
+decision. These are illustrative sensitivities, not measured failure
+rates or calibrated overheads. The script in
+\path{supplementary/resource_evaluation/} independently verifies all
+20 residency and four synthetic cost records before generating the
+80 scenarios. This checks arithmetic consistency, not empirical accuracy.
+AI assistance was used in drafting this extension and its verification script.

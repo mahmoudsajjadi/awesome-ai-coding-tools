@@ -1,6 +1,37 @@
 \section{Discussion, Threats to Validity, and Conclusion}
 CodeAI Atlas supports an evidence-aware selection workflow over a single universal ranking. Expanding claim-level documentation audits, adding empirical GPU measurements via Hardware Lab, and integrating cached-prefix/billed cost accounting and PACE compute-matched evaluations are the primary next steps for v2.
 
-\textbf{Threats to Validity.} Catalog categories mix direct interfaces and supporting infrastructure; exact name/URL joins trade recall for precision; v1 presets cover dense architectures and uncalibrated overhead allowances; and live directories evolve rapidly, motivating commit-pinned snapshots.
+\paragraph{Resource-aware benchmarking protocol (proposed extension).}
+Future evaluations should use a fixed, versioned set of repository-level
+tasks, isolated execution environments and test-based resolution
+criteria~\cite{jimenez2024swebench,yang2024sweagent}.
+Pin repository revisions, agent/model versions, prompts, tool permissions,
+stopping rules and per-task budgets. Use identical tasks and repeated
+trials for each configuration. For orchestration comparisons, hold the
+underlying model fixed; across different models, equal token budgets do
+not necessarily imply equal computational work.
+Record success, input/output and cached tokens, elapsed time, and where
+available measured peak memory and billed cost, including retries and
+failed or timed-out runs.
+
+For $N>0$ evaluated task trials, let $y_i\in\{0,1\}$ indicate resolution
+within predefined limits and $c_i$ be the incurred cost of trial $i$.
+Alongside success rate $S$, report aggregate cost per successful trial:
+\begin{equation}
+S=\frac{\sum_{i=1}^{N}y_i}{N},\qquad
+C_{\mathrm{success}}=
+\frac{\sum_{i=1}^{N}c_i}{\sum_{i=1}^{N}y_i}.
+\end{equation}
+Include agent failures and timeouts in $N$ and their costs in the cost
+numerator; report infrastructure exclusions under prespecified rules.
+The cost ratio is undefined if no trials succeed or any evaluated cost
+is unknown. Separate API bills, price-based estimates and allocated
+local hardware/electricity costs. Report task-level variability across
+repeated runs and account for task dependence in paired comparisons.
+Compare success under fixed budgets and examine cost--success
+trade-offs~\cite{kapoor2025agents}.
+No agent-level task outcomes or cost per success are measured here.
+
+\textbf{Threats to Validity.} Catalog categories mix direct interfaces and supporting infrastructure; exact name/URL joins trade recall for precision; v1 presets cover dense architectures and uncalibrated overhead allowances; and live directories evolve rapidly, motivating commit-pinned snapshots. The sensitivity analysis varies only the assumed overhead and cannot establish real-device feasibility across runtimes, quantizers, or cache policies. Future task evaluations must address benchmark contamination, stochastic run-to-run variation, task-selection bias, changing API prices and missing telemetry; budget-matched results remain conditional on the selected tasks, system configurations and evaluation date.
 
 \textbf{Conclusion.} By keeping catalog labels, documented claims, analytical estimates, and empirical measurements distinct, CodeAI Atlas establishes a reproducible baseline for tool selection and empirical software engineering research.
