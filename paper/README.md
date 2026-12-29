@@ -23,10 +23,11 @@ This directory holds the modular LaTeX source for **CodeAI Atlas: An Open Datase
 ## Authors & Section Tracker
 Co-authors are added in order of joining and substantive contribution (see [AUTHORSHIP.md](../AUTHORSHIP.md)).
 
-| Order | Author | Assigned Section / Role | Contribution | Status | Preprint |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Seyed Mahmoud Sajjadi Mohammadabadi | Lead Author — Full v1 Draft, Dataset & Framework | Conceptualization, v1 manuscript, dataset, calculators, software | Completed (v1) | v1 |
-| 2 | `@jiangqizheng` (MeetNewAI) | §3.4 API Cost Accounting | 4-case cached-prefix vs. cold-trace JSONL fixture & cost note | **Merged (v2)** (PR #132; authorship TBD) | v2 |
-| 3 | Mahmoudreza Entezami (`@mentezami`) | §4.3 / §5 Benchmarking & Resource Evaluation | 80-scenario memory sensitivity analysis & evaluation protocol | **Merged (v2)** (PR #144) | v2 |
-| 4 | Xiao Cui (`@2018cx`, USTC) | §3.3 KV-Cache Residency & Peak Memory | Replay script, 20-row JSONL fixture & shared-prefix memory analysis | **Merged (v2)** (PR #123) | v2 |
-| 5+ | *Open* | §3.3 Hardware Lab / GPU Measurements | Reproducible GPU measurements (`measure_gpu.py`) & calibration | Open | v2+ |
+| Order | Author | Primary Subsection | Specific Contribution & Artifacts | Cross-Review | Status | Preprint |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Seyed Mahmoud Sajjadi Mohammadabadi | Lead Author (All v1) | Conceptualization, v1 manuscript, dataset, calculators, software | Full manuscript | Completed (v1) | v1 |
+| 2 | `@jiangqizheng` (MeetNewAI) | §3.4 API Cost Accounting | 4-trace cached-prefix vs. cold-trace JSONL (`cached_prefix_cost.jsonl`) | — | **Merged (v2)** (PR #132; authorship TBD) | v2 |
+| 3 | Mahmoudreza Entezami (`@mentezami`) | §4.3 / §5 Resource Evaluation | 80-scenario memory sensitivity (`resource_evaluation/evaluate.py`, CSV) & protocol | §3.3 / §4.3 | **Merged (v2)** (PR #144) | v2 |
+| 4 | Xiao Cui (`@2018cx`, USTC) | §3.3 / §4.3 KV-Cache Residency | Shared-prefix block replay (`kv_residency/replay.py`, 20-row JSONL) | — | **Merged (v2)** (PR #123) | v2 |
+| 5 | Dr. Anas Bedraoui (`@AnasBedr`, UTRGV / UM6P) | §3.5 / §4.4 Failure & Missingness Bias | Ranking reversals under timeouts/failures, sensitivity code & figures (`failure_bias/`) | §3.2 / §4.2 | Invited / In Progress | v2 |
+| 6+ | *Open* | §3.3 / §4.5 Hardware Lab | Reproducible GPU measurements (`measure_gpu.py`) & calibration | Assigned on join | Open | v2+ |
