@@ -32,7 +32,7 @@ C_{\text{API}} = I p_i + O p_o, \qquad C_{\text{local}} = (w/1000)hr + A/m.
 The v1 reference demonstration sets $O = 0.2I$, $p_i = 3$, $p_o = 15$, subscription USD 20, $w = 200$, $h = 80$, $r = 0.15$, $A = 1000$, and $m = 36$. Prompt-cache discounts, billed \texttt{cost\_usd} replay, and empirical task-success comparisons are active extensions for v2.
 
 \paragraph{Cached input at a fixed token budget (v2 extension).}
-The four synthetic traces in \texttt{supplementary/cached\_prefix\_cost.jsonl} each use 12{,}288 input and 2{,}048 output tokens. We count cached tokens $H$ as a subset of the input, so the estimated cost per attempt in USD is
+The four synthetic traces each use 12{,}288 input and 2{,}048 output tokens and are stored in \path{supplementary/cached_prefix_cost.jsonl}. We count cached tokens $H$ as a subset of the input, so the estimated cost per attempt in USD is
 \[
 \widehat{C}(H)=\frac{(12{,}288-H)\times 4 + H\times 0.4 + 2{,}048\times 20}{10^6}.
 \]
