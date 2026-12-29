@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-28",
-  "toolCount": 131,
+  "lastUpdated": "2026-12-29",
+  "toolCount": 132,
   "tools": [
     {
       "name": "Antigravity",
@@ -903,6 +903,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://lidnight.app/en/"
+    },
+    {
+      "name": "mcptask.online",
+      "url": "https://mcptask.online/?language=en&utm_source=awesome-ai-coding-tools",
+      "category": "Running Agents in Parallel",
+      "description": "Hosted task queue shared by people and AI developers, with a CLI runner on your own macOS, Linux or Windows machines that drives Claude Code, Codex CLI or OpenCode and, in projects with a Git remote, opens a pull request per task. Local models through Ollama; closed source, 30-day free trial, then paid.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://mcptask.online/runner?language=en"
     },
     {
       "name": "MulmoTerminal",

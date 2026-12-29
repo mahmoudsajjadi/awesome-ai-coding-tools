@@ -102,6 +102,7 @@ TOOL_METADATA = {
     "Shabash": {"open_source": False, "pricing": "free", "license": "Proprietary", "maintenance_status": "active", "source": "https://shaba.sh/"},
     "Sqwakie": {"open_source": False, "pricing": "freemium", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://sqwakie.si/"},
     "Even": {"open_source": False, "pricing": "free", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://github.com/evenworkspace/even"},
+    "mcptask.online": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcptask.online/runner?language=en"},
     "Super Agent": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://super-agent.team/"},
     "Superagent": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/pungme/superagent-desktop"},
     "Valo": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://getvalo.dev"},
