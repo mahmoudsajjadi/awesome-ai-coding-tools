@@ -25,7 +25,7 @@ Co-authors are added in order of joining and substantive contribution (see [AUTH
 
 | Order | Author | Primary Subsection | Specific Contribution & Artifacts | Cross-Review | Status | Preprint |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Seyed Mahmoud Sajjadi Mohammadabadi | Lead Author (All v1) | Conceptualization, v1 manuscript, dataset, calculators, software | Full manuscript | Completed (v1) | v1 |
+| 1 | Dr. Seyed Mahmoud Sajjadi Mohammadabadi | Lead Author (All v1) | Conceptualization, v1 manuscript, dataset, calculators, software | Full manuscript | Completed (v1) | v1 |
 | 2 | `@jiangqizheng` (MeetNewAI) | §3.4 API Cost Accounting | 4-trace cached-prefix vs. cold-trace JSONL (`cached_prefix_cost.jsonl`) | — | **Merged (v2)** (PR #132; authorship TBD) | v2 |
 | 3 | Mahmoudreza Entezami (`@mentezami`) | §4.3 / §5 Resource Evaluation | 80-scenario memory sensitivity (`resource_evaluation/evaluate.py`, CSV) & protocol | §3.3 / §4.3 | **Merged (v2)** (PR #144) | v2 |
 | 4 | Xiao Cui (`@2018cx`, USTC) | §3.3 / §4.3 KV-Cache Residency | Shared-prefix block replay (`kv_residency/replay.py`, 20-row JSONL) | — | **Merged (v2)** (PR #123) | v2 |
