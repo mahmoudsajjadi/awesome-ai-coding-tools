@@ -3,7 +3,7 @@
 The v1 frozen snapshot (\texttt{d28d246}, 2026-12-14) contains 112 entries across 9 categories, led by Model Context Protocol (MCP) Servers for Coding (26, 23.2\%), Terminal \& CLI Pair Programmers (24, 21.4\%), and Running Agents in Parallel (22, 19.6\%).
 
 \subsection{RQ2: Evidence and Missingness}
-The compatibility registry holds 5 documentation-based records (Aider, Continue.dev, OpenCode, Cline, and Zed), whereas all 112 catalog entries lacked a recorded entry-level verification date at v1 freeze time. Preserving unknown fields exposes where community catalogs lack verified deployment claims.
+The compatibility registry holds 5 documentation-based records (Aider, Continue.dev, OpenCode, Cline, and Zed), whereas all 112 catalog entries lacked a recorded entry-level verification date at v1 freeze time. Preserving unknown fields exposes where community catalogs lack verified deployment claims. The independent frozen-snapshot cross-check reproduces all five exact name--URL joins; five of the 41 direct-interface entries have affirmative documented local-provider records. All 112 entries have unknown client and inference pricing fields, and all eight model entries record a model license. The 104 non-model rows with null model-license fields are excluded from that model-specific denominator. These are coverage counts of recorded evidence, not an independent review of each linked documentation claim.
 
 \subsection{RQ3: Hardware and Cost Scenarios}
 Using the Qwen2.5-Coder Instruct presets~\cite{hui2024qwen25coder} at 8,192 context tokens, 4.5 effective bits/weight, FP16 KV cache, 1 sequence, and 20\% overhead, estimated memory totals 2.28 GiB (3B), 5.31 GiB (7B), 11.04 GiB (14B), and 22.83 GiB (32B). Under the illustrative cost model, the fixed local scenario totals USD 30.18/month, while API expenditure rises by USD 6 per million input tokens, intersecting the USD 20 subscription line at $\approx 3.33$M input tokens and the local allocation line at $\approx 5.03$M input tokens.
@@ -48,3 +48,51 @@ rates or calibrated overheads. The script in
 20 residency and four synthetic cost records before generating the
 80 scenarios. This checks arithmetic consistency, not empirical accuracy.
 AI assistance was used in drafting this extension and its verification script.
+
+\subsection{Failure Handling and Ranking Sensitivity}
+\label{sec:failure-results}
+The audit contains 5,500 published task-run records (11 configurations,
+500 common tasks each). Every resolved flag and cost is present; two
+zero-cost non-resolutions are retained as reported, not interpreted as
+proof of a free or unattempted run. At both USD 0.25 and USD 0.50
+retrospective ceilings, 41 of 55 unordered configuration pairs reverse
+their strict ordering when the denominator changes from the full roster
+to records within the ceiling. For example, at USD 0.50 the MiniMax 2.5
+(high) submission reports 379 successes within the ceiling, versus 183
+for Claude 4.5 Opus (high), giving 75.8\% versus 36.6\% on the common
+500-task denominator. Selecting only within-ceiling records changes these
+to 379/496 (76.4\%) versus 183/202 (90.6\%), reversing the comparison
+(Figure~\ref{fig:failure-bias}, panel A). This is a denominator-dependent
+comparison of the released runs, not evidence that either system would
+perform better under a prospective equal-budget protocol. When the
+ceiling reaches USD 5, every reported cost is within it and no strict
+reversal remains. The full-roster masking sensitivity also shows that
+hiding just two known failures of the Claude 4.6 Opus submission would
+change 378/500 (75.6\%) to 378/498 (75.9\%), overtaking a comparator
+with 379/500 (75.8\%); no actual omission is alleged.
+
+In the synthetic fixed-ceiling control, the full-roster rates are 60\%
+(A) and 55\% (B), yet omitting only nine known B timeouts suffices for a
+strict reversal, and omitting all twenty yields 55/80=68.75\%.
+If instead those 20 B outcomes were genuinely unobserved, the B success
+fraction would be bounded by [55\%,75\%] under
+Equation~\ref{eq:failure-bounds}; A's 60\% lies inside this range.
+Removing known timeout costs would also reduce the reported B
+cost/success from USD 1.29 to USD 0.92 while changing neither its actual
+expenditure nor its verified successes. These synthetic counts and
+costs are not measured agent outcomes. The distinction between known
+non-resolution and missing outcomes is therefore consequential for both
+accuracy and resource reporting (panel B).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{supplementary/failure_bias/denominator_sensitivity.pdf}
+\caption{Denominator sensitivity: panel A uses public SWE-bench Verified
+records, comparing full-roster and within-ceiling rates over all 55
+configuration pairs at each retrospective recorded-cost ceiling; undefined
+conditional rates are not counted as reversals. Panel B is a separate
+analytic equal-ceiling control: selectively omitting known timeouts
+(red curve) differs from genuine unknown outcomes (shaded sharp bounds).
+Neither panel measures prospective capped execution.}
+\label{fig:failure-bias}
+\end{figure}
