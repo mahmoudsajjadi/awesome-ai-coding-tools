@@ -23,8 +23,10 @@ CATEGORIES = [
 # Tool metadata overrides and factual catalog data
 # Fields: open_source (bool), pricing (free / freemium / paid), license (str), maintenance_status (active / slow / inactive)
 TOOL_METADATA = {
+    "AI K-Stock Data": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/na77tech-creator/aikstockdata"},
     "Seedream MCP": {"open_source": True, "pricing": "paid", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/AceDataCloud/SeedreamMCP"},
     "Mint Modeler MCP": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcp.mint.gg/docs"},
+    "AI Change Reviewer": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/theihtishaam/ai-change-reviewer"},
     "AI Lint": {"open_source": False, "pricing": "freemium", "license": "Personal use free / commercial paid", "maintenance_status": "active", "source": "https://ai-lint.dosaygo.com/"},
     "Taskhold": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://taskhold.com/"},
     "Buddy MCP Server": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://buddy.works/docs/ai-agents/mcp"},
@@ -90,6 +92,7 @@ TOOL_METADATA = {
     "Ruvo": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/nri99/ruvo"},
     "Xenon": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/xianyu-sheng/Xenon"},
     "Bivy": {"open_source": True, "pricing": "freemium", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/bivysh/bivy"},
+    "Briareus": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://briareus.argonixy.com/"},
     "Carbon Forge": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://carbonforge.dev/"},
     "ccmanager": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/kbwo/ccmanager"},
     "Claude Squad": {"open_source": True, "pricing": "free", "license": "AGPL-3.0", "maintenance_status": "active", "source": "https://github.com/smtg-ai/claude-squad"},
@@ -102,6 +105,7 @@ TOOL_METADATA = {
     "Shabash": {"open_source": False, "pricing": "free", "license": "Proprietary", "maintenance_status": "active", "source": "https://shaba.sh/"},
     "Sqwakie": {"open_source": False, "pricing": "freemium", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://sqwakie.si/"},
     "Even": {"open_source": False, "pricing": "free", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://github.com/evenworkspace/even"},
+    "mcptask.online": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcptask.online/runner?language=en"},
     "Super Agent": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://super-agent.team/"},
     "Superagent": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/pungme/superagent-desktop"},
     "Valo": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://getvalo.dev"},
