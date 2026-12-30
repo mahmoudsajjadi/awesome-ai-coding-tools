@@ -786,6 +786,23 @@
       "source": "https://github.com/bivysh/bivy"
     },
     {
+      "name": "Briareus",
+      "url": "https://briareus.argonixy.com/",
+      "category": "Running Agents in Parallel",
+      "description": "Mac app (macOS 12 or later) that keeps several Claude accounts open side by side, moves Claude Code sessions between them, and stops a message sent from an account that is not assigned to that client's folders. Codex and Grok can be opened side by side only. No local model support; closed source, 7-day trial, then $19 once.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://briareus.argonixy.com/"
+    },
+    {
       "name": "Carbon Forge",
       "url": "https://carbonforge.dev/",
       "category": "Running Agents in Parallel",
