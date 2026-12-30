@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-29",
-  "toolCount": 132,
+  "toolCount": 135,
   "tools": [
     {
       "name": "Antigravity",
@@ -87,6 +87,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://trypear.ai/"
+    },
+    {
+      "name": "TheGitAI",
+      "url": "https://thegit.ai/",
+      "category": "Standalone Agentic IDEs",
+      "description": "Multimodal AI coding agent for Linux, macOS and Windows, as a CLI and a desktop app with a built-in IDE, with cloud models from several labs that you can switch mid-session. Optional computer use on Linux (Wayland and X11), macOS and Windows 11, on your screen or a separate background screen (Linux and macOS), and an optional Chrome extension for your signed-in browser.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://thegit.ai/"
     },
     {
       "name": "Trae",
