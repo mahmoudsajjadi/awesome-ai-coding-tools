@@ -1,0 +1,75 @@
+{
+  "configuration_count": 11,
+  "tasks_each": 500,
+  "total_task_runs": 5500,
+  "zero_cost_records": 2,
+  "all_pairs_per_budget": 55,
+  "pairwise_reversals": [
+    {
+      "budget_usd": "0.025",
+      "strict_reversals": 2,
+      "same_strict_order": 4,
+      "tie_in_either": 0,
+      "undefined_conditional": 49,
+      "all_pairs": 55
+    },
+    {
+      "budget_usd": "0.05",
+      "strict_reversals": 5,
+      "same_strict_order": 5,
+      "tie_in_either": 0,
+      "undefined_conditional": 45,
+      "all_pairs": 55
+    },
+    {
+      "budget_usd": "0.10",
+      "strict_reversals": 22,
+      "same_strict_order": 13,
+      "tie_in_either": 1,
+      "undefined_conditional": 19,
+      "all_pairs": 55
+    },
+    {
+      "budget_usd": "0.25",
+      "strict_reversals": 41,
+      "same_strict_order": 14,
+      "tie_in_either": 0,
+      "undefined_conditional": 0,
+      "all_pairs": 55
+    },
+    {
+      "budget_usd": "0.50",
+      "strict_reversals": 41,
+      "same_strict_order": 14,
+      "tie_in_either": 0,
+      "undefined_conditional": 0,
+      "all_pairs": 55
+    },
+    {
+      "budget_usd": "1",
+      "strict_reversals": 24,
+      "same_strict_order": 30,
+      "tie_in_either": 1,
+      "undefined_conditional": 0,
+      "all_pairs": 55
+    },
+    {
+      "budget_usd": "2",
+      "strict_reversals": 5,
+      "same_strict_order": 49,
+      "tie_in_either": 1,
+      "undefined_conditional": 0,
+      "all_pairs": 55
+    },
+    {
+      "budget_usd": "5",
+      "strict_reversals": 0,
+      "same_strict_order": 53,
+      "tie_in_either": 2,
+      "undefined_conditional": 0,
+      "all_pairs": 55
+    }
+  ],
+  "first_synthetic_reversal_hidden_timeouts": 9,
+  "notes": "Retrospective recorded cost, not prospective resource-matched experiment. No failure reason is inferred."
+}

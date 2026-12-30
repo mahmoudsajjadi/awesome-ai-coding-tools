@@ -1,0 +1,16 @@
+{
+  "snapshot_commit": "d28d2464dfe5e194575279b3c928b610cc0eea19",
+  "hashes_checked": 5,
+  "catalog_rows": 112,
+  "direct_interface_rows": 41,
+  "evidence_records": 5,
+  "matched_evidence_records": 5,
+  "direct_interface_affirmative_local_records": 5,
+  "missing_verification_dates": 112,
+  "unknown_client_price": 112,
+  "unknown_inference_price": 112,
+  "model_rows": 8,
+  "model_rows_unknown_model_license": 0,
+  "non_model_rows": 104,
+  "non_model_rows_unknown_model_license": 104
+}
