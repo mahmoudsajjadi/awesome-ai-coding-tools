@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-30",
-  "toolCount": 135,
+  "toolCount": 138,
   "tools": [
     {
       "name": "Antigravity",
@@ -1702,6 +1702,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/oraios/serena"
+    },
+    {
+      "name": "Silt MCP",
+      "url": "https://silt.app/docs/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "MCP server inside Silt, a canvas for designing on a live running React app. Claude Code, Codex and Cursor connect to it to list and choose canvases, read canvas context, and place or edit real components on the canvas. Setup guide: https://github.com/Siltai/silt-mcp-guide",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://silt.app/docs/mcp"
     },
     {
       "name": "sqlite-graph-memory",
