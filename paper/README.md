@@ -29,5 +29,5 @@ Co-authors are added in order of joining and substantive contribution (see [AUTH
 | 2 | `@jiangqizheng` (MeetNewAI) | §3.4 API Cost Accounting | 4-trace cached-prefix vs. cold-trace JSONL (`cached_prefix_cost.jsonl`) | — | **Merged (v2)** (PR #132; authorship TBD) | v2 |
 | 3 | Mahmoudreza Entezami (`@mentezami`) | §4.3 / §5 Resource Evaluation | 80-scenario memory sensitivity (`resource_evaluation/evaluate.py`, CSV) & protocol | §3.3 / §4.3 | **Merged (v2)** (PR #144) | v2 |
 | 4 | Xiao Cui (`@2018cx`, USTC) | §3.3 / §4.3 KV-Cache Residency | Shared-prefix block replay (`kv_residency/replay.py`, 20-row JSONL) | — | **Merged (v2)** (PR #123) | v2 |
-| 5 | Dr. Anas Bedraoui (`@AnasBedr`, UTRGV / UM6P) | §3.5 / §4.4 Failure & Missingness Bias | Ranking reversals under timeouts/failures, sensitivity code & figures (`failure_bias/`) | §3.2 / §4.2 | Invited / In Progress | v2 |
+| 5 | Dr. Anas Bedraoui (`@AnasBedr`, UTRGV / UM6P) | §3.5 / §4.4 Failure & Missingness Bias | 5,500-run SWE-bench Verified denominator sensitivity, bounds & figures (`failure_bias/`) | §3.2 / §4.2 | **Merged (v2)** (PR #153) | v2 |
 | 6+ | *Open* | §3.3 / §4.5 Hardware Lab | Reproducible GPU measurements (`measure_gpu.py`) & calibration | Assigned on join | Open | v2+ |
