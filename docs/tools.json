@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-29",
-  "toolCount": 132,
+  "lastUpdated": "2026-12-30",
+  "toolCount": 135,
   "tools": [
     {
       "name": "Antigravity",
@@ -1464,6 +1464,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/github"
+    },
+    {
+      "name": "Health Vietnam",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Keyless hosted Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), OpenAPI/Agent Card specs, static CSV exports, and 5 installable `SKILL.md` clinical/nutrition skills covering 60 browser-private clinical calculators, 52 evidence-based quiz methodologies, and 134,700+ Vietnam medical & BHYT facilities across 15 languages (educational reference only, Zero-PHI). It is an MCP server and skill/reference collection, so local-LLM support depends on the MCP client. Free; public repository/data exports licensed under CC BY 4.0.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "CC-BY-4.0",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/healthvietnam/healthvietnam.com"
     },
     {
       "name": "Ironheights",
