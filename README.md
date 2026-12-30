@@ -185,6 +185,7 @@ Use these questions to narrow down the right tool for your setup:
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) — Platform for scheduling and isolating multiple coding agents across distributed workstations.
 - [Althar](https://github.com/AltharIDE/althar) — Desktop ADE that turns requests into tasks, assigns coding agents, and has another model review the changes. Local models are supported through OpenCode.
 - [Bivy](https://github.com/bivysh/bivy) — Workspace that runs Claude Code, Codex, OpenCode, Pi and other agent CLIs as sessions on your own Mac or Linux machines or a hosted cloud computer, steered from a browser or phone, with approvals and automations started by GitHub, CI or a schedule. Local models via Ollama, LM Studio or vLLM endpoints for Pi; MIT, self-hostable.
+- [Briareus](https://briareus.argonixy.com/) — Mac app (macOS 12 or later) that keeps several Claude accounts open side by side, moves Claude Code sessions between them, and stops a message sent from an account that is not assigned to that client's folders. Codex and Grok can be opened side by side only. No local model support; closed source, 7-day trial, then $19 once.
 - [Carbon Forge](https://carbonforge.dev/) — Hosted source control (a web service reached over MCP, no local model involved) where each coding agent works in a lane, a set of patches over the trunk, instead of a git worktree. A patch that no longer applies is reported as a named conflict rather than merged automatically, and git history is rendered from the record and pushed to GitHub.
 - [ccmanager](https://github.com/kbwo/ccmanager) — Session manager for coordinating parallel CLI agent workflows across multiple repositories.
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) — Terminal manager for running multiple concurrent coding agent sessions across terminal tabs.
@@ -268,6 +269,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Automated Testing, QA & Code Review
 
+- [AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer) — Free, MIT-licensed CLI that tests selected Git hunks in a clean copy and checks which omitted edits restore a passing test. It runs offline without a model, and optional local LLM support depends on the connected client.
 - [AI Lint](https://ai-lint.dosaygo.com/) - Agent instruction rules and checklists for code review and engineering quality; the free edition is for personal use, with paid packs for commercial use; local model support depends on the agent.
 - [agent-qa](https://vostride.com) — CLI and MCP agent for natural-language Web, Android and iOS testing, with persistent memory and validated self-improvement. Supports local models through OpenAI-compatible endpoints.
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Free MIT-licensed Claude Code plugin for website QA. It checks broken links, redirects, crawlability, and page metadata, and can write JSON-LD to source files.
@@ -286,6 +288,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Autonomous Software Engineers (SWE-bench)
 
+- [Automatio](https://automatio.ai/) — Hosted web app (closed source, cloud models, no local LLM support): an AI agent that writes and runs code, does research in a real browser and returns the result. Free to start, paid plans.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) — Autonomous software development agent capable of writing code, browsing the web, and running dockerized execution sandboxes.
 - [Orbi](https://orbi.build/) — Self-hosted CLI orchestrator built on the Pi coding agent that picks up labeled GitHub Issues in isolated git worktrees, runs a separate review session against acceptance criteria, merges once CI passes, and publishes tagged releases. Supports local models (Ollama, vLLM, llama.cpp) and cloud providers via OpenAI-compatible APIs; dual-licensed under AGPL-3.0 or the Sustainable Use License, with a hosted cloud option.
 - [SWE-agent](https://github.com/princeton-nlp/SWE-agent) — Open-source agent developed by Princeton that resolves real GitHub issues on the SWE-bench benchmark using an Agent-Computer Interface (ACI).

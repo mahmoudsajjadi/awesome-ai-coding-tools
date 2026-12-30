@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-29",
-  "toolCount": 135,
+  "lastUpdated": "2026-12-30",
+  "toolCount": 138,
   "tools": [
     {
       "name": "Antigravity",
@@ -784,6 +784,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/bivysh/bivy"
+    },
+    {
+      "name": "Briareus",
+      "url": "https://briareus.argonixy.com/",
+      "category": "Running Agents in Parallel",
+      "description": "Mac app (macOS 12 or later) that keeps several Claude accounts open side by side, moves Claude Code sessions between them, and stops a message sent from an account that is not assigned to that client's folders. Codex and Grok can be opened side by side only. No local model support; closed source, 7-day trial, then $19 once.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://briareus.argonixy.com/"
     },
     {
       "name": "Carbon Forge",
@@ -1993,6 +2010,23 @@
       "source": "https://github.com/vllm-project/vllm"
     },
     {
+      "name": "AI Change Reviewer",
+      "url": "https://github.com/theihtishaam/ai-change-reviewer",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Free, MIT-licensed CLI that tests selected Git hunks in a clean copy and checks which omitted edits restore a passing test. It runs offline without a model, and optional local LLM support depends on the connected client.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/theihtishaam/ai-change-reviewer"
+    },
+    {
       "name": "AI Lint",
       "url": "https://ai-lint.dosaygo.com/",
       "category": "Automated Testing, QA & Code Review",
@@ -2246,6 +2280,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/whereisdw/ward"
+    },
+    {
+      "name": "Automatio",
+      "url": "https://automatio.ai/",
+      "category": "Autonomous Software Engineers (SWE-bench)",
+      "description": "Hosted web app (closed source, cloud models, no local LLM support): an AI agent that writes and runs code, does research in a real browser and returns the result. Free to start, paid plans.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://automatio.ai/"
     },
     {
       "name": "OpenHands",
