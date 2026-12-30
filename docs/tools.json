@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-15",
-  "toolCount": 113,
+  "lastUpdated": "2026-12-30",
+  "toolCount": 114,
   "tools": [
     {
       "name": "Antigravity",
@@ -1362,6 +1362,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://mcp.mint.gg/docs"
+    },
+    {
+      "name": "NeoMundi Measurement MCP",
+      "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Local stdio server and Codex plugin for measuring AI responses and retrieving observations during development and testing. Works through a NeoMundi API key, independently of the MCP client's model.",
+      "open_source": true,
+      "pricing": "freemium",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/neomundi-io/neomundi-measurement-mcp"
     },
     {
       "name": "Oh My Android",
