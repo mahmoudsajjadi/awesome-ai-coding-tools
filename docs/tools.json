@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-29",
-  "toolCount": 132,
+  "lastUpdated": "2026-12-30",
+  "toolCount": 135,
   "tools": [
     {
       "name": "Antigravity",
@@ -2229,6 +2229,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/whereisdw/ward"
+    },
+    {
+      "name": "Automatio",
+      "url": "https://automatio.ai/",
+      "category": "Autonomous Software Engineers (SWE-bench)",
+      "description": "Hosted web app (closed source, cloud models, no local LLM support): an AI agent that writes and runs code, does research in a real browser and returns the result. Free to start, paid plans.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://automatio.ai/"
     },
     {
       "name": "OpenHands",
