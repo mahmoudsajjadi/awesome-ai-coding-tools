@@ -1976,6 +1976,23 @@
       "source": "https://github.com/vllm-project/vllm"
     },
     {
+      "name": "AI Change Reviewer",
+      "url": "https://github.com/theihtishaam/ai-change-reviewer",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Free, MIT-licensed CLI that tests selected Git hunks in a clean copy and checks which omitted edits restore a passing test. It runs offline without a model, and optional local LLM support depends on the connected client.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/theihtishaam/ai-change-reviewer"
+    },
+    {
       "name": "AI Lint",
       "url": "https://ai-lint.dosaygo.com/",
       "category": "Automated Testing, QA & Code Review",

@@ -267,6 +267,7 @@ Use these questions to narrow down the right tool for your setup:
 
 ### Automated Testing, QA & Code Review
 
+- [AI Change Reviewer](https://github.com/theihtishaam/ai-change-reviewer) — Free, MIT-licensed CLI that tests selected Git hunks in a clean copy and checks which omitted edits restore a passing test. It runs offline without a model, and optional local LLM support depends on the connected client.
 - [AI Lint](https://ai-lint.dosaygo.com/) - Agent instruction rules and checklists for code review and engineering quality; the free edition is for personal use, with paid packs for commercial use; local model support depends on the agent.
 - [agent-qa](https://vostride.com) — CLI and MCP agent for natural-language Web, Android and iOS testing, with persistent memory and validated self-improvement. Supports local models through OpenAI-compatible endpoints.
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Free MIT-licensed Claude Code plugin for website QA. It checks broken links, redirects, crawlability, and page metadata, and can write JSON-LD to source files.
