@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-30",
-  "toolCount": 135,
+  "toolCount": 138,
   "tools": [
     {
       "name": "Antigravity",
@@ -1617,6 +1617,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://mcp.mint.gg/docs"
+    },
+    {
+      "name": "MOTSELL VPS Catalog MCP",
+      "url": "https://github.com/motsell/vps-catalog-mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Read-only Go stdio MCP server (github.com/modelcontextprotocol/go-sdk v1.7.0, MIT) exposing a single tool, find_vps_plans, to filter MOTSELL KVM VPS plans by CPU, RAM, disk, and rental term from https://motsell.com/catalog.json (no datacenter location filter; local-model compatibility depends on the MCP client).",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/motsell/vps-catalog-mcp"
     },
     {
       "name": "Oh My Android",
