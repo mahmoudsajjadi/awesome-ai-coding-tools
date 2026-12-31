@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-30",
-  "toolCount": 135,
+  "lastUpdated": "2026-12-31",
+  "toolCount": 138,
   "tools": [
     {
       "name": "Antigravity",
@@ -869,6 +869,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/manaflow-ai/cmux"
+    },
+    {
+      "name": "CoreMan",
+      "url": "https://github.com/wxkingstar/CoreMan",
+      "category": "Running Agents in Parallel",
+      "description": "Self-hosted server and runtime daemon that runs Claude Code, Codex, OpenCode and Antigravity on your own Linux or macOS machines and lets a team work with them from Feishu (Lark) or WeCom chats, with per-session git worktrees, confirmation cards for business-system writes and sign-off before merges. Feishu has the full feature set, WeCom only basic chat and personal authorization; most docs are in Chinese. No models of its own, so local model support depends on the agent CLI you run; MIT.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/wxkingstar/CoreMan"
     },
     {
       "name": "Even",
