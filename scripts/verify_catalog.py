@@ -78,6 +78,7 @@ TOOL_METADATA = {
     "Claude Code": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://code.claude.com/docs"},
     "Cline": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/cline/cline"},
     "Codex CLI": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/openai/codex"},
+    "CostLab": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/LaoSun0720/Claude-Code-Codex-Cursor-Cost-Calculator"},
     "Flisk": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/flisk-sh/flisk"},
     "Gemini CLI": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/google-gemini/gemini-cli"},
     "Goose": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/block/goose"},
