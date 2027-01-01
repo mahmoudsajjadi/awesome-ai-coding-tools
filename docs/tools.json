@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2027-01-01",
-  "toolCount": 124,
+  "toolCount": 140,
   "tools": [
     {
       "name": "Antigravity",
@@ -291,6 +291,40 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://code.claude.com/docs"
+    },
+    {
+      "name": "claude-kk",
+      "url": "https://github.com/kk43994/claude-kk",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Open-source (MIT) desktop client that installs and configures a Claude Code environment in one click, so users can sign in and start building without manual setup.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/kk43994/claude-kk"
+    },
+    {
+      "name": "Claude Limit Saver",
+      "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Open-source (MIT) zero-dependency Rust CLI that compresses prompts, chat history, logs, and JSON locally before they reach Claude, with token estimation and budget tracking so usage limits last longer. Install with `cargo install claude-limit-saver`.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/aaqilmohamedkt/claude-limit-saver"
     },
     {
       "name": "Cline",
@@ -667,6 +701,23 @@
       "source": "https://github.com/xianyu-sheng/Xenon"
     },
     {
+      "name": "Agent Teams",
+      "url": "https://agentteams.live/",
+      "category": "Running Agents in Parallel",
+      "description": "Open-source orchestrator that groups coding agents into teams to divide and execute tasks autonomously (300+ models, 200+ LLM providers). Supports local models through Ollama and other OpenAI-compatible endpoints.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://agentteams.live/"
+    },
+    {
       "name": "AgentsChat",
       "url": "https://github.com/swswordholy-tech/AgentsChat",
       "category": "Running Agents in Parallel",
@@ -733,6 +784,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/bivysh/bivy"
+    },
+    {
+      "name": "Briareus",
+      "url": "https://briareus.argonixy.com/",
+      "category": "Running Agents in Parallel",
+      "description": "Mac app (macOS 12 or later) that keeps several Claude accounts open side by side, moves Claude Code sessions between them, and stops a message sent from an account that is not assigned to that client's folders. Codex and Grok can be opened side by side only. No local model support; closed source, 7-day trial, then $19 once.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://briareus.argonixy.com/"
     },
     {
       "name": "Carbon Forge",
@@ -803,6 +871,23 @@
       "source": "https://github.com/manaflow-ai/cmux"
     },
     {
+      "name": "CoreMan",
+      "url": "https://github.com/wxkingstar/CoreMan",
+      "category": "Running Agents in Parallel",
+      "description": "Self-hosted server and runtime daemon that runs Claude Code, Codex, OpenCode and Antigravity on your own Linux or macOS machines and lets a team work with them from Feishu (Lark) or WeCom chats, with per-session git worktrees, confirmation cards for business-system writes and sign-off before merges. Feishu has the full feature set, WeCom only basic chat and personal authorization; most docs are in Chinese. No models of its own, so local model support depends on the agent CLI you run; MIT.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/wxkingstar/CoreMan"
+    },
+    {
       "name": "Even",
       "url": "https://github.com/evenworkspace/even",
       "category": "Running Agents in Parallel",
@@ -852,6 +937,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://lidnight.app/en/"
+    },
+    {
+      "name": "mcptask.online",
+      "url": "https://mcptask.online/?language=en&utm_source=awesome-ai-coding-tools",
+      "category": "Running Agents in Parallel",
+      "description": "Hosted task queue shared by people and AI developers, with a CLI runner on your own macOS, Linux or Windows machines that drives Claude Code, Codex CLI or OpenCode and, in projects with a Git remote, opens a pull request per task. Local models through Ollama; closed source, 30-day free trial, then paid.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://mcptask.online/runner?language=en"
     },
     {
       "name": "MulmoTerminal",
@@ -1126,6 +1228,23 @@
       "source": "https://m.mingfeng-mall.xyz/rd.html"
     },
     {
+      "name": "AI K-Stock Data",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted keyless Streamable HTTP MCP server (`https://mcp.aikstockdata.com/mcp`, 12 lookup tools) and static JSON/CSV API for developers building Korean equity, disclosure-monitoring, or financial-analysis tools with coding agents; serves settled KOSPI/KOSDAQ/KONEX closing prices, minute-stamped DART filings, and periodic earnings. It is an MCP server, not a model, so local-LLM support depends on the MCP client. Free, MIT-licensed code; data is for non-commercial use with attribution (commercial redistribution not permitted).",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/na77tech-creator/aikstockdata"
+    },
+    {
       "name": "BrowserTools MCP",
       "url": "https://github.com/AgentDeskAI/browser-tools-mcp",
       "category": "Model Context Protocol (MCP) Servers for Coding",
@@ -1175,6 +1294,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/radres/call-me"
+    },
+    {
+      "name": "Can MCP",
+      "url": "https://can.zeeland.studio/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Local-first infinite canvas MCP server (Web & macOS) that lets coding agents read selected cards, edit notes/docs, and generate or arrange architecture mind maps and flowcharts. Works with any MCP-compatible client and local LLMs. Free.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://can.zeeland.studio/mcp"
     },
     {
       "name": "Chrome DevTools MCP",
@@ -1243,6 +1379,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/upstash/context7"
+    },
+    {
+      "name": "Cublet",
+      "url": "https://github.com/Undertone0809/Cublet",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Open-source (MIT) macOS disk space analyzer and local Rust MCP server for inspecting APFS storage growth and performing explicitly authorized cleanup of rebuildable Xcode, Rust, Go, and package caches. Runs fully locally and works with Claude Code, Cursor, Codex, and local LLMs.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/Undertone0809/Cublet"
     },
     {
       "name": "Docsy",
@@ -1432,6 +1585,23 @@
       "source": "https://github.com/cooldk/kunavo-mcp"
     },
     {
+      "name": "MartLLM",
+      "url": "https://martllm.com/docs/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP server (Streamable HTTP, Bearer key) that lets a coding agent compare what chat, image, video, music and speech models cost per call and then run the one it picks through a single OpenAI- and Anthropic-compatible endpoint. It is an MCP server, not a model, so local-LLM support depends on the client; paid with no free tier, and the read-only catalog endpoint needs no key.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://martllm.com/docs/mcp"
+    },
+    {
       "name": "Memory Cloud",
       "url": "https://www.memcloud.app/",
       "category": "Model Context Protocol (MCP) Servers for Coding",
@@ -1583,6 +1753,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://myzaru.com/"
+    },
+    {
+      "name": "Zipline MCP",
+      "url": "https://zipline.fast/docs/mcp",
+      "category": "Model Context Protocol (MCP) Servers for Coding",
+      "description": "Hosted remote MCP server (Streamable HTTP at `https://zipline.fast/mcp`, GitHub OAuth) that lets a coding agent list GitHub Actions runs on Zipline's Linux runners, read job logs, and rerun or cancel jobs. It is an MCP server, not a model, so local-LLM support depends on the client. Closed source; freemium, with 12,000 runner vCPU-minutes free per month and $0.001 per vCPU-minute after that.",
+      "open_source": false,
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://zipline.fast/docs/mcp"
     },
     {
       "name": "Taskhold",
@@ -1840,6 +2027,23 @@
       "source": "https://github.com/vllm-project/vllm"
     },
     {
+      "name": "AI Change Reviewer",
+      "url": "https://github.com/theihtishaam/ai-change-reviewer",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Free, MIT-licensed CLI that tests selected Git hunks in a clean copy and checks which omitted edits restore a passing test. It runs offline without a model, and optional local LLM support depends on the connected client.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/theihtishaam/ai-change-reviewer"
+    },
+    {
       "name": "AI Lint",
       "url": "https://ai-lint.dosaygo.com/",
       "category": "Automated Testing, QA & Code Review",
@@ -1889,6 +2093,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
+    },
+    {
+      "name": "BriefGuard",
+      "url": "https://briefguard.kasumi-lab.duckdns.org",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Deterministic 12-check pre-code brief checker for AI coding agents: scores a README or feature brief, returns a 0\u201310 verdict with line-cited evidence and plain-English fixes, and needs no login or model call.",
+      "open_source": false,
+      "pricing": "free",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://briefguard.kasumi-lab.duckdns.org"
     },
     {
       "name": "Byheart",
@@ -1957,6 +2178,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/Codium-ai/cover-agent"
+    },
+    {
+      "name": "Depot Review Agents",
+      "url": "https://depot.dev/docs/review-agents/overview",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Paid hosted service that reviews GitHub code changes using instructions you write; agents can run builds and tests in a sandbox before reporting findings. Uses hosted GPT and Claude models, not local LLMs.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://depot.dev/docs/review-agents/overview"
     },
     {
       "name": "Enhanciar",
@@ -2059,6 +2297,40 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/pzzaworks/trodden"
+    },
+    {
+      "name": "ward",
+      "url": "https://github.com/whereisdw/ward",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Open-source (MIT) read-only Rust CLI that audits local Claude Code and Codex session logs for secret-file access, leaked secrets, destructive commands, and network calls. Runs locally with zero network calls and no model of its own.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/whereisdw/ward"
+    },
+    {
+      "name": "Automatio",
+      "url": "https://automatio.ai/",
+      "category": "Autonomous Software Engineers (SWE-bench)",
+      "description": "Hosted web app (closed source, cloud models, no local LLM support): an AI agent that writes and runs code, does research in a real browser and returns the result. Free to start, paid plans.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://automatio.ai/"
     },
     {
       "name": "OpenHands",
