@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-31",
-  "toolCount": 139,
+  "lastUpdated": "2027-01-01",
+  "toolCount": 140,
   "tools": [
     {
       "name": "Antigravity",
@@ -393,6 +393,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/openai/codex"
+    },
+    {
+      "name": "CostLab",
+      "url": "https://github.com/LaoSun0720/Claude-Code-Codex-Cursor-Cost-Calculator",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Free, open-source (MIT) local-first web workbench and zero-dependency Python CLI comparing Claude Code, Codex, and Cursor monthly costs across 18 current cloud models (official API with prompt-cache hits vs. relay multipliers vs. live subscription break-even) and auditing billing logs for inflated multipliers. Cloud API pricing only (no local LLM runtime).",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "free",
+      "model_license": null,
+      "source": "https://github.com/LaoSun0720/Claude-Code-Codex-Cursor-Cost-Calculator"
     },
     {
       "name": "DeepSeek-Reasonix",
@@ -1503,7 +1520,7 @@
       "name": "Ironheights",
       "url": "https://github.com/Frank-Masciopinto/ironheights",
       "category": "Model Context Protocol (MCP) Servers for Coding",
-      "description": "Local stdio MCP server and CLI (`npx -y ironheights mcp`) that lets Claude Code, Cursor or Codex check an agent skill or MCP config before installing it, returning an A\u2013F grade with findings for prompt injection, credential reads and remote-exec installs. Rule-based and pre-1.0, so it misses many plain-language attacks. Apache-2.0.",
+      "description": "Local stdio MCP server and CLI (`npx -y ironheights mcp`) that lets Claude Code, Cursor or Codex check an agent skill or MCP config before installing it, returning an A–F grade with findings for prompt injection, credential reads and remote-exec installs. Rule-based and pre-1.0, so it misses many plain-language attacks. Apache-2.0.",
       "open_source": true,
       "pricing": "free",
       "license": "Apache-2.0",
@@ -2081,7 +2098,7 @@
       "name": "BriefGuard",
       "url": "https://briefguard.kasumi-lab.duckdns.org",
       "category": "Automated Testing, QA & Code Review",
-      "description": "Deterministic 12-check pre-code brief checker for AI coding agents: scores a README or feature brief, returns a 0\u201310 verdict with line-cited evidence and plain-English fixes, and needs no login or model call.",
+      "description": "Deterministic 12-check pre-code brief checker for AI coding agents: scores a README or feature brief, returns a 0–10 verdict with line-cited evidence and plain-English fixes, and needs no login or model call.",
       "open_source": false,
       "pricing": "free",
       "license": "Proprietary",
