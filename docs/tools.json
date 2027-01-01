@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-31",
-  "toolCount": 138,
+  "toolCount": 139,
   "tools": [
     {
       "name": "Antigravity",
@@ -2161,6 +2161,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/Codium-ai/cover-agent"
+    },
+    {
+      "name": "Depot Review Agents",
+      "url": "https://depot.dev/docs/review-agents/overview",
+      "category": "Automated Testing, QA & Code Review",
+      "description": "Paid hosted service that reviews GitHub code changes using instructions you write; agents can run builds and tests in a sandbox before reporting findings. Uses hosted GPT and Claude models, not local LLMs.",
+      "open_source": false,
+      "pricing": "paid",
+      "license": "Proprietary",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://depot.dev/docs/review-agents/overview"
     },
     {
       "name": "Enhanciar",
