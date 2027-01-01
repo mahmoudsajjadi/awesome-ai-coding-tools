@@ -143,6 +143,7 @@ TOOL_METADATA = {
     "Enhanciar": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://enhanciar.in"},
     "CodeRabbit": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://coderabbit.ai/"},
     "Cover-Agent": {"open_source": True, "pricing": "free", "license": "AGPL-3.0", "maintenance_status": "active", "source": "https://github.com/Codium-ai/cover-agent"},
+    "Depot Review Agents": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://depot.dev/docs/review-agents/overview"},
     "Keploy": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/keploy/keploy"},
     "Qodo (CodiumAI)": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://www.qodo.ai/"},
     "Semgrep Assistant": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://semgrep.dev/"},
