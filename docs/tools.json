@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25",
-  "toolCount": 123,
+  "lastUpdated": "2027-01-01",
+  "toolCount": 124,
   "tools": [
     {
       "name": "Antigravity",
@@ -1736,6 +1736,23 @@
       "client_pricing": "unknown",
       "model_license": "BigCode OpenRAIL-M",
       "source": "https://github.com/bigcode-project/starcoder2"
+    },
+    {
+      "name": "9RouterX",
+      "url": "https://github.com/yanstd888/9routerx",
+      "category": "Local Execution Engines (Private & Offline)",
+      "description": "Single-binary self-hosted Go LLM gateway and token saver (MIT license, [docs](https://9routerx.yanstd.dev)) with an embedded web dashboard, OpenAI/Anthropic/Gemini protocol translation, 416 provider entries, per-key budgets, and automatic failover for Claude Code, Cursor, Cline, and Codex.",
+      "open_source": true,
+      "pricing": "free",
+      "license": "MIT",
+      "maintenance_status": "active",
+      "last_verified": null,
+      "metadata_origin": "explicit catalog metadata",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/yanstd888/9routerx"
     },
     {
       "name": "llama.cpp",
